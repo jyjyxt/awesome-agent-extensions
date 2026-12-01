@@ -45,6 +45,7 @@ install:                          # optional install commands
 description:
   en: Concise one-line description of what problem it solves.
   zh: 一句话说明这个扩展解决什么问题。
+  ja: この拡張機能が解決する課題を一文で簡潔に説明します。  # optional
 ```
 
 ## Quality Criteria / 收录标准

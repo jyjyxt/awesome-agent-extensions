@@ -1,0 +1,10 @@
+name: Kling AI Plugin & MCP
+repo: https://github.com/klingai-tech/claude-plugin
+category: content-marketing
+official: true
+agents: [universal, claude-code, cursor, codex, antigravity, pi]
+includes: [skills, mcp]
+tags: [video-generation, image-generation, motion-control, kling-ai, mcp]
+description:
+  en: Official Kling AI plugin combining creative storyboard skills and an OAuth 2.1 remote MCP server for AI video, image, motion control, and reusable Elements.
+  zh: 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。

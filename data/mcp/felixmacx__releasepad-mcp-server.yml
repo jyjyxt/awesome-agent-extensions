@@ -1,0 +1,12 @@
+name: ReleasePad
+repo: https://github.com/felixmacx/releasepad-mcp-server
+category: productivity
+official: true
+agents: [universal]
+tags: [official, changelog, release-notes, remote, oauth]
+install:
+  claude-code: claude mcp add --transport http releasepad https://pro.releasepad.io/mcp
+  remote-url: https://pro.releasepad.io/mcp
+description:
+  en: Official hosted MCP server (Streamable HTTP, OAuth 2.1) to draft, publish, schedule and analyze ReleasePad changelog posts. Requires a ReleasePad Pro plan.
+  zh: ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。

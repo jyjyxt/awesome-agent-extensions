@@ -1,0 +1,13 @@
+name: MimikFlow
+repo: https://github.com/mohamedalani/mimikflow-mcp
+category: content-marketing
+official: true
+agents: [claude-code, codex, cursor, gemini-cli, copilot, universal]
+includes: [skills, mcp]
+tags: [sales, lead-generation, prospecting, crm, remote-mcp, oauth]
+install:
+  claude-code: /plugin marketplace add mohamedalani/mimikflow-mcp
+  skills-cli: npx skills add mohamedalani/mimikflow-mcp
+description:
+  en: Official plugin, two skills and remote OAuth MCP for MimikFlow, an AI SDR. Work hot leads (buying signals, post engagers, profile visitors) across LinkedIn, email and WhatsApp, see who to call first, approve replies and track booked meetings. Paid SaaS with a 14-day trial.
+  zh: MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。

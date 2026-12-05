@@ -1,0 +1,10 @@
+name: Kunavo MCP
+repo: https://github.com/cooldk/kunavo-mcp
+category: content-marketing
+official: false
+featured: false
+agents: [claude-code, cursor]
+tags: [mcp, image-generation, video-generation, music, usage]
+description:
+  en: MIT MCP server for Kunavo image, video and music tasks, task-status polling, and balance/usage queries; generation requires a paid Kunavo API account.
+  zh: MIT 许可的 Kunavo MCP 服务，提供图像、视频、音乐任务、任务状态轮询及余额与用量查询；生成调用需要付费 Kunavo API 账户。

@@ -1,0 +1,10 @@
+name: Kling AI China Plugin
+repo: https://github.com/klingai-tech/claude-plugin-cn
+category: content-marketing
+official: true
+agents: [universal, claude-code, cursor, codex, antigravity, pi, gemini-cli]
+includes: [skills, mcp]
+tags: [video-generation, image-generation, motion-control, kling-ai, mcp, china]
+description:
+  en: Official Kling AI China plugin for AI image and video generation, motion control, and reusable Elements. Uses the China OAuth MCP endpoint and China Kling credits.
+  zh: 可灵 AI 中国区官方插件，支持图片与视频生成、动作控制和主体复用；使用中国区 OAuth MCP 端点与中国区灵感值。

@@ -1,0 +1,9 @@
+name: DC Hub
+repo: https://github.com/azmartone67/dchub-mcp-server
+category: data-research
+official: true
+agents: [universal]
+tags: [data-center, energy, power-grid, site-selection, fiber, remote-mcp]
+description:
+  en: "Remote MCP server (https://dchub.cloud/mcp) and the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity."
+  zh: "远程 MCP 服务器（https://dchub.cloud/mcp），数据中心与能源情报的编排层。寻找电力、土地、光纤与容量。"

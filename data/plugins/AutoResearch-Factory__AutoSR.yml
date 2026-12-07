@@ -1,0 +1,10 @@
+name: AutoSR
+repo: https://github.com/AutoResearch-Factory/AutoSR
+category: data-research
+official: false
+agents: [claude-code]
+includes: [subagents, commands]
+tags: [symbolic-regression, equation-discovery, mcts, ai-scientist]
+description:
+  en: Claude Code plugin for symbolic regression that searches over Research States. It exactly recovers 3 cp3-bench problems that 12 published SR systems fail to solve.
+  zh: 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。

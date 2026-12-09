@@ -1,0 +1,11 @@
+name: SensAI GSC
+repo: https://github.com/sensai-academy/sensai-gsc
+category: content-marketing
+official: true
+agents: [claude-code, codex, cursor]
+tags: [mcp, google-search-console, seo, read-only, cli]
+install:
+  claude-code: claude mcp add gsc -- npx -y @sensaiio/gsc
+description:
+  en: Free MCP server and CLI by SensAI for read-only access to Google Search Console.
+  zh: SensAI 提供的免费 MCP 服务器和命令行工具，用于只读访问 Google Search Console。

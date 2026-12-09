@@ -509,7 +509,7 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Hugging Face Skills](https://github.com/huggingface/skills)** `Official` | Skills for querying Hugging Face Hub datasets, fine-tuning models, and running model evaluations. | `Claude Code` `Codex` `Cursor` `Gemini CLI` | `hf skills add huggingface-datasets` | — | ⭐ 11.5k<br><sub>2026-12-09</sub> |
+| **[Hugging Face Skills](https://github.com/huggingface/skills)** `Official` | Skills for querying Hugging Face Hub datasets, fine-tuning models, and running model evaluations. | `Claude Code` `Codex` `Cursor` `Gemini CLI` | `hf skills add huggingface-datasets` | 🔴 0/100 | ⭐ 11.5k<br><sub>2026-12-09</sub> |
 | **[ktx Analytics Context](https://github.com/Kaelio/ktx)** `Official` | Executable semantic context layer enabling Claude Code and Codex to query analytical databases accurately with business definitions. | `Claude Code` `Codex` `Universal` | `analytics` `bi` `sql` | — | ⭐ 1.7k<br><sub>2026-12-08</sub> |
 | **[Oxylabs Agent Skills](https://github.com/oxylabs/agent-skills)** `Official` | Official Oxylabs agent skills for structured web scraping, browser rendering, and real-time search data extraction. | `Claude Code` `Universal` | `oxylabs` `scraping` `web-data` | — | ⭐ 866<br><sub>2026-12-07</sub> |
 | **[Posit Data Science Skills](https://github.com/posit-dev/skills)** `Official` | Official Claude Skills maintained by Posit for R, Python, Quarto, Shiny, and reproducible data science workflows. | `Claude Code` `Universal` | `posit` `r` `python` | — | ⭐ 585<br><sub>2026-12-07</sub> |

@@ -509,7 +509,7 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Hugging Face Skills](https://github.com/huggingface/skills)** `官方` | 让编码助手查询 Hugging Face Hub 数据集、微调模型并运行模型评估的技能集。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` | `hf skills add huggingface-datasets` | — | ⭐ 11.5k<br><sub>2026-12-09</sub> |
+| **[Hugging Face Skills](https://github.com/huggingface/skills)** `官方` | 让编码助手查询 Hugging Face Hub 数据集、微调模型并运行模型评估的技能集。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` | `hf skills add huggingface-datasets` | 🔴 0/100 | ⭐ 11.5k<br><sub>2026-12-09</sub> |
 | **[ktx Analytics Context](https://github.com/Kaelio/ktx)** `官方` | 面向数据分析 Agent 的可执行语义上下文层，确保模型按真实业务口径准确查询分析型数据库。 | `Claude Code` `Codex` `通用` | `analytics` `bi` `sql` | — | ⭐ 1.7k<br><sub>2026-12-08</sub> |
 | **[Oxylabs Agent Skills](https://github.com/oxylabs/agent-skills)** `官方` | Oxylabs 官方 Agent 技能包，支持结构化网页采集、浏览器渲染与实时搜索数据提取。 | `Claude Code` `通用` | `oxylabs` `scraping` `web-data` | — | ⭐ 866<br><sub>2026-12-07</sub> |
 | **[Posit Data Science Skills](https://github.com/posit-dev/skills)** `官方` | Posit 官方维护的数据科学技能包，面向 R、Python、Quarto 与 Shiny 可复现分析工作流。 | `Claude Code` `通用` | `posit` `r` `python` | — | ⭐ 585<br><sub>2026-12-07</sub> |

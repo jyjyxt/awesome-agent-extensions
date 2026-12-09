@@ -21,6 +21,6 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `官方` | GitHub 官方整理的 Copilot 自定义指令、Agent、Skills、Hooks 与提示词合集，并在 awesome-copilot.github.com 提供可搜索目录。 | `GitHub Copilot` | `official` `copilot` `instructions` | — | ⭐ 41.9k<br><sub>2026-12-08</sub> |
+| **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `官方` | GitHub 官方整理的 Copilot 自定义指令、Agent、Skills、Hooks 与提示词合集，并在 awesome-copilot.github.com 提供可搜索目录。 | `GitHub Copilot` | `official` `copilot` `instructions` | — | ⭐ 42.0k<br><sub>2026-12-09</sub> |
 | **[AGENTS.md](https://github.com/agentsmd/agents.md)** `官方` | 官方 AGENTS.md 开放格式：面向编码 Agent 的项目说明标准，提供简明规范与示例。 | `通用` | `official` `agents-md` `standard` | — | ⭐ 25.9k<br><sub>2026-09-10</sub> |
 

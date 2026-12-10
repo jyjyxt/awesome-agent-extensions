@@ -12,15 +12,15 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Claude Code GitHub Action](https://github.com/anthropics/claude-code-action)** `Official` | Official Anthropic GitHub Action that runs Claude Code on issues and pull requests — respond to @claude mentions, review diffs, or automate tasks on any workflow event. | `Claude Code` | `uses: anthropics/claude-code-action@v1` | — | ⭐ 10.3k<br><sub>2026-12-08</sub> |
-| **[Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli)** `Official` | Official Google GitHub Action that runs Gemini CLI for scheduled or event-driven issue triage, pull request review, and on-demand @gemini-cli collaboration. | `Gemini CLI` | `/setup-github` | — | ⭐ 2.1k<br><sub>2026-11-29</sub> |
+| **[Claude Code GitHub Action](https://github.com/anthropics/claude-code-action)** `Official` | Official Anthropic GitHub Action that runs Claude Code on issues and pull requests — respond to @claude mentions, review diffs, or automate tasks on any workflow event. | `Claude Code` | `uses: anthropics/claude-code-action@v1` | — | ⭐ 10.3k<br><sub>2026-12-10</sub> |
+| **[Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli)** `Official` | Official Google GitHub Action that runs Gemini CLI for scheduled or event-driven issue triage, pull request review, and on-demand @gemini-cli collaboration. | `Gemini CLI` | `/setup-github` | — | ⭐ 2.2k<br><sub>2026-11-29</sub> |
 | **[Codex GitHub Action](https://github.com/openai/codex-action)** `Official` | Official OpenAI GitHub Action for running Codex in CI with tight permission profiles, useful for pull request review and other automated agent jobs. | `Codex` | `uses: openai/codex-action@v1` | — | ⭐ 1.3k<br><sub>2026-12-07</sub> |
 
 ## Agent Orchestration & Workflows
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `Official` | Official GitHub CLI extension for writing agentic workflows in Markdown and compiling them into sandboxed GitHub Actions, with engines for Copilot, Claude Code, Codex, Gemini, and Pi. | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | `gh extension install github/gh-aw` | — | ⭐ 5.8k<br><sub>2026-12-09</sub> |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `Official` | Official GitHub CLI extension for writing agentic workflows in Markdown and compiling them into sandboxed GitHub Actions, with engines for Copilot, Claude Code, Codex, Gemini, and Pi. | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | `gh extension install github/gh-aw` | — | ⭐ 5.8k<br><sub>2026-12-10</sub> |
 | **[Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery)** | Hands-on reference for Claude Code hooks, with copyable examples covering hook lifecycle events, validation flow, and team-based automation patterns. | `Claude Code` | `hooks` `examples` `lifecycle` | — | ⭐ 4.0k<br><sub>2026-03-04</sub> |
 
 ## Security & Compliance

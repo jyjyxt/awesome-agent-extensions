@@ -12,8 +12,8 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。 | `通用` | `uv tool install specify-cli` | — | ⭐ 154.7k<br><sub>2026-12-09</sub> |
-| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | `official` `adk` `recipes` | — | ⭐ 10.8k<br><sub>2026-12-08</sub> |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `官方` | GitHub 官方规范驱动开发工具包，为编码 Agent 提供可复用模板与工作流，并通过 specify init 初始化项目。 | `通用` | `uv tool install specify-cli` | — | ⭐ 154.9k<br><sub>2026-12-10</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `官方` | Google 官方 Agent Development Kit 配方集，提供可直接 fork 的小型可运行 Agent 项目，覆盖客服、研究、RAG 等常见模式。 | `通用` | `official` `adk` `recipes` | — | ⭐ 10.8k<br><sub>2026-12-09</sub> |
 | **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `官方` | Cloudflare 官方 AI 聊天 Agent 起始模板，运行于 Workers，使用 Workers AI，并内置调度、视觉与人工确认等工具。 | `通用` | `npx create-cloudflare@latest --template cloudflare/agents-starter` | — | ⭐ 1.4k<br><sub>2026-12-02</sub> |
 | **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `官方` | LangChain 官方 LangGraph Agent 项目起始模板，已配置 LangGraph Server，并可在 LangGraph Studio 中调试。 | `通用` | `official` `langgraph` `starter` | — | ⭐ 302<br><sub>2026-11-27</sub> |
 

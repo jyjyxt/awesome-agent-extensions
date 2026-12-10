@@ -26,5 +26,5 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `官方` | Google 官方 Gemini CLI 安全扩展，提供 /security:analyze 与 /security:scan-deps 命令，用于审查代码变更与依赖漏洞。 | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 796<br><sub>2026-07-25</sub> |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `官方` | Google 官方 Gemini CLI 安全扩展，提供 /security:analyze 与 /security:scan-deps 命令，用于审查代码变更与依赖漏洞。 | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 798<br><sub>2026-07-25</sub> |
 

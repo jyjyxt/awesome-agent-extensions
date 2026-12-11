@@ -20,7 +20,7 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `Official` | Official GitHub CLI extension for writing agentic workflows in Markdown and compiling them into sandboxed GitHub Actions, with engines for Copilot, Claude Code, Codex, Gemini, and Pi. | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | `gh extension install github/gh-aw` | — | ⭐ 5.8k<br><sub>2026-12-10</sub> |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `Official` | Official GitHub CLI extension for writing agentic workflows in Markdown and compiling them into sandboxed GitHub Actions, with engines for Copilot, Claude Code, Codex, Gemini, and Pi. | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | `gh extension install github/gh-aw` | — | ⭐ 5.8k<br><sub>2026-12-11</sub> |
 | **[Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery)** | Hands-on reference for Claude Code hooks, with copyable examples covering hook lifecycle events, validation flow, and team-based automation patterns. | `Claude Code` | `hooks` `examples` `lifecycle` | — | ⭐ 4.0k<br><sub>2026-03-04</sub> |
 
 ## Security & Compliance

@@ -12,8 +12,8 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `Official` | Official GitHub toolkit that scaffolds spec-driven development for coding agents, with reusable templates, workflows, and specify init project setup. | `Universal` | `uv tool install specify-cli` | — | ⭐ 154.9k<br><sub>2026-12-10</sub> |
-| **[ADK Recipes](https://github.com/google/adk-recipes)** `Official` | Official Google Agent Development Kit recipes — small, runnable agent projects you can fork as a starting point for customer service, research, RAG, and other patterns. | `Universal` | `official` `adk` `recipes` | — | ⭐ 10.8k<br><sub>2026-12-09</sub> |
+| **[GitHub Spec Kit](https://github.com/github/spec-kit)** `Official` | Official GitHub toolkit that scaffolds spec-driven development for coding agents, with reusable templates, workflows, and specify init project setup. | `Universal` | `uv tool install specify-cli` | — | ⭐ 155.1k<br><sub>2026-12-11</sub> |
+| **[ADK Recipes](https://github.com/google/adk-recipes)** `Official` | Official Google Agent Development Kit recipes — small, runnable agent projects you can fork as a starting point for customer service, research, RAG, and other patterns. | `Universal` | `official` `adk` `recipes` | — | ⭐ 10.8k<br><sub>2026-12-11</sub> |
 | **[Cloudflare Agents Starter](https://github.com/cloudflare/agents-starter)** `Official` | Official Cloudflare starter template for AI chat agents on Workers, using Workers AI with tools for scheduling, vision, and human-in-the-loop approval. | `Universal` | `npx create-cloudflare@latest --template cloudflare/agents-starter` | — | ⭐ 1.4k<br><sub>2026-12-02</sub> |
 | **[New LangGraph Project](https://github.com/langchain-ai/new-langgraph-project)** `Official` | Official LangChain starter for a LangGraph agent project, set up to run with LangGraph Server and debug in LangGraph Studio. | `Universal` | `official` `langgraph` `starter` | — | ⭐ 302<br><sub>2026-11-27</sub> |
 

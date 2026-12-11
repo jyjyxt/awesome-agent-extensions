@@ -20,7 +20,7 @@
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
-| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。 | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | `gh extension install github/gh-aw` | — | ⭐ 5.8k<br><sub>2026-12-10</sub> |
+| **[GitHub Agentic Workflows](https://github.com/github/gh-aw)** `官方` | GitHub 官方 CLI 扩展，用 Markdown 编写 Agent 工作流并编译为带沙箱的 GitHub Actions，支持 Copilot、Claude Code、Codex、Gemini 与 Pi。 | `GitHub Copilot` `Claude Code` `Codex` `Gemini CLI` `+1` | `gh extension install github/gh-aw` | — | ⭐ 5.8k<br><sub>2026-12-11</sub> |
 | **[Claude Code Hooks Mastery](https://github.com/disler/claude-code-hooks-mastery)** | Claude Code Hooks 实战参考仓库，提供可复制的示例，覆盖钩子生命周期、校验流程与团队自动化模式。 | `Claude Code` | `hooks` `examples` `lifecycle` | — | ⭐ 4.0k<br><sub>2026-03-04</sub> |
 
 ## 安全与合规

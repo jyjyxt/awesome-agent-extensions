@@ -12,7 +12,7 @@
     "license": "MIT"
   },
   "0xnyk/council-of-high-intelligence": {
-    "stars": 4953,
+    "stars": 4955,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -24,8 +24,8 @@
     "license": null
   },
   "0xs4n4tg/kinetograph": {
-    "stars": 575,
-    "pushed_at": "2026-12-09",
+    "stars": 576,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -48,14 +48,14 @@
     "license": "MIT"
   },
   "23blocks-os/ai-maestro": {
-    "stars": 871,
-    "pushed_at": "2026-12-10",
+    "stars": 872,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "23blocks-os/ai-maestro-plugins": {
     "stars": 12,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -66,7 +66,7 @@
     "license": null
   },
   "5m0k3/cache-maxxing": {
-    "stars": 103,
+    "stars": 102,
     "pushed_at": "2026-11-21",
     "archived": false,
     "license": "MIT"
@@ -108,7 +108,7 @@
     "license": "MIT"
   },
   "aaron-he-zhu/seo-geo-claude-skills": {
-    "stars": 262,
+    "stars": 265,
     "pushed_at": "2026-09-04",
     "archived": false,
     "license": "Apache-2.0"
@@ -121,24 +121,24 @@
   },
   "abe238/claude-video-plus": {
     "stars": 18,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "aboudjem/humanizer-skill": {
-    "stars": 345,
+    "stars": 346,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
   },
   "abubakrchan/product-launch-motion": {
-    "stars": 600,
+    "stars": 604,
     "pushed_at": "2026-10-21",
     "archived": false,
     "license": "MIT"
   },
   "academa-labs/manimgx": {
-    "stars": 3059,
+    "stars": 3068,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -156,7 +156,7 @@
     "license": "MIT"
   },
   "acogood/diffmode_free": {
-    "stars": 171,
+    "stars": 172,
     "pushed_at": "2026-08-10",
     "archived": false,
     "license": "Apache-2.0"
@@ -168,19 +168,19 @@
     "license": "MIT"
   },
   "activeloopai/hivemind": {
-    "stars": 1671,
+    "stars": 1672,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "addyosmani/agent-skills": {
-    "stars": 123939,
+    "stars": 124173,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
   },
   "addyosmani/web-quality-skills": {
-    "stars": 3192,
+    "stars": 3206,
     "pushed_at": "2026-08-24",
     "archived": false,
     "license": "MIT"
@@ -210,14 +210,14 @@
     "license": null
   },
   "adscanpro/claude-ad": {
-    "stars": 229,
+    "stars": 230,
     "pushed_at": "2026-08-24",
     "archived": false,
     "license": "MIT"
   },
   "adsorgcn/workbuddy": {
-    "stars": 151,
-    "pushed_at": "2026-12-10",
+    "stars": 152,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -228,7 +228,7 @@
     "license": null
   },
   "aeonfun/soul.md": {
-    "stars": 727,
+    "stars": 729,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -252,13 +252,13 @@
     "license": "BSD-3-Clause"
   },
   "affaan-m/ecc": {
-    "stars": 320709,
+    "stars": 321241,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "agamm/claude-code-owasp": {
-    "stars": 508,
+    "stars": 510,
     "pushed_at": "2026-11-03",
     "archived": false,
     "license": "MIT"
@@ -288,13 +288,13 @@
     "license": null
   },
   "agenticmail/agenticmail": {
-    "stars": 267,
+    "stars": 269,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "agenticnotetaking/arscontexta": {
-    "stars": 3524,
+    "stars": 3525,
     "pushed_at": "2026-02-24",
     "archived": false,
     "license": "MIT"
@@ -312,32 +312,32 @@
     "license": null
   },
   "agentrhq/webcmd": {
-    "stars": 2808,
+    "stars": 2811,
     "pushed_at": "2026-10-20",
     "archived": false,
     "license": "Apache-2.0"
   },
   "agentrq/agentrq": {
     "stars": 1210,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "agents365-ai/drawio-skill": {
-    "stars": 11236,
-    "pushed_at": "2026-12-10",
+    "stars": 11244,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "agentsmd/agents.md": {
-    "stars": 25948,
+    "stars": 25960,
     "pushed_at": "2026-09-10",
     "archived": false,
     "license": "MIT"
   },
   "agenttoolkit/altk-evolve": {
     "stars": 144,
-    "pushed_at": "2026-12-07",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -354,37 +354,37 @@
     "license": "MIT"
   },
   "agricidaniel/claude-blog": {
-    "stars": 3055,
+    "stars": 3068,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
   },
   "agricidaniel/claude-obsidian": {
-    "stars": 17080,
+    "stars": 17096,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "agricidaniel/claude-seo": {
-    "stars": 35345,
+    "stars": 35461,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
   },
   "agricidaniel/pya": {
-    "stars": 324,
+    "stars": 325,
     "pushed_at": "2026-10-23",
     "archived": false,
     "license": "MIT"
   },
   "ai-evals-course/evals-skills": {
-    "stars": 1901,
+    "stars": 1908,
     "pushed_at": "2026-10-24",
     "archived": false,
     "license": "Apache-2.0"
   },
   "ai-job-search-dev/ai-job-search": {
-    "stars": 75387,
+    "stars": 75557,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -402,7 +402,7 @@
     "license": "MIT"
   },
   "airsuphq/factory-skill": {
-    "stars": 217,
+    "stars": 251,
     "pushed_at": "2026-10-12",
     "archived": false,
     "license": null
@@ -426,7 +426,7 @@
     "license": "MIT"
   },
   "aiworkskills/wechat-article-skills": {
-    "stars": 797,
+    "stars": 798,
     "pushed_at": "2026-09-23",
     "archived": false,
     "license": "Apache-2.0"
@@ -438,7 +438,7 @@
     "license": "Apache-2.0"
   },
   "akii-technologies-ltd/akii-seo-ai-search-optimizer": {
-    "stars": 80,
+    "stars": 82,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
@@ -450,31 +450,31 @@
     "license": null
   },
   "akseolabs-seo/ak-threads-booster": {
-    "stars": 317,
+    "stars": 324,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "akseolabs-seo/cinematic-ui": {
-    "stars": 147,
+    "stars": 148,
     "pushed_at": "2026-11-29",
     "archived": false,
     "license": "MIT"
   },
   "akxan/ppt-agent-skill": {
-    "stars": 258,
+    "stars": 259,
     "pushed_at": "2026-11-18",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/darwin-skill": {
-    "stars": 7262,
-    "pushed_at": "2026-12-08",
+    "stars": 7268,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/elon-musk-skill": {
-    "stars": 597,
+    "stars": 598,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -486,43 +486,43 @@
     "license": "MIT"
   },
   "alchaincyf/huashu-art-motion": {
-    "stars": 8545,
-    "pushed_at": "2026-12-10",
+    "stars": 8584,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/huashu-design": {
-    "stars": 32060,
-    "pushed_at": "2026-12-08",
+    "stars": 32126,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/huashu-excel": {
-    "stars": 492,
+    "stars": 493,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/huashu-flash": {
-    "stars": 120,
+    "stars": 121,
     "pushed_at": "2026-10-13",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/huashu-mac-use": {
-    "stars": 352,
+    "stars": 353,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/huashu-md-html": {
-    "stars": 956,
+    "stars": 957,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/huashu-motion": {
-    "stars": 3587,
+    "stars": 3612,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -546,25 +546,25 @@
     "license": "MIT"
   },
   "alchaincyf/naval-skill": {
-    "stars": 281,
+    "stars": 282,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/nuwa-skill": {
-    "stars": 40158,
-    "pushed_at": "2026-12-08",
+    "stars": 40240,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/steve-jobs-skill": {
-    "stars": 995,
+    "stars": 996,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "alchaincyf/sun-yuchen-perspective": {
-    "stars": 258,
+    "stars": 259,
     "pushed_at": "2026-10-13",
     "archived": false,
     "license": null
@@ -582,7 +582,7 @@
     "license": "MIT"
   },
   "alchaincyf/zhangxuefeng-skill": {
-    "stars": 10893,
+    "stars": 10897,
     "pushed_at": "2026-10-13",
     "archived": false,
     "license": "MIT"
@@ -600,55 +600,55 @@
     "license": "MIT"
   },
   "alexeyw/lot-map": {
-    "stars": 1286,
+    "stars": 1289,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "alexgreensh/anidoodle": {
-    "stars": 3020,
+    "stars": 3058,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "Apache-2.0"
   },
   "alexgreensh/attention-span": {
-    "stars": 1651,
+    "stars": 1652,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "alexgreensh/eval-genius": {
-    "stars": 31,
+    "stars": 32,
     "pushed_at": "2026-11-05",
     "archived": false,
     "license": "Apache-2.0"
   },
   "alexgreensh/repo-forensics": {
-    "stars": 215,
+    "stars": 216,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": null
   },
   "alexgreensh/token-optimizer": {
-    "stars": 3304,
-    "pushed_at": "2026-12-09",
+    "stars": 3311,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
   },
   "alextitonis/fly.ai": {
     "stars": 151,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "alexyc9381/court-skill": {
-    "stars": 505,
+    "stars": 506,
     "pushed_at": "2026-10-04",
     "archived": false,
     "license": "MIT"
   },
   "alexyc9381/hiring-panel-skill": {
-    "stars": 409,
+    "stars": 411,
     "pushed_at": "2026-10-11",
     "archived": false,
     "license": "MIT"
@@ -660,13 +660,13 @@
     "license": "MIT"
   },
   "alibaba/open-code-review": {
-    "stars": 59167,
-    "pushed_at": "2026-12-10",
+    "stars": 59250,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "alirezarezvani/claude-code-skill-factory": {
-    "stars": 921,
+    "stars": 922,
     "pushed_at": "2025-11-12",
     "archived": false,
     "license": "MIT"
@@ -684,7 +684,7 @@
     "license": null
   },
   "alisa0808/vox-director": {
-    "stars": 3520,
+    "stars": 3541,
     "pushed_at": "2026-10-05",
     "archived": false,
     "license": "MIT"
@@ -702,13 +702,13 @@
     "license": "MIT"
   },
   "alpacahq/alpaca-mcp-server": {
-    "stars": 1171,
+    "stars": 1172,
     "pushed_at": "2026-11-24",
     "archived": false,
     "license": "MIT"
   },
   "alterlab-ieu/alterlab-academic-skills": {
-    "stars": 104,
+    "stars": 105,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -721,7 +721,7 @@
   },
   "alterlab-ieu/alterlab_gameforge": {
     "stars": 65,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -732,7 +732,7 @@
     "license": "MIT"
   },
   "amap-ml/longhorizon-harness": {
-    "stars": 1922,
+    "stars": 1923,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
@@ -744,13 +744,13 @@
     "license": "MIT"
   },
   "android/skills": {
-    "stars": 10960,
+    "stars": 10973,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "Apache-2.0"
   },
   "andyhuo520/vibe-knowledge": {
-    "stars": 1133,
+    "stars": 1153,
     "pushed_at": "2026-10-28",
     "archived": false,
     "license": "MIT"
@@ -780,31 +780,31 @@
     "license": "MIT"
   },
   "antfu/skills": {
-    "stars": 6137,
+    "stars": 6141,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "anthropics/claude-code-action": {
-    "stars": 10267,
+    "stars": 10282,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "anthropics/claude-code-security-review": {
-    "stars": 7324,
+    "stars": 7336,
     "pushed_at": "2026-02-11",
     "archived": false,
     "license": "MIT"
   },
   "anthropics/claude-plugins-official": {
-    "stars": 49568,
-    "pushed_at": "2026-12-10",
+    "stars": 49636,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "anthropics/skills": {
-    "stars": 206644,
+    "stars": 207046,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": null
@@ -816,7 +816,7 @@
     "license": "MIT"
   },
   "antonbabenko/terraform-skill": {
-    "stars": 2532,
+    "stars": 2533,
     "pushed_at": "2026-11-19",
     "archived": false,
     "license": null
@@ -828,31 +828,31 @@
     "license": "MIT"
   },
   "aperivue/medsci-skills": {
-    "stars": 422,
+    "stars": 424,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "apify/apify-mcp-server": {
-    "stars": 20207,
-    "pushed_at": "2026-12-10",
+    "stars": 20376,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "apify/awesome-skills": {
-    "stars": 313,
+    "stars": 314,
     "pushed_at": "2026-11-24",
     "archived": false,
     "license": "Apache-2.0"
   },
   "apiotrowski-afk/commercial-legal-pl": {
-    "stars": 203,
+    "stars": 204,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "Apache-2.0"
   },
   "appariciojunior/video-editor-skills": {
-    "stars": 522,
+    "stars": 524,
     "pushed_at": "2026-10-23",
     "archived": false,
     "license": null
@@ -864,25 +864,25 @@
     "license": null
   },
   "appautomaton/document-skills": {
-    "stars": 193,
+    "stars": 194,
     "pushed_at": "2026-10-15",
     "archived": false,
     "license": "MIT"
   },
   "appllama/appllama-skills": {
-    "stars": 5900,
+    "stars": 5961,
     "pushed_at": "2026-11-21",
     "archived": false,
     "license": "MIT"
   },
   "ar9av/obsidian-wiki": {
-    "stars": 3911,
-    "pushed_at": "2026-12-08",
+    "stars": 3941,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "ar9av/paperorchestra": {
-    "stars": 830,
+    "stars": 831,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": null
@@ -895,31 +895,31 @@
   },
   "arbiterforge/codearbiter": {
     "stars": 155,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "arch1esun/arcgentic": {
-    "stars": 199,
+    "stars": 197,
     "pushed_at": "2026-10-02",
     "archived": false,
     "license": "MIT"
   },
   "archcore-ai/archcore": {
     "stars": 80,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "arcmira/mcp": {
     "stars": 32,
-    "pushed_at": "2026-12-03",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "arjun988/blender-skills": {
-    "stars": 6595,
-    "pushed_at": "2026-11-06",
+    "stars": 6830,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
@@ -936,31 +936,31 @@
     "license": "MIT"
   },
   "artemnovitckii/claude-animation-skills": {
-    "stars": 2407,
+    "stars": 2487,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "artemnovitckii/claude-editing-skills": {
-    "stars": 146,
+    "stars": 149,
     "pushed_at": "2026-10-30",
     "archived": false,
     "license": null
   },
   "artokun/comfyui-mcp": {
-    "stars": 995,
+    "stars": 1001,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "arvindrk/extract-design-system": {
-    "stars": 389,
+    "stars": 392,
     "pushed_at": "2026-09-05",
     "archived": false,
     "license": "MIT"
   },
   "aryanutkarsh/seecode": {
-    "stars": 1143,
+    "stars": 1174,
     "pushed_at": "2026-11-24",
     "archived": false,
     "license": "MIT"
@@ -972,20 +972,20 @@
     "license": "MIT"
   },
   "ashutos1997/claude-design-auditor-skill": {
-    "stars": 105,
+    "stars": 106,
     "pushed_at": "2026-05-17",
     "archived": false,
     "license": null
   },
   "asklokesh/loki-mode": {
-    "stars": 1132,
-    "pushed_at": "2026-12-10",
+    "stars": 1134,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "assafkip/claudemy": {
-    "stars": 731,
-    "pushed_at": "2026-10-29",
+    "stars": 733,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
@@ -996,13 +996,13 @@
     "license": null
   },
   "ast-grep/agent-skill": {
-    "stars": 915,
-    "pushed_at": "2026-11-04",
+    "stars": 917,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
   },
   "astro-han/karpathy-llm-wiki": {
-    "stars": 2902,
+    "stars": 2908,
     "pushed_at": "2026-07-23",
     "archived": false,
     "license": "MIT"
@@ -1021,19 +1021,19 @@
   },
   "ateymoori/oh-my-android": {
     "stars": 170,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "athevon/genjutsu": {
-    "stars": 982,
+    "stars": 983,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": null
   },
   "atlascloudai/awesome-seedance-2.5-prompts-skills": {
-    "stars": 286,
-    "pushed_at": "2026-12-10",
+    "stars": 288,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -1044,8 +1044,8 @@
     "license": null
   },
   "atomicstrata/llm-wiki-compiler": {
-    "stars": 2316,
-    "pushed_at": "2026-12-10",
+    "stars": 2320,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1062,20 +1062,20 @@
     "license": "MIT"
   },
   "avdlee/swiftui-agent-skill": {
-    "stars": 3961,
+    "stars": 3965,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "MIT"
   },
   "avibebuilder/claude-prime": {
-    "stars": 144,
+    "stars": 145,
     "pushed_at": "2026-05-16",
     "archived": false,
     "license": "MIT"
   },
   "avifenesh/agnix": {
     "stars": 516,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -1104,43 +1104,43 @@
     "license": "MIT"
   },
   "ayghri/i-have-adhd": {
-    "stars": 65926,
+    "stars": 66082,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "azrtydxb/procoder": {
-    "stars": 212,
-    "pushed_at": "2026-12-10",
+    "stars": 213,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "b1rdmania/hinge-profile-optimizer": {
-    "stars": 107,
+    "stars": 108,
     "pushed_at": "2026-11-28",
     "archived": false,
     "license": "MIT"
   },
   "backnotprop/plannotator": {
-    "stars": 17129,
-    "pushed_at": "2026-12-10",
+    "stars": 17198,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "backnotprop/pstack": {
-    "stars": 6687,
-    "pushed_at": "2026-12-10",
+    "stars": 6854,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "baidu-netdisk/bdpan-storage": {
-    "stars": 387,
+    "stars": 391,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": "Apache-2.0"
   },
   "bananasjim/rdc-cli": {
-    "stars": 206,
+    "stars": 207,
     "pushed_at": "2026-10-23",
     "archived": false,
     "license": "MIT"
@@ -1165,12 +1165,12 @@
   },
   "beezi-ai/beezi-claude-plugin": {
     "stars": 63,
-    "pushed_at": "2026-12-02",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "behisecc/awesome-claude-skills": {
-    "stars": 10544,
+    "stars": 10546,
     "pushed_at": "2026-11-02",
     "archived": false,
     "license": null
@@ -1188,19 +1188,19 @@
     "license": "MIT"
   },
   "benjitaylor/agentation": {
-    "stars": 5644,
+    "stars": 5654,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": null
   },
   "benjitaylor/skills": {
-    "stars": 4587,
+    "stars": 4658,
     "pushed_at": "2026-11-05",
     "archived": false,
     "license": null
   },
   "bergside/awesome-design-skills": {
-    "stars": 3995,
+    "stars": 4012,
     "pushed_at": "2026-06-28",
     "archived": false,
     "license": "MIT"
@@ -1212,7 +1212,7 @@
     "license": "MIT"
   },
   "bestagentkits/motion-video-skill": {
-    "stars": 170,
+    "stars": 171,
     "pushed_at": "2026-09-28",
     "archived": false,
     "license": "MIT"
@@ -1224,7 +1224,7 @@
     "license": "MIT"
   },
   "bevibing/tutor-skills": {
-    "stars": 1457,
+    "stars": 1459,
     "pushed_at": "2026-02-28",
     "archived": false,
     "license": "MIT"
@@ -1236,7 +1236,7 @@
     "license": "MIT"
   },
   "bhanunamikaze/agentic-seo-skill": {
-    "stars": 1135,
+    "stars": 1137,
     "pushed_at": "2026-10-14",
     "archived": false,
     "license": "MIT"
@@ -1248,50 +1248,50 @@
     "license": "MIT"
   },
   "bitjaru/styleseed": {
-    "stars": 1091,
+    "stars": 1092,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "bittersecurity/vigilo": {
-    "stars": 88,
+    "stars": 89,
     "pushed_at": "2026-10-26",
     "archived": false,
     "license": null
   },
   "bitwize-music-studio/claude-ai-music-skills": {
-    "stars": 759,
+    "stars": 760,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "CC0-1.0"
   },
   "blackwell-systems/agent-lsp": {
     "stars": 195,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "blader/humanizer": {
-    "stars": 79115,
+    "stars": 79506,
     "pushed_at": "2026-11-19",
     "archived": false,
     "license": "MIT"
   },
   "blazickjp/arxiv-mcp-server": {
-    "stars": 3336,
-    "pushed_at": "2026-11-14",
+    "stars": 3337,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "bloopai/vibe-kanban": {
-    "stars": 28961,
+    "stars": 28974,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": "Apache-2.0"
   },
   "blotato/contentskills": {
-    "stars": 638,
-    "pushed_at": "2026-12-10",
+    "stars": 663,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1302,7 +1302,7 @@
     "license": null
   },
   "borghei/claude-skills": {
-    "stars": 1323,
+    "stars": 1332,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": null
@@ -1320,25 +1320,25 @@
     "license": "Apache-2.0"
   },
   "bradautomates/claude-video": {
-    "stars": 23283,
+    "stars": 23368,
     "pushed_at": "2026-09-25",
     "archived": false,
     "license": "MIT"
   },
   "bradautomates/content-ideas": {
-    "stars": 283,
+    "stars": 284,
     "pushed_at": "2026-05-30",
     "archived": false,
     "license": "MIT"
   },
   "brajendrak00068/agentic-ai-video-production": {
     "stars": 14,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "breferrari/obsidian-mind": {
-    "stars": 5594,
+    "stars": 5598,
     "pushed_at": "2026-10-17",
     "archived": false,
     "license": "MIT"
@@ -1356,31 +1356,31 @@
     "license": "MIT"
   },
   "browser-act/skills": {
-    "stars": 6485,
+    "stars": 6492,
     "pushed_at": "2026-11-04",
     "archived": false,
     "license": "MIT"
   },
   "browser-use/browser-harness": {
-    "stars": 19440,
-    "pushed_at": "2026-12-09",
+    "stars": 19451,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "browser-use/video-use": {
-    "stars": 32180,
+    "stars": 32231,
     "pushed_at": "2026-10-08",
     "archived": false,
     "license": "MIT"
   },
   "browsermcp/mcp": {
-    "stars": 7471,
+    "stars": 7476,
     "pushed_at": "2026-11-12",
     "archived": false,
     "license": "Apache-2.0"
   },
   "bubblebrainbb/bb-video": {
-    "stars": 280,
+    "stars": 282,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": "MIT"
@@ -1416,7 +1416,7 @@
     "license": "MIT"
   },
   "bytebase/dbhub": {
-    "stars": 4116,
+    "stars": 4124,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -1440,7 +1440,7 @@
     "license": "MIT"
   },
   "callstackincubator/agent-skills": {
-    "stars": 1726,
+    "stars": 1727,
     "pushed_at": "2026-10-08",
     "archived": false,
     "license": "MIT"
@@ -1458,19 +1458,19 @@
     "license": "MIT"
   },
   "career-ops-hq/career-ops": {
-    "stars": 87793,
-    "pushed_at": "2026-12-10",
+    "stars": 87949,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "carnot-tech/jinba-consulting-pptx-skill": {
-    "stars": 1691,
+    "stars": 1698,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": null
   },
   "caru-ini/stack-diagram": {
-    "stars": 3188,
+    "stars": 3199,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -1482,13 +1482,13 @@
     "license": "MIT"
   },
   "cathrynlavery/diagram-design": {
-    "stars": 81269,
+    "stars": 81504,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "cbrock84/headcount": {
-    "stars": 2622,
+    "stars": 2627,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
@@ -1500,8 +1500,8 @@
     "license": "MIT"
   },
   "ccch1mneyyy/dsh-tui": {
-    "stars": 8881,
-    "pushed_at": "2026-12-10",
+    "stars": 8917,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1530,26 +1530,26 @@
     "license": "MIT"
   },
   "charlie947/motion-graphics-skills": {
-    "stars": 972,
+    "stars": 985,
     "pushed_at": "2026-10-11",
     "archived": false,
     "license": "MIT"
   },
   "chekusu/yobiru": {
-    "stars": 433,
-    "pushed_at": "2026-12-09",
+    "stars": 434,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "chengyi-ai/native-subtitle-quote-image": {
-    "stars": 3043,
+    "stars": 3042,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "chengzhi-c/natural-talk": {
     "stars": 135,
-    "pushed_at": "2026-11-21",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1560,14 +1560,14 @@
     "license": "Apache-2.0"
   },
   "chipfighter/context-attachment-manager": {
-    "stars": 847,
-    "pushed_at": "2026-12-09",
+    "stars": 849,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "chrisbanes/skills": {
     "stars": 1184,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -1578,8 +1578,8 @@
     "license": "MIT"
   },
   "chromedevtools/chrome-devtools-mcp": {
-    "stars": 63267,
-    "pushed_at": "2026-12-10",
+    "stars": 63379,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -1590,13 +1590,13 @@
     "license": "MIT"
   },
   "chuspeeism/dashi-ppt-skill": {
-    "stars": 11744,
+    "stars": 11771,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "ciembor/agent-rules-books": {
-    "stars": 3480,
+    "stars": 3487,
     "pushed_at": "2026-09-10",
     "archived": false,
     "license": "MIT"
@@ -1608,25 +1608,25 @@
     "license": "Apache-2.0"
   },
   "ckryptickunal/opendesigner": {
-    "stars": 240,
+    "stars": 243,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "click6067-ship-it/token-tv": {
-    "stars": 212,
+    "stars": 215,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "clickhouse/loom": {
-    "stars": 306,
-    "pushed_at": "2026-12-10",
+    "stars": 312,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "cloudai-x/threejs-skills": {
-    "stars": 5091,
+    "stars": 5134,
     "pushed_at": "2026-10-19",
     "archived": false,
     "license": "MIT"
@@ -1638,19 +1638,19 @@
     "license": "MIT"
   },
   "cloudflare/security-audit-skill": {
-    "stars": 84097,
+    "stars": 84832,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "cloudflare/skills": {
-    "stars": 3648,
+    "stars": 3653,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "cloveric/claude-drawing-skill": {
-    "stars": 622,
+    "stars": 645,
     "pushed_at": "2026-11-08",
     "archived": false,
     "license": "MIT"
@@ -1662,14 +1662,14 @@
     "license": null
   },
   "code-yeongyu/oh-my-openagent": {
-    "stars": 71444,
-    "pushed_at": "2026-12-10",
+    "stars": 71477,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "codenamev/ai-software-architect": {
     "stars": 83,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -1698,7 +1698,7 @@
     "license": "MIT"
   },
   "coji/natural-japanese": {
-    "stars": 2118,
+    "stars": 2123,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "MIT"
@@ -1717,7 +1717,7 @@
   },
   "colibird-ai/local-mcp-releases": {
     "stars": 85,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1728,7 +1728,7 @@
     "license": "MIT"
   },
   "community-access/accessibility-agents": {
-    "stars": 472,
+    "stars": 474,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -1740,31 +1740,31 @@
     "license": null
   },
   "composiohq/awesome-claude-skills": {
-    "stars": 81376,
+    "stars": 81455,
     "pushed_at": "2026-09-18",
     "archived": false,
     "license": null
   },
   "conardli/garden-skills": {
-    "stars": 16536,
+    "stars": 16582,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "conorbronsdon/avoid-ai-writing": {
-    "stars": 6641,
+    "stars": 6670,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "conorluddy/ios-simulator-skill": {
-    "stars": 1359,
+    "stars": 1360,
     "pushed_at": "2026-11-08",
     "archived": false,
     "license": "MIT"
   },
   "continuum-ai-corp/orcareplay": {
-    "stars": 1302,
+    "stars": 1303,
     "pushed_at": "2026-10-01",
     "archived": false,
     "license": "Apache-2.0"
@@ -1776,26 +1776,26 @@
     "license": "MIT"
   },
   "coplaydev/unity-mcp": {
-    "stars": 16577,
+    "stars": 16604,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
   },
   "coreyhaines31/makerskills": {
-    "stars": 983,
+    "stars": 985,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "coreyhaines31/marketingskills": {
-    "stars": 65587,
-    "pushed_at": "2026-12-09",
+    "stars": 65770,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "corezoid/corezoid-ai-plugin": {
     "stars": 75,
-    "pushed_at": "2026-12-06",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1807,7 +1807,7 @@
   },
   "costiash/claude-code-docs": {
     "stars": 59,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -1842,19 +1842,19 @@
     "license": "MIT"
   },
   "cth9191/animate": {
-    "stars": 2904,
+    "stars": 2920,
     "pushed_at": "2026-10-05",
     "archived": false,
     "license": "MIT"
   },
   "cuellarfr/design-skills": {
-    "stars": 145,
+    "stars": 147,
     "pushed_at": "2026-09-30",
     "archived": false,
     "license": "MIT"
   },
   "cuongyd196/auto-compare-video": {
-    "stars": 232,
+    "stars": 234,
     "pushed_at": "2026-09-23",
     "archived": false,
     "license": null
@@ -1872,19 +1872,19 @@
     "license": "MIT"
   },
   "cynthia-wlan9509/offline-game-revival": {
-    "stars": 166,
+    "stars": 168,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   },
   "czlonkowski/n8n-mcp": {
-    "stars": 23370,
+    "stars": 23369,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "czlonkowski/n8n-skills": {
-    "stars": 6780,
+    "stars": 6783,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -1902,25 +1902,25 @@
     "license": "MIT"
   },
   "dammyjay93/interface-design": {
-    "stars": 6117,
+    "stars": 6124,
     "pushed_at": "2026-06-20",
     "archived": false,
     "license": "MIT"
   },
   "danjdewhurst/story-skills": {
-    "stars": 515,
+    "stars": 518,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "data-goblin/claude-code-filetree": {
-    "stars": 544,
-    "pushed_at": "2026-12-10",
+    "stars": 546,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "datadrivenconstruction/ddc_skills_for_ai_agents_in_construction": {
-    "stars": 488,
+    "stars": 492,
     "pushed_at": "2026-10-19",
     "archived": false,
     "license": "MIT"
@@ -1932,13 +1932,13 @@
     "license": "BSD-3-Clause"
   },
   "datawithbaraa/claude-code-data-engineering-skills": {
-    "stars": 135,
+    "stars": 136,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "MIT"
   },
   "daveebbelaar/bama": {
-    "stars": 2249,
+    "stars": 2255,
     "pushed_at": "2026-11-05",
     "archived": false,
     "license": "MIT"
@@ -1950,14 +1950,14 @@
     "license": null
   },
   "daviddtech/ai-trading-agent": {
-    "stars": 108,
+    "stars": 109,
     "pushed_at": "2026-09-11",
     "archived": false,
     "license": "MIT"
   },
   "davila7/claude-code-templates": {
-    "stars": 34946,
-    "pushed_at": "2026-12-10",
+    "stars": 34967,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -1980,7 +1980,7 @@
     "license": null
   },
   "ddkbs/sketchy": {
-    "stars": 562,
+    "stars": 566,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -1992,8 +1992,8 @@
     "license": null
   },
   "deanpeters/product-manager-skills": {
-    "stars": 8326,
-    "pushed_at": "2026-12-07",
+    "stars": 8336,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -2004,13 +2004,13 @@
     "license": "MIT"
   },
   "dembrandt/dembrandt-skills": {
-    "stars": 256,
+    "stars": 257,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "denissergeevitch/agents-best-practices": {
-    "stars": 2457,
+    "stars": 2459,
     "pushed_at": "2026-10-19",
     "archived": false,
     "license": "MIT"
@@ -2034,26 +2034,26 @@
     "license": "MIT"
   },
   "dicklesworthstone/destructive_command_guard": {
-    "stars": 6425,
+    "stars": 6428,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": null
   },
   "dickwu/apple-design-skill": {
-    "stars": 7579,
+    "stars": 7763,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "diego3g/craft": {
-    "stars": 576,
+    "stars": 579,
     "pushed_at": "2026-11-23",
     "archived": false,
     "license": null
   },
   "dietrichgebert/ponytail": {
-    "stars": 208358,
-    "pushed_at": "2026-12-10",
+    "stars": 209128,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -2064,7 +2064,7 @@
     "license": "MIT"
   },
   "diffusionstudio/lottie": {
-    "stars": 5891,
+    "stars": 5898,
     "pushed_at": "2026-07-25",
     "archived": false,
     "license": "MIT"
@@ -2076,19 +2076,19 @@
     "license": null
   },
   "digitalsamba/claude-code-video-toolkit": {
-    "stars": 2998,
-    "pushed_at": "2026-12-10",
+    "stars": 3005,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "dimillian/skills": {
-    "stars": 4054,
+    "stars": 4055,
     "pushed_at": "2026-03-29",
     "archived": false,
     "license": "MIT"
   },
   "disler/claude-code-hooks-mastery": {
-    "stars": 4003,
+    "stars": 4001,
     "pushed_at": "2026-03-04",
     "archived": false,
     "license": null
@@ -2100,13 +2100,13 @@
     "license": "MIT"
   },
   "dmmulroy/anti-slop": {
-    "stars": 6698,
+    "stars": 6710,
     "pushed_at": "2026-11-20",
     "archived": false,
     "license": "MIT"
   },
   "dmoshehun-prog/learn-from-materials": {
-    "stars": 1606,
+    "stars": 1627,
     "pushed_at": "2026-10-19",
     "archived": false,
     "license": "MIT"
@@ -2124,43 +2124,43 @@
     "license": "MIT"
   },
   "doginfantry/claude-skill-management-consultant-b1": {
-    "stars": 181,
+    "stars": 183,
     "pushed_at": "2026-09-21",
     "archived": false,
     "license": null
   },
   "dohyun468/claw-hwp": {
     "stars": 236,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "dojocodinglabs/remotion-superpowers": {
-    "stars": 204,
-    "pushed_at": "2026-12-10",
+    "stars": 206,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "dominikmartn/hue": {
-    "stars": 975,
+    "stars": 976,
     "pushed_at": "2026-11-10",
     "archived": false,
     "license": "MIT"
   },
   "dongshuyan/compass-skills": {
     "stars": 773,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "dontbesilent2025/dbskill": {
-    "stars": 11717,
+    "stars": 11721,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
   },
   "dozentwelve/papermorph": {
-    "stars": 2906,
+    "stars": 2996,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
@@ -2173,54 +2173,54 @@
   },
   "dspv/caprock": {
     "stars": 64,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "dunhkpcc/claude-guardian": {
-    "stars": 2508,
+    "stars": 2515,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "GPL-3.0"
   },
   "duyunzhoudyz/dyz-gongwen-skills": {
-    "stars": 1049,
+    "stars": 1050,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": null
   },
   "e2e-inc/e2e": {
-    "stars": 15005,
-    "pushed_at": "2026-12-10",
+    "stars": 15043,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "earthtojake/text-to-cad": {
-    "stars": 28419,
-    "pushed_at": "2026-12-10",
+    "stars": 28526,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "eatmoreduck/boss-zhipin-scraper": {
-    "stars": 1871,
+    "stars": 1876,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
   },
   "eduardo-sl/go-agent-skills": {
-    "stars": 90,
+    "stars": 92,
     "pushed_at": "2026-10-15",
     "archived": false,
     "license": "MIT"
   },
   "educlopez/ui-craft": {
-    "stars": 512,
-    "pushed_at": "2026-12-05",
+    "stars": 516,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "egonex-ai/understand-anything": {
-    "stars": 96081,
+    "stars": 96191,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -2232,7 +2232,7 @@
     "license": "MIT"
   },
   "ehmo/platform-design-skills": {
-    "stars": 690,
+    "stars": 693,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -2244,25 +2244,25 @@
     "license": "MIT"
   },
   "el4cteo/blender-skills": {
-    "stars": 5583,
+    "stars": 5676,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "el4cteo/fast-anything": {
-    "stars": 7203,
+    "stars": 7266,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
   },
   "elementalsouls/claude-bughunter": {
-    "stars": 37272,
-    "pushed_at": "2026-12-10",
+    "stars": 37555,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "elithril/blender-kiln": {
-    "stars": 267,
+    "stars": 270,
     "pushed_at": "2026-11-23",
     "archived": false,
     "license": "MIT"
@@ -2286,20 +2286,20 @@
     "license": "MIT"
   },
   "emilkowalski/skills": {
-    "stars": 64415,
+    "stars": 64703,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "emily2040/seedance-2.0": {
-    "stars": 8592,
+    "stars": 8602,
     "pushed_at": "2026-10-03",
     "archived": false,
     "license": "MIT"
   },
   "emotixco/claude-skills-founder": {
-    "stars": 1009,
-    "pushed_at": "2026-12-08",
+    "stars": 1018,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
@@ -2310,7 +2310,7 @@
     "license": "MIT"
   },
   "enesozturk/dimensional-drawing": {
-    "stars": 2373,
+    "stars": 2375,
     "pushed_at": "2026-10-24",
     "archived": false,
     "license": "MIT"
@@ -2322,13 +2322,13 @@
     "license": "MIT"
   },
   "epoko77-ai/im-not-ai": {
-    "stars": 6992,
+    "stars": 7030,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "erensrtky/cogit": {
-    "stars": 226,
+    "stars": 227,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -2340,19 +2340,19 @@
     "license": "MIT"
   },
   "ergrelet/windiff": {
-    "stars": 398,
-    "pushed_at": "2026-12-09",
+    "stars": 397,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "GPL-3.0"
   },
   "ericjujianzou/rederive": {
-    "stars": 2468,
+    "stars": 2511,
     "pushed_at": "2026-11-19",
     "archived": false,
     "license": "MIT"
   },
   "erictechpro/super-board": {
-    "stars": 810,
+    "stars": 816,
     "pushed_at": "2026-10-29",
     "archived": false,
     "license": "MIT"
@@ -2364,31 +2364,31 @@
     "license": "MIT"
   },
   "eriemon/verilog-generator": {
-    "stars": 367,
+    "stars": 368,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "Apache-2.0"
   },
   "erkamyaman/safe-anything": {
-    "stars": 1111,
-    "pushed_at": "2026-12-09",
+    "stars": 1129,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "erkamyaman/unslop-anything": {
-    "stars": 3507,
-    "pushed_at": "2026-12-10",
+    "stars": 3560,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "eternityspring/reelbench-skills": {
-    "stars": 1281,
+    "stars": 1283,
     "pushed_at": "2026-11-09",
     "archived": false,
     "license": "Apache-2.0"
   },
   "eternityspring/shuohao-skills": {
-    "stars": 7630,
+    "stars": 7648,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
@@ -2400,13 +2400,13 @@
     "license": "Apache-2.0"
   },
   "eugeniughelbur/obsidian-second-brain": {
-    "stars": 5633,
-    "pushed_at": "2026-12-09",
+    "stars": 5645,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "evanca/flutter-ai-rules": {
-    "stars": 679,
+    "stars": 678,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -2418,32 +2418,32 @@
     "license": "MIT"
   },
   "everyinfra/seo-skills": {
-    "stars": 1313,
-    "pushed_at": "2026-12-10",
+    "stars": 1346,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "evolsb/claude-legal-skill": {
-    "stars": 532,
+    "stars": 533,
     "pushed_at": "2026-07-23",
     "archived": false,
     "license": "MIT"
   },
   "executeautomation/mcp-playwright": {
-    "stars": 5687,
+    "stars": 5685,
     "pushed_at": "2025-12-13",
     "archived": false,
     "license": "MIT"
   },
   "exmergo/dex": {
     "stars": 166,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "expo/skills": {
-    "stars": 4378,
-    "pushed_at": "2026-12-10",
+    "stars": 4397,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -2466,13 +2466,13 @@
     "license": "MIT"
   },
   "fahniazz/claude-shorts-skills": {
-    "stars": 641,
-    "pushed_at": "2026-12-08",
+    "stars": 658,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "fatihaydost/brand-identity-skill": {
-    "stars": 571,
+    "stars": 573,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -2496,7 +2496,7 @@
     "license": "MIT"
   },
   "fcakyon/labrat": {
-    "stars": 501,
+    "stars": 502,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -2508,19 +2508,19 @@
     "license": null
   },
   "feichanggege/ecommerce-visual-copywriting-skill": {
-    "stars": 1725,
+    "stars": 1742,
     "pushed_at": "2026-10-30",
     "archived": false,
     "license": "MIT"
   },
   "feitangyuan/onetake": {
-    "stars": 5095,
+    "stars": 5142,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": null
   },
   "felipebasurto/unslop-ui": {
-    "stars": 1135,
+    "stars": 1171,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "MIT"
@@ -2532,7 +2532,7 @@
     "license": "MIT"
   },
   "fengshao1227/ccg-workflow": {
-    "stars": 6002,
+    "stars": 6007,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -2544,26 +2544,26 @@
     "license": "MIT"
   },
   "ferdinandobons/startup-skill": {
-    "stars": 1351,
+    "stars": 1353,
     "pushed_at": "2026-07-01",
     "archived": false,
     "license": "MIT"
   },
   "filtalgo/filtmall-shopping-skill": {
-    "stars": 851,
+    "stars": 861,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "Apache-2.0"
   },
   "fiorastudio/buddy": {
     "stars": 121,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "firebase/agent-skills": {
     "stars": 545,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -2574,8 +2574,8 @@
     "license": "MIT"
   },
   "firecrawl/firecrawl-mcp-server": {
-    "stars": 8038,
-    "pushed_at": "2026-12-10",
+    "stars": 8040,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -2610,19 +2610,19 @@
     "license": "MIT"
   },
   "frappucc1no/recall-loom": {
-    "stars": 152,
+    "stars": 151,
     "pushed_at": "2026-08-06",
     "archived": false,
     "license": "Apache-2.0"
   },
   "free-revalution/aigc-detector-pro": {
-    "stars": 174,
+    "stars": 175,
     "pushed_at": "2026-06-02",
     "archived": false,
     "license": "MIT"
   },
   "gabberflast/academic-pptx-skill": {
-    "stars": 1839,
+    "stars": 1845,
     "pushed_at": "2026-07-14",
     "archived": false,
     "license": "MIT"
@@ -2634,13 +2634,13 @@
     "license": "MIT"
   },
   "galleonlabs/hypergrok-trading-desk": {
-    "stars": 686,
-    "pushed_at": "2026-12-09",
+    "stars": 692,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "gamedev-skills/awesome-gamedev-agent-skills": {
-    "stars": 14311,
+    "stars": 14676,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "Apache-2.0"
@@ -2652,13 +2652,13 @@
     "license": "MIT"
   },
   "gazmagik/iso-24495": {
-    "stars": 216,
-    "pushed_at": "2026-12-09",
+    "stars": 217,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "gcpdev/llm-council-skill": {
-    "stars": 529,
+    "stars": 530,
     "pushed_at": "2026-01-08",
     "archived": false,
     "license": "MIT"
@@ -2671,7 +2671,7 @@
   },
   "geekjourneyx/ai-daily-skill": {
     "stars": 243,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -2682,7 +2682,7 @@
     "license": null
   },
   "geekjourneyx/md2wechat-skill": {
-    "stars": 3846,
+    "stars": 3845,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": null
@@ -2694,7 +2694,7 @@
     "license": "Apache-2.0"
   },
   "gen-verse/recuris": {
-    "stars": 283,
+    "stars": 284,
     "pushed_at": "2026-08-30",
     "archived": false,
     "license": "Apache-2.0"
@@ -2724,8 +2724,8 @@
     "license": "Apache-2.0"
   },
   "getsentry/toolkit": {
-    "stars": 989,
-    "pushed_at": "2026-12-10",
+    "stars": 990,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -2742,20 +2742,20 @@
     "license": "MIT"
   },
   "github/awesome-copilot": {
-    "stars": 42008,
-    "pushed_at": "2026-12-10",
+    "stars": 42041,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "github/gh-aw": {
-    "stars": 5817,
-    "pushed_at": "2026-12-10",
+    "stars": 5821,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "github/spec-kit": {
-    "stars": 154943,
-    "pushed_at": "2026-12-10",
+    "stars": 155128,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -2796,74 +2796,74 @@
     "license": "MIT"
   },
   "gomarble-ai/marketing-agent": {
-    "stars": 28,
+    "stars": 29,
     "pushed_at": "2026-11-27",
     "archived": false,
     "license": "MIT"
   },
   "gonzalezpazmonica/savia": {
     "stars": 52,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "google-github-actions/run-gemini-cli": {
-    "stars": 2154,
+    "stars": 2156,
     "pushed_at": "2026-11-29",
     "archived": false,
     "license": "Apache-2.0"
   },
   "google-labs-code/design.md": {
-    "stars": 29865,
+    "stars": 29919,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "google-labs-code/stitch-skills": {
-    "stars": 17700,
+    "stars": 17823,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "google/adk-recipes": {
-    "stars": 10780,
-    "pushed_at": "2026-12-09",
+    "stars": 10785,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "google/agents-cli": {
-    "stars": 6549,
+    "stars": 6556,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
   },
   "google/elephant-goldfish-model": {
-    "stars": 26540,
-    "pushed_at": "2026-12-10",
+    "stars": 26765,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "google/skills": {
-    "stars": 25896,
-    "pushed_at": "2026-12-10",
+    "stars": 25961,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "googlechrome/modern-web-guidance": {
-    "stars": 30061,
+    "stars": 30206,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "Apache-2.0"
   },
   "googlecloudplatform/cloud-run-mcp": {
     "stars": 643,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "googleworkspace/cli": {
-    "stars": 32712,
-    "pushed_at": "2026-12-05",
+    "stars": 32736,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -2874,7 +2874,7 @@
     "license": "MIT"
   },
   "gosom/google-maps-scraper": {
-    "stars": 8724,
+    "stars": 8743,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
@@ -2886,7 +2886,7 @@
     "license": "MIT"
   },
   "goul4rt/lgpd-skills": {
-    "stars": 360,
+    "stars": 362,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -2910,7 +2910,7 @@
     "license": "Apache-2.0"
   },
   "greensock/gsap-skills": {
-    "stars": 19773,
+    "stars": 19820,
     "pushed_at": "2026-07-29",
     "archived": false,
     "license": "MIT"
@@ -2928,7 +2928,7 @@
     "license": "MIT"
   },
   "gulucaptain/best-paper-writing-skill": {
-    "stars": 1629,
+    "stars": 1648,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": null
@@ -2940,8 +2940,8 @@
     "license": "MIT"
   },
   "gwittebolle/claude-carbon": {
-    "stars": 273,
-    "pushed_at": "2026-12-10",
+    "stars": 275,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -2964,13 +2964,13 @@
     "license": "MIT"
   },
   "haiderfarooq3/paper-reel": {
-    "stars": 165,
+    "stars": 167,
     "pushed_at": "2026-10-27",
     "archived": false,
     "license": "MIT"
   },
   "haidrrrry/claude-remotion-skill": {
-    "stars": 1726,
+    "stars": 1754,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -2982,13 +2982,13 @@
     "license": "MIT"
   },
   "hainrixz/the-architect": {
-    "stars": 600,
+    "stars": 601,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "hamen/material-3-skill": {
-    "stars": 1658,
+    "stars": 1662,
     "pushed_at": "2026-07-15",
     "archived": false,
     "license": "MIT"
@@ -3000,7 +3000,7 @@
     "license": "MIT"
   },
   "hardikpandya/stop-slop": {
-    "stars": 19550,
+    "stars": 19576,
     "pushed_at": "2026-03-17",
     "archived": false,
     "license": "MIT"
@@ -3012,7 +3012,7 @@
     "license": null
   },
   "harshaneel/humanize": {
-    "stars": 671,
+    "stars": 670,
     "pushed_at": "2026-09-22",
     "archived": false,
     "license": "MIT"
@@ -3025,18 +3025,18 @@
   },
   "hashicorp/terraform-mcp-server": {
     "stars": 1565,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MPL-2.0"
   },
   "haydenschmitty/floorplan": {
-    "stars": 7869,
+    "stars": 8007,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
   },
   "heliocosta-dev/revenue-centric-design": {
-    "stars": 1183,
+    "stars": 1184,
     "pushed_at": "2026-09-04",
     "archived": false,
     "license": null
@@ -3048,7 +3048,7 @@
     "license": "MIT"
   },
   "hellosverre/claude-skins": {
-    "stars": 370,
+    "stars": 372,
     "pushed_at": "2026-11-22",
     "archived": false,
     "license": "MIT"
@@ -3066,43 +3066,43 @@
     "license": "Apache-2.0"
   },
   "hex/claude-council": {
-    "stars": 980,
+    "stars": 982,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "heychengc/vibe-knowledge-film": {
-    "stars": 1912,
+    "stars": 1937,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": null
   },
   "heychengc/wallstreet-explainer": {
-    "stars": 1536,
+    "stars": 1542,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": null
   },
   "heycubit/effortless": {
-    "stars": 393,
+    "stars": 397,
     "pushed_at": "2026-10-23",
     "archived": false,
     "license": "MIT"
   },
   "heygen-com/hyperframes": {
-    "stars": 98272,
-    "pushed_at": "2026-12-10",
+    "stars": 98670,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "heygen-com/skills": {
-    "stars": 600,
+    "stars": 601,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "heyixuan2/bambu-studio-ai": {
-    "stars": 315,
+    "stars": 318,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -3114,7 +3114,7 @@
     "license": "Apache-2.0"
   },
   "higgsfield-ai/skills": {
-    "stars": 2174,
+    "stars": 2180,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
@@ -3126,19 +3126,19 @@
     "license": "MIT"
   },
   "hkustdial/ducktor": {
-    "stars": 169,
+    "stars": 176,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": null
   },
   "houseofmvps/ultraship": {
-    "stars": 123,
+    "stars": 124,
     "pushed_at": "2026-07-08",
     "archived": false,
     "license": "MIT"
   },
   "howseen-ai/claude-motion-design": {
-    "stars": 944,
+    "stars": 947,
     "pushed_at": "2026-10-04",
     "archived": false,
     "license": "MIT"
@@ -3150,7 +3150,7 @@
     "license": "MIT"
   },
   "huangchihhungleo/claude-real-video": {
-    "stars": 2419,
+    "stars": 2425,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
@@ -3163,7 +3163,7 @@
   },
   "huggingface/skills": {
     "stars": 11494,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -3174,13 +3174,13 @@
     "license": "MIT"
   },
   "hugohe3/ppt-master": {
-    "stars": 83742,
-    "pushed_at": "2026-12-10",
+    "stars": 83958,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "huifer/claude-ally-health": {
-    "stars": 975,
+    "stars": 977,
     "pushed_at": "2026-07-16",
     "archived": false,
     "license": "MIT"
@@ -3192,7 +3192,7 @@
     "license": "MIT"
   },
   "humanlayer/skills": {
-    "stars": 6101,
+    "stars": 6105,
     "pushed_at": "2026-11-01",
     "archived": false,
     "license": "MIT"
@@ -3210,50 +3210,50 @@
     "license": "MIT"
   },
   "hyhmrright/brooks-lint": {
-    "stars": 1613,
+    "stars": 1616,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "hyperfx-ai/marketing-skills": {
-    "stars": 140,
+    "stars": 141,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "iamumeransari/claude-show-your-work": {
-    "stars": 346,
+    "stars": 347,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "iart-ai/explainer-video-skills": {
-    "stars": 227,
+    "stars": 230,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "iart-ai/motion-design-skills": {
-    "stars": 314,
+    "stars": 316,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "iart-ai/motion-skills": {
-    "stars": 2888,
+    "stars": 2940,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "iart-ai/web-animation-skills": {
-    "stars": 134,
+    "stars": 136,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "ibelick/ui-skills": {
-    "stars": 12038,
-    "pushed_at": "2026-12-07",
+    "stars": 12086,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -3264,8 +3264,8 @@
     "license": "AGPL-3.0"
   },
   "ihor-sokoliuk/mcp-searxng": {
-    "stars": 1413,
-    "pushed_at": "2026-12-09",
+    "stars": 1416,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
@@ -3288,25 +3288,25 @@
     "license": "MIT"
   },
   "illyism/seo-skills": {
-    "stars": 2362,
+    "stars": 2371,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
   },
   "ilyautov/humanizer-ru": {
-    "stars": 661,
+    "stars": 663,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "imbad0202/academic-research-skills": {
-    "stars": 60362,
-    "pushed_at": "2026-12-10",
+    "stars": 60457,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "imbad0202/academic-research-skills-codex": {
-    "stars": 15695,
+    "stars": 15724,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": null
@@ -3318,7 +3318,7 @@
     "license": "MIT"
   },
   "img2threejs/img2threejs": {
-    "stars": 22968,
+    "stars": 23035,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
@@ -3336,13 +3336,13 @@
     "license": "Unlicense"
   },
   "indranilbanerjee/digital-marketing-pro": {
-    "stars": 1018,
+    "stars": 1022,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "infinri/writ": {
-    "stars": 335,
+    "stars": 337,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -3372,8 +3372,8 @@
     "license": "Apache-2.0"
   },
   "innei/artideck": {
-    "stars": 1206,
-    "pushed_at": "2026-12-10",
+    "stars": 1214,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -3384,7 +3384,7 @@
     "license": "MIT"
   },
   "internet-court/internet-court-skill": {
-    "stars": 7276,
+    "stars": 7278,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": null
@@ -3415,24 +3415,24 @@
   },
   "ivan-magda/claude-code-plugin-template": {
     "stars": 72,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "jabrena/plinth": {
     "stars": 469,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "jackson-cmd/claude-multi-desktop": {
-    "stars": 614,
+    "stars": 619,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   },
   "jackwener/opencli": {
-    "stars": 33078,
+    "stars": 33143,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
@@ -3456,98 +3456,98 @@
     "license": "MIT"
   },
   "jakeschincariol/arena-skill": {
-    "stars": 1729,
+    "stars": 1733,
     "pushed_at": "2026-09-27",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/console-skill": {
-    "stars": 559,
+    "stars": 562,
     "pushed_at": "2026-10-22",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/day-trader-skill": {
-    "stars": 11645,
+    "stars": 11774,
     "pushed_at": "2026-10-20",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/founder-skill": {
-    "stars": 6381,
+    "stars": 6447,
     "pushed_at": "2026-10-07",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/hunter-skill": {
-    "stars": 137,
+    "stars": 138,
     "pushed_at": "2026-10-15",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/linkedin-agent-skill": {
-    "stars": 4370,
+    "stars": 4394,
     "pushed_at": "2026-09-17",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/master-skills": {
-    "stars": 237,
+    "stars": 239,
     "pushed_at": "2026-10-04",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/promptmaster-skill": {
-    "stars": 130,
+    "stars": 131,
     "pushed_at": "2026-08-29",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/replica-skill": {
-    "stars": 11952,
+    "stars": 12025,
     "pushed_at": "2026-10-03",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/seed-skill": {
-    "stars": 385,
+    "stars": 392,
     "pushed_at": "2026-11-01",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/trader-skill": {
-    "stars": 2483,
+    "stars": 2500,
     "pushed_at": "2026-10-14",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/whale-skill": {
-    "stars": 180,
+    "stars": 182,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/x-agent-skill": {
-    "stars": 143,
+    "stars": 144,
     "pushed_at": "2026-09-29",
     "archived": false,
     "license": "MIT"
   },
   "jakeschincariol/youtube-agent-skill": {
-    "stars": 9478,
+    "stars": 9601,
     "pushed_at": "2026-09-16",
     "archived": false,
     "license": "MIT"
   },
   "jakubkrehel/make-interfaces-feel-better": {
-    "stars": 4582,
+    "stars": 4595,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "jakubkrehel/skills": {
-    "stars": 13941,
-    "pushed_at": "2026-12-10",
+    "stars": 14003,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -3558,20 +3558,20 @@
     "license": "MIT"
   },
   "janestreet/agent_skills": {
-    "stars": 18194,
+    "stars": 18322,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
   },
   "jangtrinh/design-os-3d-blender": {
     "stars": 144,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "jangtrinh/design-os-studio": {
-    "stars": 134,
-    "pushed_at": "2026-12-09",
+    "stars": 163,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -3594,7 +3594,7 @@
     "license": "MIT"
   },
   "jaredrhod/ai-memory-vault": {
-    "stars": 762,
+    "stars": 763,
     "pushed_at": "2026-08-31",
     "archived": false,
     "license": "CC-BY-SA-4.0"
@@ -3607,42 +3607,42 @@
   },
   "jasoncolapietro/suede-creator-skills": {
     "stars": 122,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "jayantdevkar/claude-code-karma": {
     "stars": 342,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "jaypokale/chisle": {
-    "stars": 1349,
-    "pushed_at": "2026-12-09",
+    "stars": 1351,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "jcodesmore/ai-website-cloner-template": {
-    "stars": 40979,
-    "pushed_at": "2026-12-10",
+    "stars": 41024,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "jdhruv14/line-art-animation": {
-    "stars": 1619,
+    "stars": 1631,
     "pushed_at": "2026-11-28",
     "archived": false,
     "license": "MIT"
   },
   "jeffallan/claude-skills": {
-    "stars": 12654,
+    "stars": 12665,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "jensheitmann/humanizer-stack": {
-    "stars": 393,
+    "stars": 394,
     "pushed_at": "2026-07-24",
     "archived": false,
     "license": null
@@ -3654,7 +3654,7 @@
     "license": "Apache-2.0"
   },
   "jezweb/claude-skills": {
-    "stars": 1142,
+    "stars": 1144,
     "pushed_at": "2026-10-09",
     "archived": false,
     "license": "MIT"
@@ -3672,37 +3672,37 @@
     "license": "MIT"
   },
   "jianshuo/claude-skills": {
-    "stars": 149,
+    "stars": 150,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": "MIT"
   },
   "jimliu/baoyu-skills": {
-    "stars": 28345,
+    "stars": 28369,
     "pushed_at": "2026-11-20",
     "archived": false,
     "license": "MIT"
   },
   "jimmylv/bibigpt-skill": {
-    "stars": 152,
+    "stars": 154,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "jmagly/aiwg": {
     "stars": 237,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "jnmetacode/ai-shortfilm-prompts": {
-    "stars": 601,
+    "stars": 602,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "jnmetacode/shellward": {
-    "stars": 141,
+    "stars": 142,
     "pushed_at": "2026-09-28",
     "archived": false,
     "license": "Apache-2.0"
@@ -3714,8 +3714,8 @@
     "license": "MIT"
   },
   "johell1ns/browser-search": {
-    "stars": 556,
-    "pushed_at": "2026-10-22",
+    "stars": 557,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -3732,19 +3732,19 @@
     "license": "MIT"
   },
   "jordanrendric/claude-video-vision": {
-    "stars": 1582,
+    "stars": 1584,
     "pushed_at": "2026-10-14",
     "archived": false,
     "license": "MIT"
   },
   "joshuayoes/ios-simulator-mcp": {
-    "stars": 2243,
+    "stars": 2244,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "josix/awesome-claude-md": {
-    "stars": 647,
+    "stars": 649,
     "pushed_at": "2026-10-23",
     "archived": false,
     "license": null
@@ -3756,14 +3756,14 @@
     "license": "Apache-2.0"
   },
   "journione-ai/journione-planning-skills": {
-    "stars": 1208,
+    "stars": 1209,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "MIT"
   },
   "jszmajda/lid": {
-    "stars": 123,
-    "pushed_at": "2026-12-10",
+    "stars": 124,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -3780,19 +3780,19 @@
     "license": "Apache-2.0"
   },
   "juliobsz/skills": {
-    "stars": 1904,
+    "stars": 1919,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "juliusbrussee/blueprint": {
-    "stars": 1172,
+    "stars": 1174,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
   },
   "juliusbrussee/caveman": {
-    "stars": 125990,
+    "stars": 126182,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "Apache-2.0"
@@ -3816,13 +3816,13 @@
     "license": "MIT"
   },
   "k-dense-ai/claude-scientific-skills": {
-    "stars": 60167,
+    "stars": 60274,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "k-dense-ai/scientific-agent-skills": {
-    "stars": 60167,
+    "stars": 60274,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -3834,7 +3834,7 @@
     "license": "Apache-2.0"
   },
   "kaankiziltug/logo-design-skill": {
-    "stars": 9046,
+    "stars": 9126,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -3858,19 +3858,19 @@
     "license": "MIT"
   },
   "kajisho5/ffmpeg-skill": {
-    "stars": 15688,
-    "pushed_at": "2026-12-10",
+    "stars": 15943,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "kakao/prevue": {
-    "stars": 154,
-    "pushed_at": "2026-12-10",
+    "stars": 159,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "kalarislabs/research-agent-skills": {
-    "stars": 259,
+    "stars": 264,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
@@ -3882,25 +3882,25 @@
     "license": "MIT"
   },
   "kaomei/stickman-video-director": {
-    "stars": 11072,
-    "pushed_at": "2026-12-10",
+    "stars": 11237,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "karanb192/algo-sensei": {
-    "stars": 310,
+    "stars": 311,
     "pushed_at": "2026-10-02",
     "archived": false,
     "license": "MIT"
   },
   "karanb192/cache-tax": {
-    "stars": 508,
+    "stars": 511,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "karanb192/itr-wala": {
-    "stars": 894,
+    "stars": 895,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
@@ -3924,14 +3924,14 @@
     "license": "MIT"
   },
   "kelvinkn17/skills": {
-    "stars": 129,
+    "stars": 130,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
   },
   "kenryu42/cc-safety-net": {
-    "stars": 2217,
-    "pushed_at": "2026-12-10",
+    "stars": 2223,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -3948,25 +3948,25 @@
     "license": "MIT"
   },
   "kevinyoung-kw/vibe-resume-skill": {
-    "stars": 115,
+    "stars": 114,
     "pushed_at": "2026-10-02",
     "archived": false,
     "license": null
   },
   "kgraph57/mckinsey-style-visualization-skill": {
-    "stars": 199,
+    "stars": 200,
     "pushed_at": "2026-10-18",
     "archived": false,
     "license": "MIT"
   },
   "kharmanskyi/open-steps": {
-    "stars": 795,
+    "stars": 796,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "MIT"
   },
   "kimglee/cambium": {
-    "stars": 663,
+    "stars": 647,
     "pushed_at": "2026-09-12",
     "archived": false,
     "license": null
@@ -3985,18 +3985,18 @@
   },
   "kitfunso/hippo-memory": {
     "stars": 807,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "kkkkhazix/human-writing": {
-    "stars": 4935,
+    "stars": 4946,
     "pushed_at": "2026-11-15",
     "archived": false,
     "license": "MIT"
   },
   "kkkkhazix/khazix-skills": {
-    "stars": 23185,
+    "stars": 23402,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -4009,18 +4009,18 @@
   },
   "klingai-tech/claude-plugin": {
     "stars": 8,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "klotzkette/claude-fuer-deutsches-recht": {
-    "stars": 2036,
-    "pushed_at": "2026-12-08",
+    "stars": 2038,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "konraddzbik/architecture-diagram-skill": {
-    "stars": 194,
+    "stars": 195,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
@@ -4033,7 +4033,7 @@
   },
   "krishansubudhi/ratchet": {
     "stars": 5,
-    "pushed_at": "2026-12-02",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -4062,13 +4062,13 @@
     "license": "MIT"
   },
   "kurbaitaev/ghost-editor": {
-    "stars": 1263,
+    "stars": 1286,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
   },
   "kylezantos/design-motion-principles": {
-    "stars": 1727,
+    "stars": 1730,
     "pushed_at": "2026-05-30",
     "archived": false,
     "license": "MIT"
@@ -4081,12 +4081,12 @@
   },
   "kyy-logs/code-review-skill": {
     "stars": 525,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "lackeyjb/playwright-skill": {
-    "stars": 3360,
+    "stars": 3363,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
@@ -4098,31 +4098,31 @@
     "license": "MIT"
   },
   "laolaoshiren/claude-code-skills-zh": {
-    "stars": 938,
-    "pushed_at": "2026-12-10",
+    "stars": 939,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "larashero3-dotcom/lieflat-charts": {
-    "stars": 7122,
+    "stars": 7131,
     "pushed_at": "2026-11-12",
     "archived": false,
     "license": null
   },
   "larashero3-dotcom/lieflat-less-ai-tone": {
-    "stars": 10426,
+    "stars": 10522,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": null
   },
   "laravel/boost": {
-    "stars": 3705,
+    "stars": 3704,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "latent-spaces/brag": {
-    "stars": 23914,
+    "stars": 24002,
     "pushed_at": "2026-11-15",
     "archived": false,
     "license": "MIT"
@@ -4135,7 +4135,7 @@
   },
   "launchdarkly/mcp-server": {
     "stars": 27,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -4158,55 +4158,55 @@
     "license": "MIT"
   },
   "leezythu/maoxuan-skill": {
-    "stars": 1326,
+    "stars": 1327,
     "pushed_at": "2026-08-19",
     "archived": false,
     "license": "MIT"
   },
   "leiting-eric/dailybrief": {
     "stars": 395,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "lemomo-ai/lemo-animi": {
-    "stars": 515,
+    "stars": 538,
     "pushed_at": "2026-11-23",
     "archived": false,
     "license": null
   },
   "lemomo-ai/lemo-opuscar": {
-    "stars": 27780,
+    "stars": 28357,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": null
   },
   "lemomo-ai/lemo-wake": {
-    "stars": 455,
+    "stars": 458,
     "pushed_at": "2026-10-17",
     "archived": false,
     "license": null
   },
   "leonardomso/rust-skills": {
-    "stars": 824,
+    "stars": 829,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": "MIT"
   },
   "leonxlnx/cinetic": {
-    "stars": 1760,
+    "stars": 1795,
     "pushed_at": "2026-11-29",
     "archived": false,
     "license": "MIT"
   },
   "leonxlnx/taste-skill": {
-    "stars": 127900,
-    "pushed_at": "2026-12-04",
+    "stars": 128262,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "leopard627/fire-your-seo-agency": {
-    "stars": 1033,
+    "stars": 1034,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
@@ -4230,7 +4230,7 @@
     "license": "MIT"
   },
   "lifelonglazylearner/qu-ai-wei": {
-    "stars": 1061,
+    "stars": 1075,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -4248,7 +4248,7 @@
     "license": "MIT"
   },
   "liuhaisi2026212-maker/taishang-laojun": {
-    "stars": 783,
+    "stars": 788,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": null
@@ -4260,19 +4260,19 @@
     "license": "MIT"
   },
   "liustack/modsearch": {
-    "stars": 1093,
+    "stars": 1095,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "MIT"
   },
   "livetennisapi/livetennisapi-mcp": {
     "stars": 126,
-    "pushed_at": "2026-12-06",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "liyupi/ai-promo-video-maker": {
-    "stars": 536,
+    "stars": 539,
     "pushed_at": "2026-10-09",
     "archived": false,
     "license": "MIT"
@@ -4284,8 +4284,8 @@
     "license": "MIT"
   },
   "localixai/tokendoctor": {
-    "stars": 188,
-    "pushed_at": "2026-12-10",
+    "stars": 189,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -4297,12 +4297,12 @@
   },
   "longsizhuo/openinvest": {
     "stars": 147,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "lottiefiles/motion-design-skill": {
-    "stars": 4398,
+    "stars": 4437,
     "pushed_at": "2026-11-23",
     "archived": false,
     "license": "MIT"
@@ -4314,13 +4314,13 @@
     "license": "MIT"
   },
   "luchasarie/bro-skill": {
-    "stars": 500,
+    "stars": 503,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   },
   "lukasniessen/kubernetes-skill": {
-    "stars": 532,
+    "stars": 550,
     "pushed_at": "2026-09-13",
     "archived": false,
     "license": "MIT"
@@ -4344,7 +4344,7 @@
     "license": "MIT"
   },
   "mahanaicoach/google-maps-scraper-kit": {
-    "stars": 2789,
+    "stars": 2797,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "AGPL-3.0"
@@ -4357,48 +4357,48 @@
   },
   "majiayu000/claude-skill-registry": {
     "stars": 763,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "makenotion/notion-mcp-server": {
-    "stars": 4748,
+    "stars": 4747,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "managedcode/dotnet-skills": {
-    "stars": 532,
-    "pushed_at": "2026-12-08",
+    "stars": 533,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "manavarya09/design-extract": {
-    "stars": 5302,
+    "stars": 5312,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "manavmishra/zeroslop": {
-    "stars": 192,
+    "stars": 193,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "mankidev/antialgorithm": {
-    "stars": 1338,
+    "stars": 1347,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "MIT"
   },
   "maplibre/maplibre-agent-skills": {
     "stars": 169,
-    "pushed_at": "2026-12-07",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "marcosmodly/marketing-skill": {
-    "stars": 161,
+    "stars": 162,
     "pushed_at": "2026-11-28",
     "archived": false,
     "license": "MIT"
@@ -4410,7 +4410,7 @@
     "license": "MIT"
   },
   "masonmosen/muse-video-prompt-skill": {
-    "stars": 739,
+    "stars": 764,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "MIT"
@@ -4422,7 +4422,7 @@
     "license": null
   },
   "matlab/agent-skills-playground": {
-    "stars": 205,
+    "stars": 206,
     "pushed_at": "2026-10-14",
     "archived": false,
     "license": null
@@ -4434,14 +4434,14 @@
     "license": "Apache-2.0"
   },
   "mattpocock/skills": {
-    "stars": 344232,
-    "pushed_at": "2026-12-10",
+    "stars": 344938,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "max-sixty/worktrunk": {
-    "stars": 13002,
-    "pushed_at": "2026-12-10",
+    "stars": 13015,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -4458,7 +4458,7 @@
     "license": "MIT"
   },
   "mcp-use/mcp-use": {
-    "stars": 11066,
+    "stars": 11068,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -4482,38 +4482,38 @@
     "license": "MIT"
   },
   "memvid/claude-brain": {
-    "stars": 587,
+    "stars": 588,
     "pushed_at": "2026-01-19",
     "archived": false,
     "license": "MIT"
   },
   "mengto/skills": {
-    "stars": 9979,
-    "pushed_at": "2026-12-10",
+    "stars": 10160,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "meodai/skill.color-expert": {
-    "stars": 696,
+    "stars": 697,
     "pushed_at": "2026-10-21",
     "archived": false,
     "license": "CC-BY-4.0"
   },
   "mertcikla/tld": {
-    "stars": 311,
+    "stars": 312,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "meshy-dev/meshy-3d-agent": {
-    "stars": 151,
-    "pushed_at": "2026-12-10",
+    "stars": 153,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "metcalfsolutions/satori": {
     "stars": 129,
-    "pushed_at": "2026-12-05",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -4524,7 +4524,7 @@
     "license": "Apache-2.0"
   },
   "mhfed/vn-law-check": {
-    "stars": 531,
+    "stars": 534,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": null
@@ -4537,18 +4537,18 @@
   },
   "michael-denyer/agent-formal-verify": {
     "stars": 71,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "GPL-3.0"
   },
   "michael-denyer/pstack-claude": {
-    "stars": 5457,
+    "stars": 5490,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "michalparkola/tapestry-skills": {
-    "stars": 588,
+    "stars": 589,
     "pushed_at": "2026-03-11",
     "archived": false,
     "license": "MIT"
@@ -4560,49 +4560,49 @@
     "license": null
   },
   "microsoft/clarity-mcp-server": {
-    "stars": 153,
+    "stars": 154,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
   },
   "microsoft/markitdown": {
-    "stars": 200745,
+    "stars": 200951,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
   },
   "microsoft/playwright-cli": {
-    "stars": 15804,
-    "pushed_at": "2026-12-09",
+    "stars": 15960,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "microsoft/playwright-mcp": {
-    "stars": 40874,
-    "pushed_at": "2026-12-09",
+    "stars": 40907,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "microsoft/skillopt": {
-    "stars": 19829,
-    "pushed_at": "2026-12-10",
+    "stars": 19852,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "microsoftdocs/mcp": {
-    "stars": 2040,
+    "stars": 2042,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "CC-BY-4.0"
   },
   "mikehasa/golive-skill": {
-    "stars": 1676,
+    "stars": 1679,
     "pushed_at": "2026-10-11",
     "archived": false,
     "license": "MIT"
   },
   "millionco/react-doctor": {
-    "stars": 15303,
+    "stars": 15307,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": null
@@ -4614,32 +4614,32 @@
     "license": "MIT"
   },
   "minimax-ai/mcode-stack": {
-    "stars": 777,
+    "stars": 782,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "MIT"
   },
   "minimax-ai/skills": {
-    "stars": 14002,
+    "stars": 14005,
     "pushed_at": "2026-11-10",
     "archived": false,
     "license": "MIT"
   },
   "miqdadbadjuber/anti-slop": {
-    "stars": 11199,
+    "stars": 11249,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "mksglu/context-mode": {
-    "stars": 35742,
-    "pushed_at": "2026-12-10",
+    "stars": 36433,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "modelcontextprotocol/servers": {
-    "stars": 92717,
-    "pushed_at": "2026-12-10",
+    "stars": 92759,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -4650,26 +4650,26 @@
     "license": "Apache-2.0"
   },
   "moh4696/inkworks-skill": {
-    "stars": 967,
+    "stars": 986,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "MIT"
   },
   "mohamedabdallah-14/unslop": {
-    "stars": 208,
+    "stars": 209,
     "pushed_at": "2026-11-23",
     "archived": false,
     "license": "MIT"
   },
   "mohamedalani/mimikflow-mcp": {
     "stars": 0,
-    "pushed_at": "2026-12-04",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "mohitagw15856/pm-claude-skills": {
-    "stars": 1663,
-    "pushed_at": "2026-12-09",
+    "stars": 1668,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -4687,19 +4687,19 @@
   },
   "mongodb-js/mongodb-mcp-server": {
     "stars": 1171,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "morganlinton/beautifulrust": {
-    "stars": 2256,
-    "pushed_at": "2026-11-08",
+    "stars": 2293,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "morluto/rea": {
-    "stars": 495483,
-    "pushed_at": "2026-12-10",
+    "stars": 496494,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -4710,13 +4710,13 @@
     "license": "MIT-0"
   },
   "mrbongoc/ai-iso-skill": {
-    "stars": 399,
+    "stars": 400,
     "pushed_at": "2026-10-04",
     "archived": false,
     "license": "MIT"
   },
   "mromidev/claude-blender-skills": {
-    "stars": 344,
+    "stars": 352,
     "pushed_at": "2026-10-25",
     "archived": false,
     "license": "MIT"
@@ -4728,7 +4728,7 @@
     "license": "MIT"
   },
   "msmps/opentui-skill": {
-    "stars": 233,
+    "stars": 232,
     "pushed_at": "2026-08-27",
     "archived": false,
     "license": "MIT"
@@ -4740,13 +4740,13 @@
     "license": "MIT"
   },
   "mukul975/threatswarm": {
-    "stars": 103,
+    "stars": 104,
     "pushed_at": "2026-04-29",
     "archived": false,
     "license": "MIT"
   },
   "multica-ai/andrej-karpathy-skills": {
-    "stars": 239880,
+    "stars": 240055,
     "pushed_at": "2026-04-20",
     "archived": false,
     "license": null
@@ -4758,7 +4758,7 @@
     "license": "MIT"
   },
   "muratcankoylan/agent-skills-for-context-engineering": {
-    "stars": 18510,
+    "stars": 18514,
     "pushed_at": "2026-11-27",
     "archived": false,
     "license": "MIT"
@@ -4770,38 +4770,38 @@
     "license": "MIT"
   },
   "mvanhorn/last30days-skill": {
-    "stars": 83122,
-    "pushed_at": "2026-12-10",
+    "stars": 83490,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "mycelium-hq/ai-brain-starter": {
     "stars": 63,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "mykpono/ultimate-seo-geo": {
-    "stars": 113,
-    "pushed_at": "2026-12-09",
+    "stars": 114,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "myog-social/myog-checker-plugin": {
     "stars": 0,
-    "pushed_at": "2026-11-26",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "nagisanzenin/engram": {
-    "stars": 1499,
+    "stars": 1500,
     "pushed_at": "2026-08-27",
     "archived": false,
     "license": "MIT"
   },
   "nahumlitvin/prismantis": {
-    "stars": 559,
-    "pushed_at": "2026-12-10",
+    "stars": 561,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -4812,19 +4812,19 @@
     "license": "MIT"
   },
   "nanaism/yomiyasu": {
-    "stars": 3711,
+    "stars": 3718,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "nanako0129/sepia": {
-    "stars": 4079,
+    "stars": 4081,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "nateherkai/scroll-craft": {
-    "stars": 6181,
+    "stars": 6249,
     "pushed_at": "2026-09-30",
     "archived": false,
     "license": "MIT"
@@ -4854,7 +4854,7 @@
     "license": "AGPL-3.0"
   },
   "neo4j/agent-skills": {
-    "stars": 130,
+    "stars": 131,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -4866,37 +4866,37 @@
     "license": "Apache-2.0"
   },
   "neonwatty/job-apply-plugin": {
-    "stars": 146,
+    "stars": 147,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "nestjs/agent-skills": {
-    "stars": 183,
+    "stars": 184,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "nevamind-ai/memu": {
-    "stars": 14672,
-    "pushed_at": "2026-12-10",
+    "stars": 14671,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "newuxtreme/watch-video-skill": {
-    "stars": 126,
+    "stars": 127,
     "pushed_at": "2026-04-30",
     "archived": false,
     "license": "MIT"
   },
   "nexscope-ai/amazon-skills": {
-    "stars": 947,
+    "stars": 951,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "MIT"
   },
   "nexscope-ai/ecommerce-skills": {
-    "stars": 1672,
+    "stars": 1682,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
@@ -4908,55 +4908,55 @@
     "license": null
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "stars": 162093,
+    "stars": 162521,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "niazmorshed2007/reanimate": {
-    "stars": 3696,
+    "stars": 3754,
     "pushed_at": "2026-10-31",
     "archived": false,
     "license": "MIT"
   },
   "nibzard/awesome-agentic-patterns": {
-    "stars": 5115,
+    "stars": 5117,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "nicobailon/visual-explainer": {
-    "stars": 11688,
+    "stars": 11706,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "MIT"
   },
   "nidhinjs/prompt-master": {
-    "stars": 16792,
-    "pushed_at": "2026-10-22",
+    "stars": 16823,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "nikolai-vysotskyi/trace-mcp": {
     "stars": 209,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "nilbuild/stick-scene": {
-    "stars": 749,
+    "stars": 751,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
   },
   "ningzimu/codex-ppt-skill": {
-    "stars": 8484,
+    "stars": 8500,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
   },
   "ningzimu/image-to-editable-ppt-skill": {
-    "stars": 3688,
+    "stars": 3691,
     "pushed_at": "2026-09-16",
     "archived": false,
     "license": "MIT"
@@ -4969,12 +4969,12 @@
   },
   "nirholas/three.ws": {
     "stars": 307,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "nirholas/xactions": {
-    "stars": 683,
+    "stars": 684,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
@@ -4986,7 +4986,7 @@
     "license": "MIT"
   },
   "nishant-tiwari24/cracked": {
-    "stars": 382,
+    "stars": 385,
     "pushed_at": "2026-11-14",
     "archived": false,
     "license": "MIT"
@@ -5004,7 +5004,7 @@
     "license": null
   },
   "nolangz/pixel2motion": {
-    "stars": 2784,
+    "stars": 2789,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -5023,24 +5023,24 @@
   },
   "notque/vexjoy-agent": {
     "stars": 453,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "nowork-studio/notfair": {
-    "stars": 4393,
+    "stars": 4398,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "nowork-studio/notfair-plugin": {
-    "stars": 4393,
+    "stars": 4398,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "nowork-studio/toprank": {
-    "stars": 4393,
+    "stars": 4398,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -5052,43 +5052,43 @@
     "license": "MIT"
   },
   "nutlope/hallmark": {
-    "stars": 69180,
+    "stars": 69465,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "MIT"
   },
   "nvidia/skillevaluator": {
-    "stars": 4924,
-    "pushed_at": "2026-12-10",
+    "stars": 4935,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "nvidia/skillspector": {
-    "stars": 29381,
-    "pushed_at": "2026-12-10",
+    "stars": 29471,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "nykooi1/vibe-wise": {
-    "stars": 4533,
+    "stars": 4535,
     "pushed_at": "2026-10-09",
     "archived": false,
     "license": "MIT"
   },
   "nyldn/claude-octopus": {
     "stars": 4564,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "obra/superpowers": {
-    "stars": 335866,
-    "pushed_at": "2026-12-10",
+    "stars": 336356,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "obsidianmd/obsidian-skills": {
-    "stars": 57845,
+    "stars": 58116,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": "MIT"
@@ -5118,7 +5118,7 @@
     "license": "MIT"
   },
   "oil-oil/beautify-github-readme": {
-    "stars": 2076,
+    "stars": 2080,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": "MIT"
@@ -5131,18 +5131,18 @@
   },
   "oil-oil/oil-cover": {
     "stars": 342,
-    "pushed_at": "2026-11-25",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "oil-oil/oil-icon": {
-    "stars": 360,
+    "stars": 361,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
   },
   "oil-oil/oil-motion": {
-    "stars": 3307,
+    "stars": 3317,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": "MIT"
@@ -5154,7 +5154,7 @@
     "license": null
   },
   "oil-oil/oil-ui": {
-    "stars": 4530,
+    "stars": 4547,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -5166,7 +5166,7 @@
     "license": "MIT"
   },
   "oldcircle/geo-sleuth": {
-    "stars": 8403,
+    "stars": 8430,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "MIT"
@@ -5179,7 +5179,7 @@
   },
   "oliver-kriska/claude-elixir-phoenix": {
     "stars": 581,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5202,7 +5202,7 @@
     "license": null
   },
   "onewave-ai/claude-skills": {
-    "stars": 468,
+    "stars": 471,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
@@ -5214,19 +5214,19 @@
     "license": "MIT"
   },
   "ootto-ai/claude-content-skills": {
-    "stars": 680,
+    "stars": 682,
     "pushed_at": "2026-11-07",
     "archived": false,
     "license": "MIT"
   },
   "op7418/guizang-game-skill": {
-    "stars": 576,
+    "stars": 580,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "op7418/guizang-ppt-skill": {
-    "stars": 31176,
+    "stars": 31217,
     "pushed_at": "2026-10-30",
     "archived": false,
     "license": "AGPL-3.0"
@@ -5238,13 +5238,13 @@
     "license": "AGPL-3.0"
   },
   "op7418/guizang-social-card-skill": {
-    "stars": 8475,
+    "stars": 8490,
     "pushed_at": "2026-10-30",
     "archived": false,
     "license": "AGPL-3.0"
   },
   "op7418/humanizer-zh": {
-    "stars": 24745,
+    "stars": 24812,
     "pushed_at": "2026-09-23",
     "archived": false,
     "license": "MIT"
@@ -5262,13 +5262,13 @@
     "license": "GPL-2.0"
   },
   "openai/codex-action": {
-    "stars": 1324,
+    "stars": 1325,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "Apache-2.0"
   },
   "openai/skills": {
-    "stars": 29427,
+    "stars": 29446,
     "pushed_at": "2026-10-28",
     "archived": false,
     "license": null
@@ -5280,14 +5280,14 @@
     "license": null
   },
   "openosint/openosint": {
-    "stars": 2080,
+    "stars": 2086,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "openqodex/openqodex": {
-    "stars": 1613,
-    "pushed_at": "2026-12-09",
+    "stars": 1621,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -5310,44 +5310,44 @@
     "license": "MIT"
   },
   "orchestra-research/ai-research-skills": {
-    "stars": 15159,
+    "stars": 15179,
     "pushed_at": "2026-10-11",
     "archived": false,
     "license": "MIT"
   },
   "orkas-ai/orkas-videostudio": {
-    "stars": 611,
-    "pushed_at": "2026-12-10",
+    "stars": 574,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "othmanadi/planning-with-files": {
-    "stars": 28470,
+    "stars": 28501,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "ovid/paad": {
     "stars": 163,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "owoevan-dev/music-skill": {
     "stars": 343,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "oxylabs/agent-skills": {
     "stars": 865,
-    "pushed_at": "2026-12-07",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "pacocartones/free-llm-api-hub": {
-    "stars": 159,
-    "pushed_at": "2026-12-10",
+    "stars": 163,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5358,13 +5358,13 @@
     "license": null
   },
   "paradigm-study/claude-share": {
-    "stars": 1402,
+    "stars": 1345,
     "pushed_at": "2026-10-30",
     "archived": false,
     "license": "MIT"
   },
   "parcadei/continuous-claude-v3": {
-    "stars": 3958,
+    "stars": 3960,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
@@ -5376,7 +5376,7 @@
     "license": "Apache-2.0"
   },
   "patch-gg/pixelfx": {
-    "stars": 12160,
+    "stars": 12293,
     "pushed_at": "2026-11-13",
     "archived": false,
     "license": "MIT"
@@ -5388,7 +5388,7 @@
     "license": "MIT"
   },
   "patrickjs/awesome-cursorrules": {
-    "stars": 41227,
+    "stars": 41232,
     "pushed_at": "2026-05-30",
     "archived": false,
     "license": "CC0-1.0"
@@ -5400,19 +5400,19 @@
     "license": "MIT"
   },
   "pbakaus/impeccable": {
-    "stars": 124899,
-    "pushed_at": "2026-12-10",
+    "stars": 125359,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "pbj-2/clauderipple": {
-    "stars": 130,
-    "pushed_at": "2026-12-09",
+    "stars": 131,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "GPL-3.0"
   },
   "pchalasani/claude-code-tools": {
-    "stars": 2045,
+    "stars": 2046,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -5424,26 +5424,26 @@
     "license": null
   },
   "pegasi-ai/reins": {
-    "stars": 393,
+    "stars": 392,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
   },
   "peonping/peon-ping": {
-    "stars": 5135,
+    "stars": 5136,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "MIT"
   },
   "petekp/inbox": {
-    "stars": 164,
-    "pushed_at": "2026-12-10",
+    "stars": 166,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "phuryn/product-engineering": {
-    "stars": 1007,
-    "pushed_at": "2026-12-10",
+    "stars": 1142,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5473,31 +5473,31 @@
   },
   "pivoshenko/kasetto": {
     "stars": 223,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "pjt222/agent-almanac": {
     "stars": 46,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "plannotator/effective-html": {
-    "stars": 4421,
+    "stars": 4426,
     "pushed_at": "2026-11-24",
     "archived": false,
     "license": "MIT"
   },
   "plasma-ai/wiki": {
-    "stars": 108,
-    "pushed_at": "2026-12-10",
+    "stars": 109,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "plastic-labs/honcho": {
-    "stars": 8452,
-    "pushed_at": "2026-12-10",
+    "stars": 8466,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "AGPL-3.0"
   },
@@ -5508,7 +5508,7 @@
     "license": "MIT"
   },
   "plugin87/ux-ui-agent-skills": {
-    "stars": 3301,
+    "stars": 3304,
     "pushed_at": "2026-11-18",
     "archived": false,
     "license": "MIT"
@@ -5526,8 +5526,8 @@
     "license": "MIT"
   },
   "posthog/ai-plugin": {
-    "stars": 107,
-    "pushed_at": "2026-12-09",
+    "stars": 108,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5544,14 +5544,14 @@
     "license": "Apache-2.0"
   },
   "pproenca/dot-skills": {
-    "stars": 232,
+    "stars": 233,
     "pushed_at": "2026-08-15",
     "archived": false,
     "license": "MIT"
   },
   "pqthangv/autointernshipclaude": {
-    "stars": 371,
-    "pushed_at": "2026-12-10",
+    "stars": 380,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5574,8 +5574,8 @@
     "license": null
   },
   "prefecthq/fastmcp": {
-    "stars": 28936,
-    "pushed_at": "2026-12-10",
+    "stars": 28944,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -5592,25 +5592,25 @@
     "license": "Apache-2.0"
   },
   "prime-radiant-inc/iterative-development": {
-    "stars": 187,
+    "stars": 188,
     "pushed_at": "2026-06-06",
     "archived": false,
     "license": "Apache-2.0"
   },
   "prisma/skills": {
     "stars": 85,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "product-on-purpose/pm-skills": {
-    "stars": 860,
+    "stars": 863,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "proyecto26/system-design-skills": {
-    "stars": 161,
+    "stars": 162,
     "pushed_at": "2026-10-27",
     "archived": false,
     "license": "MIT"
@@ -5640,7 +5640,7 @@
     "license": "MIT"
   },
   "qbeka/jev-job-search": {
-    "stars": 416,
+    "stars": 417,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -5658,13 +5658,13 @@
     "license": "Apache-2.0"
   },
   "qingyuna/answer-me-with-html": {
-    "stars": 6916,
+    "stars": 6929,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "qiuner/birdview": {
-    "stars": 716,
+    "stars": 715,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -5677,7 +5677,7 @@
   },
   "railwayapp/railway-skills": {
     "stars": 348,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5688,7 +5688,7 @@
     "license": "MIT"
   },
   "rampstackco/claude-skills": {
-    "stars": 1170,
+    "stars": 1172,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
@@ -5706,14 +5706,14 @@
     "license": "MIT"
   },
   "raphaelsalaja/userinterface-wiki": {
-    "stars": 974,
+    "stars": 973,
     "pushed_at": "2026-07-29",
     "archived": false,
     "license": "MIT"
   },
   "ray-amjad/claude-code-mods": {
     "stars": 139,
-    "pushed_at": "2026-12-01",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5724,8 +5724,8 @@
     "license": "Apache-2.0"
   },
   "raymondhou0917/speak-human-tw": {
-    "stars": 1259,
-    "pushed_at": "2026-12-10",
+    "stars": 1264,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5748,14 +5748,14 @@
     "license": "MIT"
   },
   "rebelytics/one-skill-to-rule-them-all": {
-    "stars": 4153,
+    "stars": 4162,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "CC-BY-4.0"
   },
   "redis/mcp-redis": {
     "stars": 646,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5766,7 +5766,7 @@
     "license": "MIT"
   },
   "referodesign/refero_skill": {
-    "stars": 388,
+    "stars": 389,
     "pushed_at": "2026-11-25",
     "archived": false,
     "license": "MIT"
@@ -5778,13 +5778,13 @@
     "license": "Apache-2.0"
   },
   "rehan-remade/universal-modder": {
-    "stars": 10140,
-    "pushed_at": "2026-12-10",
+    "stars": 10143,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "remotion-dev/skills": {
-    "stars": 9105,
+    "stars": 9156,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": null
@@ -5796,25 +5796,25 @@
     "license": "MIT"
   },
   "renezander030/capcut-cli": {
-    "stars": 1340,
+    "stars": 1347,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "resend/resend-skills": {
-    "stars": 220,
-    "pushed_at": "2026-12-08",
+    "stars": 221,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "reticlehq/reticle": {
-    "stars": 1353,
-    "pushed_at": "2026-12-10",
+    "stars": 1360,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "revfactory/harness": {
-    "stars": 9447,
+    "stars": 9452,
     "pushed_at": "2026-09-28",
     "archived": false,
     "license": "Apache-2.0"
@@ -5851,24 +5851,24 @@
   },
   "roedyrustam/vibes-plug": {
     "stars": 135,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "rohitg00/agentmemory": {
-    "stars": 30862,
+    "stars": 30875,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "Apache-2.0"
   },
   "rohitg00/pro-workflow": {
-    "stars": 2984,
+    "stars": 2985,
     "pushed_at": "2026-09-29",
     "archived": false,
     "license": null
   },
   "romainsimon/paperasse": {
-    "stars": 2661,
+    "stars": 2663,
     "pushed_at": "2026-11-12",
     "archived": false,
     "license": "MIT"
@@ -5899,7 +5899,7 @@
   },
   "rrezartprebreza/spring-boot-skills": {
     "stars": 382,
-    "pushed_at": "2026-11-17",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -5910,25 +5910,25 @@
     "license": "MIT"
   },
   "rshankras/claude-code-apple-skills": {
-    "stars": 940,
+    "stars": 943,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "rubenhassid1/remake": {
-    "stars": 421,
+    "stars": 423,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
   },
   "ruvnet/ruflo": {
-    "stars": 84010,
-    "pushed_at": "2026-12-10",
+    "stars": 84111,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "ruya-ai/cozempic": {
-    "stars": 430,
+    "stars": 431,
     "pushed_at": "2026-07-03",
     "archived": false,
     "license": "MIT"
@@ -5940,7 +5940,7 @@
     "license": "MIT"
   },
   "ryze-ai-adgent/open-seo-mcp-skills": {
-    "stars": 11779,
+    "stars": 11778,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
@@ -5952,7 +5952,7 @@
     "license": "MIT"
   },
   "s1dashu/ip-as-logo-skill": {
-    "stars": 6861,
+    "stars": 6864,
     "pushed_at": "2026-11-06",
     "archived": false,
     "license": "MIT"
@@ -5970,14 +5970,14 @@
     "license": "MIT"
   },
   "sandbox-quantum/switch": {
-    "stars": 5310,
-    "pushed_at": "2026-12-10",
+    "stars": 5322,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "sanity-io/agent-toolkit": {
     "stars": 205,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6000,37 +6000,37 @@
     "license": "MIT"
   },
   "scasella/claude-flightdeck": {
-    "stars": 400,
+    "stars": 402,
     "pushed_at": "2026-11-19",
     "archived": false,
     "license": "MIT"
   },
   "scenario-labs/skills": {
-    "stars": 4990,
-    "pushed_at": "2026-12-08",
+    "stars": 5011,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "scottduncanai/pid-to-knowledge-graph": {
-    "stars": 582,
+    "stars": 589,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": "MIT"
   },
   "scrapecreators/social-media-research-skills": {
-    "stars": 9243,
+    "stars": 9301,
     "pushed_at": "2026-08-26",
     "archived": false,
     "license": "MIT"
   },
   "screenpipe/screenpipe": {
-    "stars": 22725,
-    "pushed_at": "2026-12-10",
+    "stars": 22735,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "scrolltide/ai-studio-skill": {
-    "stars": 1132,
+    "stars": 1247,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": null
@@ -6043,7 +6043,7 @@
   },
   "sdsrss/code-graph-mcp": {
     "stars": 101,
-    "pushed_at": "2026-12-07",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6060,8 +6060,8 @@
     "license": "MIT"
   },
   "seo-skills/seo-audit-skill": {
-    "stars": 1234,
-    "pushed_at": "2026-12-09",
+    "stars": 1239,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6072,37 +6072,37 @@
     "license": "MIT"
   },
   "sergebulaev/facebook-skills": {
-    "stars": 171,
+    "stars": 172,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "sergebulaev/instagram-skills": {
-    "stars": 1030,
+    "stars": 1034,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "sergebulaev/linkedin-skills": {
-    "stars": 6523,
+    "stars": 6530,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "sergebulaev/tiktok-skills": {
-    "stars": 167,
+    "stars": 168,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "sergebulaev/x-skills": {
-    "stars": 215,
+    "stars": 216,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "sergebulaev/youtube-skills": {
-    "stars": 121,
+    "stars": 122,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -6114,20 +6114,20 @@
     "license": null
   },
   "sergioazoc/oxlint-tailwindcss": {
-    "stars": 114,
+    "stars": 115,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   },
   "serhiikorniienko/bullshit-detector": {
-    "stars": 165,
+    "stars": 166,
     "pushed_at": "2026-09-29",
     "archived": false,
     "license": "MIT"
   },
   "serpro69/claude-toolbox": {
     "stars": 156,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -6139,12 +6139,12 @@
   },
   "sethgammon/citadel": {
     "stars": 943,
-    "pushed_at": "2026-12-03",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "seyedehsanhadi/sloptrim": {
-    "stars": 450,
+    "stars": 451,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "Apache-2.0"
@@ -6156,13 +6156,13 @@
     "license": "MIT"
   },
   "shadcn-ui/ui": {
-    "stars": 130428,
+    "stars": 130501,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "shadcn/improve": {
-    "stars": 12292,
+    "stars": 12291,
     "pushed_at": "2026-09-12",
     "archived": false,
     "license": "MIT"
@@ -6174,31 +6174,31 @@
     "license": "MIT"
   },
   "shang-zhu/violin": {
-    "stars": 1095,
+    "stars": 1096,
     "pushed_at": "2026-09-04",
     "archived": false,
     "license": "MIT"
   },
   "shanraisshan/claude-code-best-practice": {
-    "stars": 69808,
-    "pushed_at": "2026-12-10",
+    "stars": 69827,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "shanyin-ai/shanyin-screenwriting-master": {
-    "stars": 1602,
+    "stars": 1606,
     "pushed_at": "2026-04-01",
     "archived": false,
     "license": "MIT"
   },
   "shenysun/skills-manager": {
-    "stars": 245,
+    "stars": 246,
     "pushed_at": "2026-11-04",
     "archived": false,
     "license": "MIT"
   },
   "shepsci/kaggle-skill": {
-    "stars": 116,
+    "stars": 115,
     "pushed_at": "2026-11-29",
     "archived": false,
     "license": "MIT"
@@ -6222,25 +6222,25 @@
     "license": "MIT"
   },
   "shouldnotappearcalm/a-share-skill": {
-    "stars": 264,
+    "stars": 265,
     "pushed_at": "2026-10-11",
     "archived": false,
     "license": "MIT"
   },
   "sickn33/agentic-awesome-skills": {
-    "stars": 51292,
-    "pushed_at": "2026-12-10",
+    "stars": 51347,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "simota/agent-skills": {
-    "stars": 108,
+    "stars": 109,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "sirioberati/youtube-ai-motion-graphics": {
-    "stars": 293,
+    "stars": 295,
     "pushed_at": "2026-10-27",
     "archived": false,
     "license": "MIT"
@@ -6264,7 +6264,7 @@
     "license": null
   },
   "sleekdotdesign/agent-skills": {
-    "stars": 605,
+    "stars": 606,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -6276,7 +6276,7 @@
     "license": "MIT"
   },
   "smixs/creative-director-skill": {
-    "stars": 339,
+    "stars": 341,
     "pushed_at": "2026-08-08",
     "archived": false,
     "license": "CC-BY-4.0"
@@ -6294,8 +6294,8 @@
     "license": "MIT"
   },
   "smixs/visual-skills": {
-    "stars": 873,
-    "pushed_at": "2026-12-10",
+    "stars": 886,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "CC-BY-4.0"
   },
@@ -6306,7 +6306,7 @@
     "license": "MIT"
   },
   "snailsploit/claude-red": {
-    "stars": 12055,
+    "stars": 12076,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
@@ -6324,25 +6324,25 @@
     "license": "MIT"
   },
   "snflkd/fluent-korean": {
-    "stars": 1568,
+    "stars": 1569,
     "pushed_at": "2026-08-23",
     "archived": false,
     "license": "MIT"
   },
   "sno-ai/sno-station-skills": {
     "stars": 879,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "socai-io/jev-social": {
-    "stars": 245,
+    "stars": 246,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
   },
   "social-media-skills/skills": {
-    "stars": 547,
+    "stars": 561,
     "pushed_at": "2026-10-15",
     "archived": false,
     "license": "MIT"
@@ -6367,7 +6367,7 @@
   },
   "solanabr/ai-kit": {
     "stars": 114,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6378,7 +6378,7 @@
     "license": "MIT"
   },
   "spacezephyr/map-motion": {
-    "stars": 139,
+    "stars": 141,
     "pushed_at": "2026-10-09",
     "archived": false,
     "license": null
@@ -6396,7 +6396,7 @@
     "license": "MIT"
   },
   "spencermarx/open-code-review": {
-    "stars": 401,
+    "stars": 403,
     "pushed_at": "2026-11-11",
     "archived": false,
     "license": "Apache-2.0"
@@ -6426,19 +6426,19 @@
     "license": "Apache-2.0"
   },
   "squirrelscan/skills": {
-    "stars": 111,
-    "pushed_at": "2026-11-26",
+    "stars": 112,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "starpopai/plugins": {
     "stars": 0,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
   },
   "staskh/trading_skills": {
-    "stars": 431,
+    "stars": 434,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -6450,7 +6450,7 @@
     "license": null
   },
   "stickman230/claude-pentest": {
-    "stars": 146,
+    "stars": 147,
     "pushed_at": "2026-06-08",
     "archived": false,
     "license": "MIT"
@@ -6462,8 +6462,8 @@
     "license": "MIT"
   },
   "stripe/ai": {
-    "stars": 2127,
-    "pushed_at": "2026-12-09",
+    "stars": 2133,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
@@ -6474,7 +6474,7 @@
     "license": "MIT"
   },
   "suboss87/fdeops": {
-    "stars": 781,
+    "stars": 782,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -6492,49 +6492,49 @@
     "license": null
   },
   "sunghwan0112/spritecast": {
-    "stars": 650,
+    "stars": 653,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "supabase/agent-skills": {
-    "stars": 3224,
+    "stars": 3230,
     "pushed_at": "2026-12-02",
     "archived": false,
     "license": "MIT"
   },
   "supabase/mcp": {
-    "stars": 3046,
-    "pushed_at": "2026-12-10",
+    "stars": 3052,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "supercmohq/supercmo-skills": {
-    "stars": 367,
+    "stars": 368,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "Apache-2.0"
   },
   "superdesigndev/superdesign-skill": {
-    "stars": 1132,
+    "stars": 1136,
     "pushed_at": "2026-08-21",
     "archived": false,
     "license": "MIT"
   },
   "sushegaad/claude-skills-governance-risk-and-compliance": {
-    "stars": 1154,
+    "stars": 1159,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "suxrobgm/jobpilot": {
     "stars": 117,
-    "pushed_at": "2026-11-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "sveltejs/ai-tools": {
-    "stars": 351,
+    "stars": 352,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -6552,7 +6552,7 @@
     "license": "MIT"
   },
   "swaylq/master-skill": {
-    "stars": 238,
+    "stars": 239,
     "pushed_at": "2026-09-06",
     "archived": false,
     "license": "MIT"
@@ -6577,18 +6577,18 @@
   },
   "sysevol-ai/codenib": {
     "stars": 112,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "t3dotgg/tstack": {
-    "stars": 4618,
-    "pushed_at": "2026-12-05",
+    "stars": 4629,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "taekchef/claude-code-zh-cn": {
-    "stars": 885,
+    "stars": 889,
     "pushed_at": "2026-12-05",
     "archived": false,
     "license": "MIT"
@@ -6618,25 +6618,25 @@
     "license": "MIT"
   },
   "talsiach/take-one": {
-    "stars": 545,
+    "stars": 549,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "tamtom/play-console-cli": {
-    "stars": 314,
+    "stars": 315,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "tance-mang/chinese-webnovel-skills": {
-    "stars": 183,
+    "stars": 185,
     "pushed_at": "2026-11-08",
     "archived": false,
     "license": "MIT"
   },
   "tanweai/pua": {
-    "stars": 19982,
+    "stars": 19984,
     "pushed_at": "2026-09-09",
     "archived": false,
     "license": null
@@ -6648,8 +6648,8 @@
     "license": "MIT"
   },
   "taskade/mcp": {
-    "stars": 173,
-    "pushed_at": "2026-12-10",
+    "stars": 174,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6660,13 +6660,13 @@
     "license": "MIT"
   },
   "tavily-ai/skills": {
-    "stars": 501,
+    "stars": 502,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
   },
   "taylorwilsdon/google_workspace_mcp": {
-    "stars": 3650,
+    "stars": 3653,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -6684,20 +6684,20 @@
     "license": "MIT"
   },
   "tejashmakwana/motionmaxxing": {
-    "stars": 2077,
+    "stars": 2115,
     "pushed_at": "2026-10-06",
     "archived": false,
     "license": "Apache-2.0"
   },
   "teng-lin/notebooklm-py": {
-    "stars": 20549,
+    "stars": 20559,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "testdino-hq/playwright-skill": {
     "stars": 434,
-    "pushed_at": "2026-11-25",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6714,19 +6714,19 @@
     "license": "MIT"
   },
   "thedotmack/claude-mem": {
-    "stars": 122474,
-    "pushed_at": "2026-12-10",
+    "stars": 122588,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "thegreencedar/codex-autoresearch": {
-    "stars": 842,
+    "stars": 841,
     "pushed_at": "2026-10-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "theplannerivan/planners-ppt-hell": {
-    "stars": 250,
+    "stars": 251,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "AGPL-3.0"
@@ -6751,24 +6751,24 @@
   },
   "thinkflowlab/system1-agents": {
     "stars": 192,
-    "pushed_at": "2026-12-09",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "threerocks/article2media": {
-    "stars": 667,
+    "stars": 686,
     "pushed_at": "2026-11-23",
     "archived": false,
     "license": "MIT"
   },
   "thrixel/build-world": {
-    "stars": 118,
+    "stars": 119,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "Apache-2.0"
   },
   "tigerless-labs/autoharness": {
-    "stars": 10509,
+    "stars": 10510,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -6786,19 +6786,19 @@
     "license": "Apache-2.0"
   },
   "tirth8205/code-review-graph": {
-    "stars": 33116,
+    "stars": 33129,
     "pushed_at": "2026-11-16",
     "archived": false,
     "license": "MIT"
   },
   "titanwings/distilly": {
-    "stars": 27106,
+    "stars": 27114,
     "pushed_at": "2026-10-13",
     "archived": false,
     "license": "MIT"
   },
   "tizzy916/humanities-writing-companion": {
-    "stars": 525,
+    "stars": 526,
     "pushed_at": "2026-09-22",
     "archived": false,
     "license": null
@@ -6811,7 +6811,7 @@
   },
   "tobihagemann/turbo": {
     "stars": 431,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6822,8 +6822,8 @@
     "license": "MIT"
   },
   "tomasz-tomczyk/crit": {
-    "stars": 1399,
-    "pushed_at": "2026-12-10",
+    "stars": 1405,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -6853,25 +6853,25 @@
   },
   "tractorjuice/arc-kit": {
     "stars": 2296,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "trailhq/trail-code": {
-    "stars": 11750,
-    "pushed_at": "2026-12-10",
+    "stars": 11768,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "trailofbits/skills": {
-    "stars": 8754,
+    "stars": 8769,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "CC-BY-SA-4.0"
   },
   "trevhud/rote": {
     "stars": 9,
-    "pushed_at": "2026-12-04",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -6882,14 +6882,14 @@
     "license": "MIT"
   },
   "trustfuture/simon-skills": {
-    "stars": 584,
+    "stars": 587,
     "pushed_at": "2026-10-13",
     "archived": false,
     "license": "MIT"
   },
   "tt-a1i/archify": {
-    "stars": 107318,
-    "pushed_at": "2026-12-10",
+    "stars": 107839,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -6900,7 +6900,7 @@
     "license": "MIT"
   },
   "tubelabhq/youtube-research-skills": {
-    "stars": 503,
+    "stars": 544,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -6912,13 +6912,13 @@
     "license": "MIT"
   },
   "tw93/waza": {
-    "stars": 7715,
-    "pushed_at": "2026-12-06",
+    "stars": 7717,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "twostraws/swiftui-agent-skill": {
-    "stars": 6740,
+    "stars": 6755,
     "pushed_at": "2026-10-26",
     "archived": false,
     "license": "MIT"
@@ -6936,31 +6936,31 @@
     "license": "MIT"
   },
   "udapy/rust-agentic-skills": {
-    "stars": 61,
+    "stars": 62,
     "pushed_at": "2026-02-12",
     "archived": false,
     "license": "MIT"
   },
   "udaysharmadev/not-ai": {
-    "stars": 177,
+    "stars": 178,
     "pushed_at": "2026-10-30",
     "archived": false,
     "license": "MIT"
   },
   "uditgoenka/autoresearch": {
-    "stars": 6924,
+    "stars": 6928,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": "MIT"
   },
   "uipath/coder_eval": {
     "stars": 164,
-    "pushed_at": "2026-12-07",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "uizze/uizze": {
-    "stars": 375,
+    "stars": 398,
     "pushed_at": "2026-12-03",
     "archived": false,
     "license": "MIT"
@@ -6972,32 +6972,32 @@
     "license": "MIT"
   },
   "unbrowse-ai/unbrowse": {
-    "stars": 972,
+    "stars": 974,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
   },
   "unclebob/ub-mode": {
-    "stars": 9372,
+    "stars": 9412,
     "pushed_at": "2026-11-02",
     "archived": false,
     "license": "MIT"
   },
   "unclejobs-ai/motion-video-skill": {
-    "stars": 181,
+    "stars": 183,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
   },
   "upload-post/upload-post-skill": {
     "stars": 43,
-    "pushed_at": "2026-11-27",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "upstash/context7": {
-    "stars": 66209,
-    "pushed_at": "2026-12-10",
+    "stars": 66254,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -7008,8 +7008,8 @@
     "license": "Apache-2.0"
   },
   "vaibhavarora14/job-application-agent": {
-    "stars": 183,
-    "pushed_at": "2026-12-09",
+    "stars": 185,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -7026,20 +7026,20 @@
     "license": "MIT"
   },
   "vercel-labs/agent-browser": {
-    "stars": 56038,
-    "pushed_at": "2026-12-10",
+    "stars": 56112,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "vercel-labs/agent-skills": {
-    "stars": 35770,
-    "pushed_at": "2026-11-20",
+    "stars": 35819,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
   "vercel-labs/skills": {
-    "stars": 43096,
-    "pushed_at": "2026-12-10",
+    "stars": 43229,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -7050,7 +7050,7 @@
     "license": "MIT"
   },
   "vibha-ramprakash/claude-video-effects": {
-    "stars": 1462,
+    "stars": 1483,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": null
@@ -7062,7 +7062,7 @@
     "license": "MIT"
   },
   "video-db/skills": {
-    "stars": 162,
+    "stars": 161,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
@@ -7074,31 +7074,31 @@
     "license": "MIT"
   },
   "vincentwei1021/anything2explainer": {
-    "stars": 4016,
+    "stars": 4039,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": null
   },
   "vincentwei1021/video-shotcraft": {
-    "stars": 26274,
+    "stars": 26510,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "Apache-2.0"
   },
   "vincentwei1021/video-talkcraft": {
-    "stars": 2767,
+    "stars": 2792,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
   },
   "vinta/hal-9000": {
-    "stars": 144,
-    "pushed_at": "2026-12-10",
+    "stars": 145,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "virgiliojr94/book-to-skill": {
-    "stars": 40144,
+    "stars": 40202,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
@@ -7116,25 +7116,25 @@
     "license": "MIT"
   },
   "vladikk/modularity": {
-    "stars": 708,
+    "stars": 710,
     "pushed_at": "2026-08-31",
     "archived": false,
     "license": null
   },
   "vladimir-human/humanizer-ru": {
-    "stars": 178,
-    "pushed_at": "2026-12-07",
+    "stars": 180,
+    "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "vmc-inner-circle/k-style-ui-ux": {
-    "stars": 422,
+    "stars": 421,
     "pushed_at": "2026-11-17",
     "archived": false,
     "license": "MIT"
   },
   "voltagent/awesome-claude-code-subagents": {
-    "stars": 27098,
+    "stars": 27156,
     "pushed_at": "2026-11-02",
     "archived": false,
     "license": "MIT"
@@ -7146,14 +7146,14 @@
     "license": "Apache-2.0"
   },
   "voygr-tech/placecall": {
-    "stars": 123,
+    "stars": 122,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": "MIT"
   },
   "vshulcz/deja-vu": {
-    "stars": 1781,
-    "pushed_at": "2026-12-10",
+    "stars": 1789,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -7182,13 +7182,13 @@
     "license": "Apache-2.0"
   },
   "wbh604/uzi-skill": {
-    "stars": 7799,
-    "pushed_at": "2026-11-23",
+    "stars": 7807,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "webmachinelearning/webmcp": {
-    "stars": 5130,
+    "stars": 5136,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
@@ -7206,25 +7206,25 @@
     "license": "MIT"
   },
   "wenlan-app/wenlan": {
-    "stars": 503,
-    "pushed_at": "2026-12-10",
+    "stars": 505,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
   "wenyuchiou/ai-research-skills": {
-    "stars": 736,
+    "stars": 738,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "westng/ocean-watch": {
-    "stars": 39,
+    "stars": 40,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
   },
   "wheresryan22/anatomy": {
-    "stars": 31079,
+    "stars": 31209,
     "pushed_at": "2026-10-18",
     "archived": false,
     "license": "MIT"
@@ -7236,13 +7236,13 @@
     "license": "MIT"
   },
   "willibrandon/pixel-plugin": {
-    "stars": 450,
+    "stars": 449,
     "pushed_at": "2025-10-19",
     "archived": false,
     "license": "MIT"
   },
   "wondelai/skills": {
-    "stars": 3277,
+    "stars": 3337,
     "pushed_at": "2026-11-30",
     "archived": false,
     "license": "MIT"
@@ -7266,7 +7266,7 @@
     "license": "MIT"
   },
   "wpgaurav/bricks-skills": {
-    "stars": 145,
+    "stars": 146,
     "pushed_at": "2026-10-28",
     "archived": false,
     "license": null
@@ -7284,13 +7284,13 @@
     "license": "MIT"
   },
   "wrsmith108/varlock-claude-skill": {
-    "stars": 33,
+    "stars": 34,
     "pushed_at": "2026-03-04",
     "archived": false,
     "license": "MIT"
   },
   "wshobson/agents": {
-    "stars": 43416,
+    "stars": 43457,
     "pushed_at": "2026-12-08",
     "archived": false,
     "license": "MIT"
@@ -7302,7 +7302,7 @@
     "license": "MIT"
   },
   "wy51ai/edulab": {
-    "stars": 2298,
+    "stars": 2326,
     "pushed_at": "2026-11-27",
     "archived": false,
     "license": "Apache-2.0"
@@ -7314,13 +7314,13 @@
     "license": "MIT"
   },
   "xianyu110/ecommerce-image-skills": {
-    "stars": 227,
+    "stars": 230,
     "pushed_at": "2026-10-08",
     "archived": false,
     "license": "MIT"
   },
   "xianyu110/ecommerce-video-skills": {
-    "stars": 179,
+    "stars": 182,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
@@ -7332,8 +7332,8 @@
     "license": "MIT"
   },
   "xiaomacoltai/math-modeling-skill": {
-    "stars": 2031,
-    "pushed_at": "2026-12-10",
+    "stars": 2035,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": null
   },
@@ -7362,13 +7362,13 @@
     "license": "MIT"
   },
   "xquik-dev/x-twitter-scraper": {
-    "stars": 234,
+    "stars": 235,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "xr843/master-skill": {
-    "stars": 621,
+    "stars": 622,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": null
@@ -7380,38 +7380,38 @@
     "license": "Apache-2.0"
   },
   "yahor-punko/mavericks-os": {
-    "stars": 191,
+    "stars": 203,
     "pushed_at": "2026-12-10",
     "archived": false,
     "license": null
   },
   "yamadashy/repomix": {
-    "stars": 29800,
+    "stars": 29825,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "yang0/handraw-style": {
-    "stars": 8703,
+    "stars": 8730,
     "pushed_at": "2026-12-01",
     "archived": false,
     "license": null
   },
   "yanhua1010/self-media-content-workflow": {
-    "stars": 769,
+    "stars": 771,
     "pushed_at": "2026-11-09",
     "archived": false,
     "license": "MIT"
   },
   "yaojingang/yao-meta-skill": {
-    "stars": 2742,
+    "stars": 2741,
     "pushed_at": "2026-11-09",
     "archived": false,
     "license": "MIT"
   },
   "yeachan-heo/oh-my-claudecode": {
-    "stars": 41302,
-    "pushed_at": "2026-12-10",
+    "stars": 41321,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -7428,13 +7428,13 @@
     "license": "MIT"
   },
   "yizhiyanhua-ai/fireworks-tech-graph": {
-    "stars": 12166,
+    "stars": 12175,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": "MIT"
   },
   "ykdojo/claude-code-tips": {
-    "stars": 10434,
+    "stars": 10435,
     "pushed_at": "2026-09-25",
     "archived": false,
     "license": null
@@ -7452,20 +7452,20 @@
     "license": "MIT"
   },
   "yonatangross/orchestkit": {
-    "stars": 318,
-    "pushed_at": "2026-12-10",
+    "stars": 320,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "ypares/rigup.nix": {
     "stars": 100,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "yschimke/compose-ai-tools": {
     "stars": 131,
-    "pushed_at": "2026-12-10",
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -7476,14 +7476,14 @@
     "license": "MIT"
   },
   "ythx-101/live-panel-skill": {
-    "stars": 886,
+    "stars": 885,
     "pushed_at": "2026-11-12",
     "archived": false,
     "license": "MIT"
   },
   "yuan1z0825/nature-skills": {
-    "stars": 56844,
-    "pushed_at": "2026-12-10",
+    "stars": 56939,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "Apache-2.0"
   },
@@ -7500,25 +7500,25 @@
     "license": null
   },
   "yusufkaraaslan/skill_seekers": {
-    "stars": 15471,
+    "stars": 15477,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "yusuke710/manim-skill": {
-    "stars": 237,
+    "stars": 238,
     "pushed_at": "2026-10-07",
     "archived": false,
     "license": "MIT"
   },
   "yuting0624/antigravity-for-claude-code": {
-    "stars": 579,
+    "stars": 583,
     "pushed_at": "2026-12-07",
     "archived": false,
     "license": "MIT"
   },
   "yuwen-cool/yuwen-publish-precheck": {
-    "stars": 826,
+    "stars": 825,
     "pushed_at": "2026-10-08",
     "archived": false,
     "license": "MIT"
@@ -7554,13 +7554,13 @@
     "license": "MIT"
   },
   "zaloog/kanban-tui": {
-    "stars": 291,
+    "stars": 292,
     "pushed_at": "2026-11-29",
     "archived": false,
     "license": "MIT"
   },
   "zanwei/design-dna": {
-    "stars": 2215,
+    "stars": 2217,
     "pushed_at": "2026-08-28",
     "archived": false,
     "license": "MIT"
@@ -7572,49 +7572,49 @@
     "license": "MIT"
   },
   "zarazhangrui/frontend-slides": {
-    "stars": 34257,
+    "stars": 34322,
     "pushed_at": "2026-06-23",
     "archived": false,
     "license": "MIT"
   },
   "zebbern/claude-code-guide": {
-    "stars": 4742,
-    "pushed_at": "2026-12-10",
+    "stars": 4743,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "zekainie/universal-examprep-skill": {
-    "stars": 590,
+    "stars": 595,
     "pushed_at": "2026-12-04",
     "archived": false,
     "license": "MIT"
   },
   "zenbu-labs/terminal-browser": {
-    "stars": 5342,
-    "pushed_at": "2026-12-10",
+    "stars": 5351,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
   "zenstory-ai/drama-skills": {
-    "stars": 5611,
+    "stars": 5657,
     "pushed_at": "2026-12-09",
     "archived": false,
     "license": "MIT"
   },
   "zenstory-ai/oh-story-claudecode": {
-    "stars": 9308,
+    "stars": 9343,
     "pushed_at": "2026-12-06",
     "archived": false,
     "license": "MIT"
   },
   "zenstory-ai/video-recap-skills": {
-    "stars": 683,
+    "stars": 688,
     "pushed_at": "2026-11-27",
     "archived": false,
     "license": "MIT"
   },
   "zeropointrepo/youtube-skills": {
-    "stars": 1265,
+    "stars": 1268,
     "pushed_at": "2026-11-03",
     "archived": false,
     "license": "MIT"
@@ -7626,7 +7626,7 @@
     "license": "MIT"
   },
   "zhuyansen/new-term-radar": {
-    "stars": 2278,
+    "stars": 2280,
     "pushed_at": "2026-11-26",
     "archived": false,
     "license": "MIT"
@@ -7638,8 +7638,8 @@
     "license": "MIT"
   },
   "zilliztech/memsearch": {
-    "stars": 3030,
-    "pushed_at": "2026-12-10",
+    "stars": 3041,
+    "pushed_at": "2026-12-11",
     "archived": false,
     "license": "MIT"
   },
@@ -7656,7 +7656,7 @@
     "license": "MIT"
   },
   "zxkane/aws-skills": {
-    "stars": 381,
+    "stars": 382,
     "pushed_at": "2026-06-15",
     "archived": false,
     "license": "MIT"

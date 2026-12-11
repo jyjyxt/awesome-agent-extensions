@@ -1,0 +1,11 @@
+name: Safe Retry
+repo: https://github.com/moxclaw/safe-retry
+category: coding
+official: false
+agents: [claude-code]
+tags: [reliability, retry, idempotency, timeouts]
+install:
+  claude-code: /plugin install safe-retry --marketplace moxclaw/safe-retry
+description:
+  en: Reads the destination back before an agent resends a write that timed out, and resends only when the first attempt had no effect or a repeat is documented as safe.
+  zh: 智能体重发超时的写入之前，先回读目标位置确认；仅当首次尝试未生效，或文档说明重复发送安全时才重发。

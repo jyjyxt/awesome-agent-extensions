@@ -1,0 +1,12 @@
+name: Termalin
+repo: https://github.com/termalinapp/termalin-plugin
+category: cloud-devops
+official: true
+agents: [claude-code, gemini-cli, antigravity, universal]
+includes: [skills, mcp]
+tags: [ssh, servers, sftp, databases, monitoring, devops]
+install:
+  claude-code: /plugin marketplace add termalinapp/termalin-plugin
+description:
+  en: Official Termalin plugin that connects the hosted Termalin MCP server (OAuth, commercial service) with skills to run commands, edit files, query databases and read metrics on your own servers, with no SSH key given to the agent.
+  zh: Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。

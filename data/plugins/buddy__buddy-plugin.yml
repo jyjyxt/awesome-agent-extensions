@@ -1,0 +1,13 @@
+name: Buddy Plugin
+repo: https://github.com/buddy/buddy-plugin
+category: cloud-devops
+official: true
+agents: [claude-code, universal]
+includes: [skills, commands, subagents]
+tags: [official, buddy, deployment, pipelines, code-review]
+install:
+  claude-code: /plugin marketplace add buddy/buddy-plugin
+  skills-cli: npx skills add buddy/buddy-plugin
+description:
+  en: Official Buddy.Works plugin and skill that lets coding agents deploy apps to sandboxes, publish static sites, expose localhost through tunnels, attach domains, run pipelines and review pull requests through the bdy CLI.
+  zh: Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。

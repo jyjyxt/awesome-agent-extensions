@@ -1,0 +1,12 @@
+name: 500Toolbox MCP
+repo: https://www.npmjs.com/package/@500toolbox/mcp
+category: productivity
+official: true
+agents: [universal]
+tags: [network, seo, hashing, pdf, image]
+install:
+  claude-code: claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp
+  remote-url: https://api.500toolbox.com/api/v1/mcp
+description:
+  en: Hosted MCP server with 30 tools for network, SEO, hashing, PDF and image tasks. API key required, free tier of 100 credits per month plus 200 welcome credits, then pay per successful call.
+  zh: 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。

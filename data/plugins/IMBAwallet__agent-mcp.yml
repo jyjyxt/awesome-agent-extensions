@@ -1,0 +1,13 @@
+name: IMBA Wallet Agent MCP & Skill
+repo: https://github.com/IMBAwallet/agent-mcp
+category: productivity
+official: true
+agents: [claude-code, codex, cursor, universal]
+includes: [skills, mcp]
+tags: [payments, virtual-cards, esim, gift-cards, mcp, crypto]
+install:
+  claude-code: /plugin marketplace add IMBAwallet/agent-mcp
+  skills-cli: npx skills add IMBAwallet/agent-mcp --skill imba-agent
+description:
+  en: Official MIT MCP servers (keyless remote docs + Ed25519 prepaid spend) and cross-agent skill for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC.
+  zh: 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。

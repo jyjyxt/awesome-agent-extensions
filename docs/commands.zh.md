@@ -16,11 +16,23 @@
 | **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | 精选的 Cursor 斜杠命令合集，以 Markdown 存放于 .cursor/commands/，并提供 Claude Code 版本。 | `Cursor` `Claude Code` | `slash-commands` `cursor` `prompts` | — | ⭐ 676<br><sub>2026-11-22</sub> |
 | **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | 社区维护的 Gemini CLI 与 Antigravity 命令与技能包，已收录于官方 Gemini CLI Extensions 目录，覆盖 Git、GitHub、GCP 与日常开发流程。 | `Gemini CLI` `Antigravity` | `gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | — | ⭐ 45<br><sub>2026-12-07</sub> |
 
+## 云与运维
+
+| 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
+| --- | --- | --- | --- | --- | --- |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。 | `Claude Code` `通用` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+
 ## 编排与多代理协作
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
 | --- | --- | --- | --- | --- | --- |
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | 与具体工具无关的轻量 Markdown 提示词，用于生成 PRD 与分步任务列表，引导任意编码 Agent 按任务逐步实现功能。 | `通用` | `prd` `task-list` `prompts` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
+
+## 数据、研究与知识
+
+| 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
+| --- | --- | --- | --- | --- | --- |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。 | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
 
 ## 安全与合规
 

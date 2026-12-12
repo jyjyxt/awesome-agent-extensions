@@ -38,6 +38,12 @@
 | **[UI Craft](https://github.com/educlopez/ui-craft)** | 面向 AI 编程代理的设计工程系统，集成技能、规则与 MCP 工具以交付高质感 UI。 | `通用` | `design-engineering` `ui-design` `design-system` | — | ⭐ 516<br><sub>2026-12-11</sub> |
 | **[Naksha Virtual Design Studio](https://github.com/Adityaraj0421/naksha-studio)** | 虚拟设计工作室插件，内置 30 个设计角色、70 个命令与系统化组件库、无障碍及数据可视化规范。 | `Claude Code` `Cursor` `Windsurf` `Gemini CLI` `+1` | `design-team` `accessibility` `components` | — | ⭐ 360<br><sub>2026-10-18</sub> |
 
+## 云与运维
+
+| 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
+| --- | --- | --- | --- | --- | --- |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。 | `Claude Code` `通用` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+
 ## 编排与多代理协作
 
 | 名称 | 简介 | 兼容工具 | 安装 / 标签 | 安全分 | 活跃度 |
@@ -83,6 +89,7 @@
 | **[OpenInvest Committee Engine](https://github.com/longsizhuo/openInvest)** | 研究级多智能体投研委员会插件，提供隔离分析师角色、可审计结论与防未来函数回测。 | `Claude Code` | `investing` `backtesting` `multi-agent` | — | ⭐ 147<br><sub>2026-12-11</sub> |
 | **[Crypto Claude Intelligence Desk](https://github.com/hugoguerrap/crypto-claude-desk)** | 基于原生 Agent Teams 协同 6 个专家子代理与 66 个 MCP 工具的加密货币情报研究台插件。 | `Claude Code` | `crypto` `agent-teams` `market-intelligence` | — | ⭐ 124<br><sub>2026-08-23</sub> |
 | **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | ⭐ 58<br><sub>2026-10-06</sub> |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。 | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
 
 ## 效率与协作
 

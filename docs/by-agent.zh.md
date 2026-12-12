@@ -6,7 +6,7 @@
 
 > 🛡️ 安全分由官方 GitHub Actions 使用 [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) 自动扫描生成（满分 100，越高越安全：🟢 80–100 · 🟡 50–79 · 🔴 0–49），不可手动提交。
 
-## 通用 (862)
+## 通用 (869)
 
 最佳实践：[通用 AI Agent 最佳实践 (4)](guides.zh.md#通用-ai-agent-最佳实践)
 
@@ -176,6 +176,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -874,8 +880,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Claude Code (1266)
+## Claude Code (1276)
 
 安装参考：`/plugin install <owner>/<repo>`
 
@@ -1078,6 +1085,13 @@
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[SensAI GSC](https://github.com/sensai-academy/sensai-gsc)** `官方` | `MCP` | SensAI 提供的免费 MCP 服务器和命令行工具，用于只读访问 Google Search Console。<br>`claude mcp add gsc -- npx -y @sensaiio/gsc` | `Claude Code` `Codex` `Cursor` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 336.4k<br><sub>2026-12-11</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.5k<br><sub>2026-12-08</sub> |
 | **[Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode)** | `Plugin` | 面向团队协作的 Claude Code 多 Agent 编排插件，整合专业子代理、技能、Hooks 与并行执行工作流。 | `Claude Code` | — | ⭐ 41.3k<br><sub>2026-12-11</sub> |
@@ -2146,11 +2160,14 @@
 | **[Sprites Ads MCP Servers](https://github.com/sprites-ai/ads-mcp-servers)** | `MCP` | 覆盖 Google、Meta、LinkedIn、TikTok、Reddit、Microsoft 和 Apple 广告及 SEO 的托管 MCP 服务器，所有改动都先以审批卡片呈现，经你批准后才会执行。<br>`/plugin marketplace add sprites-ai/claude-plugins` | `Claude Code` `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-05</sub> |
 | **[Starpop](https://github.com/starpopai/plugins)** | `Plugin` | 通过 Starpop 托管的 MCP 服务器研究高转化广告，并生成符合品牌调性的 UGC、静态和视频广告、配音与音乐。<br>`claude plugin install starpop --marketplace starpopai/plugins` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-10</sub> |
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | `Plugin` | 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。 | `Claude Code` | — | — |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | `Plugin` | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | — | — |
+| **[Safe Retry](https://github.com/moxclaw/safe-retry)** | `Skill` | 智能体重发超时的写入之前，先回读目标位置确认；仅当首次尝试未生效，或文档说明重复发送安全时才重发。<br>`/plugin install safe-retry --marketplace moxclaw/safe-retry` | `Claude Code` | 🔴 33/100 | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Codex (1040)
+## Codex (1048)
 
 安装参考：`npx skills add <owner>/<repo>`
 
@@ -2339,6 +2356,13 @@
 | **[Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins)** `官方` | `MCP` | 托管式 MCP 连接器，可查看已保存的销售线索及其公开原帖。需使用 Revenue Scout 账户和限定权限的 MCP 密钥。<br>`codex mcp add revenue_scout --url https://revenuescout.ai/api/mcp --bearer-token-env-var REVENUE_SCOUT_API_KEY` | `Claude Code` `Codex` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[SensAI GSC](https://github.com/sensai-academy/sensai-gsc)** `官方` | `MCP` | SensAI 提供的免费 MCP 服务器和命令行工具，用于只读访问 Google Search Console。<br>`claude mcp add gsc -- npx -y @sensaiio/gsc` | `Claude Code` `Codex` `Cursor` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 336.4k<br><sub>2026-12-11</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.5k<br><sub>2026-12-08</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
@@ -3198,8 +3222,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Cursor (942)
+## Cursor (950)
 
 最佳实践：[Cursor 最佳实践 (4)](guides.zh.md#cursor-最佳实践)
 
@@ -3381,6 +3406,13 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[SensAI GSC](https://github.com/sensai-academy/sensai-gsc)** `官方` | `MCP` | SensAI 提供的免费 MCP 服务器和命令行工具，用于只读访问 Google Search Console。<br>`claude mcp add gsc -- npx -y @sensaiio/gsc` | `Claude Code` `Codex` `Cursor` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 336.4k<br><sub>2026-12-11</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.5k<br><sub>2026-12-08</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
@@ -4147,8 +4179,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Gemini CLI (913)
+## Gemini CLI (920)
 
 最佳实践：[Gemini CLI 最佳实践 (3)](guides.zh.md#gemini-cli-最佳实践)
 
@@ -4328,6 +4361,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -5067,8 +5106,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## OpenCode (901)
+## OpenCode (908)
 
 最佳实践：[OpenCode 最佳实践 (3)](guides.zh.md#opencode-最佳实践)
 
@@ -5243,6 +5283,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Superpowers](https://github.com/obra/superpowers)** | `Plugin` | 面向编码 Agent 的结构化工程工作流插件，内置方案设计、严格 TDD、系统化调试与子代理驱动开发。<br>`/plugin install obra/superpowers` | `Claude Code` `Codex` `Cursor` `OpenCode` | — | ⭐ 336.4k<br><sub>2026-12-11</sub> |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.5k<br><sub>2026-12-08</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
@@ -5975,8 +6021,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Antigravity (885)
+## Antigravity (892)
 
 最佳实践：[Antigravity 最佳实践 (4)](guides.zh.md#antigravity-最佳实践)
 
@@ -6147,6 +6194,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.5k<br><sub>2026-12-08</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
@@ -6867,8 +6920,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## GitHub Copilot (890)
+## GitHub Copilot (897)
 
 最佳实践：[GitHub Copilot 最佳实践 (4)](guides.zh.md#github-copilot-最佳实践)
 
@@ -7041,6 +7095,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[wshobson/agents](https://github.com/wshobson/agents)** | `Plugin` | 多端模块化插件市场，组合专业子代理、技能与命令，覆盖多语言开发、测试、安全与架构工作流。<br>`/plugin marketplace add wshobson/agents` | `Claude Code` `Codex` `Cursor` `OpenCode` `+2` | — | ⭐ 43.5k<br><sub>2026-12-08</sub> |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
@@ -7764,8 +7824,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Windsurf (868)
+## Windsurf (875)
 
 最佳实践：[Windsurf 最佳实践 (4)](guides.zh.md#windsurf-最佳实践)
 
@@ -7936,6 +7997,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -8639,8 +8706,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## DeepSeek Harness (877)
+## DeepSeek Harness (884)
 
 最佳实践：[DeepSeek Harness 最佳实践 (3)](guides.zh.md#deepseek-harness-最佳实践)
 
@@ -8810,6 +8878,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -9523,8 +9597,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Kiro (862)
+## Kiro (869)
 
 最佳实践：[Kiro 最佳实践 (5)](guides.zh.md#kiro-最佳实践)
 
@@ -9694,6 +9769,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -10392,8 +10473,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Cline (862)
+## Cline (869)
 
 最佳实践：[Cline 最佳实践 (4)](guides.zh.md#cline-最佳实践)
 
@@ -10563,6 +10645,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -11261,8 +11349,9 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 
-## Pi (863)
+## Pi (870)
 
 最佳实践：[Pi 最佳实践 (4)](guides.zh.md#pi-最佳实践)
 
@@ -11433,6 +11522,12 @@
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[SocialMediaScraper Local MCP](https://github.com/aistudio12/socialmediascraper-mcp-node)** `官方` | `MCP` | MIT本地stdio适配器：检查197项过往快照的社交数据API元数据并预览未发送请求。所示安装命令为POSIX语法；真实数据另需自备密钥、预付费和显式开启。官网：https://socialmediascraper.org/ 文档：https://socialmediascraper.org/docs/<br>`env SOCIALMEDIASCRAPER_ENABLE_PAID_REQUESTS=false SOCIALMEDIASCRAPER_PROCESS_BUDGET_USD=0 SOCIALMEDIASCRAPER_API_KEY= npm exec --yes --ignore-scripts --no-audit --no-fund --package=https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz -- socialmediascraper-mcp` | `通用` | — | ⭐ 0<br><sub>2026-12-01</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | `Plugin` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。<br>`/plugin marketplace add buddy/buddy-plugin` | `Claude Code` `通用` | — | — |
+| **[Central Bank Rates MCP](https://github.com/AllRates-Today/central-bank-mcp)** `官方` | `MCP` | 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。<br>`claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp` | `Claude Code` `Cursor` `通用` | — | — |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | `Plugin` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。<br>`/plugin marketplace add IMBAwallet/agent-mcp` | `Claude Code` `Codex` `Cursor` `通用` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | `Plugin` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。<br>`/plugin marketplace add termalinapp/termalin-plugin` | `Claude Code` `Gemini CLI` `Antigravity` `通用` | — | — |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | `Skill` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | — | — |
 | **[Vibe Kanban](https://github.com/BloopAI/vibe-kanban)** | `工具` | 可视化看板编排工具，支持同时调度、监控并评审 Claude Code、Codex 等多个编码 Agent 的并行任务。 | `Claude Code` `Codex` `通用` | — | ⭐ 29.0k<br><sub>2026-12-05</sub> |
 | **[AI Research SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** | `Skill` | 全面的开源 AI 科研与机器学习工程技能库，覆盖模型微调、RLHF、推理优化与评测实验。 | `通用` `Claude Code` | — | ⭐ 15.2k<br><sub>2026-10-11</sub> |
 | **[Claude Red](https://github.com/SnailSploit/Claude-Red)** | `Skill` | 结构化进攻性安全技能库，以 SKILL.md 形式为 Claude 提供专业红队测试与渗透方法论。 | `Claude Code` `通用` | — | ⭐ 12.1k<br><sub>2026-11-17</sub> |
@@ -12131,4 +12226,5 @@
 | **[SuperScalar Lightning MCP](https://github.com/8144225309/superscalar-mcp)** | `MCP` | 面向比特币闪电网络通道工厂与 SuperScalar 协议的 MCP 与技能包，支持架构评审与二层扩容分析。 | `Claude Code` `通用` | — | ⭐ 0<br><sub>2026-03-03</sub> |
 | **[Devil Spec Reviewer](https://github.com/dhha22/devil-skill)** | `Skill` | 实现前需求与设计文档评审技能，专门挖掘 PRD 和方案中未写明的边界条件、缺失状态与策略漏洞。 | `通用` `Claude Code` | — | — |
 | **[Dory](https://github.com/tjqscott/dory)** | `Skill` | 使用关联 Wiki、调研结论与交接清单持续维护项目级 Agent 记忆。 | `Claude Code` `通用` | — | — |
+| **[SERP Result Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp)** | `MCP` | 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。<br>`claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp` | `Claude Code` `Cursor` `Codex` `通用` | — | — |
 

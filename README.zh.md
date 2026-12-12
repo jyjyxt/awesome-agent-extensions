@@ -14,11 +14,11 @@
 
 Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Subagents、Hooks、MCP 服务及完整工作流组合在一起。适合需要复用和分发一套 Agent 工作流的场景。
 
-浏览 [全部插件 (380)](docs/plugins.zh.md)，使用 `/plugin install <owner>/<repo>` 安装单个插件，或使用 `/plugin marketplace add <owner>/<repo>` 添加插件市场。
+浏览 [全部插件 (384)](docs/plugins.zh.md)，使用 `/plugin install <owner>/<repo>` 安装单个插件，或使用 `/plugin marketplace add <owner>/<repo>` 添加插件市场。
 
 ## 快速入口
 
-- [Plugins（复合插件） (380)](docs/plugins.zh.md) · [Skills（技能包） (1050)](docs/skills.zh.md) · [MCP / Connectors (157)](docs/mcp.zh.md) · [Subagents（子代理） (66)](docs/subagents.zh.md) · [规则与配置 (6)](docs/configuration.zh.md) · [斜杠命令 (5)](docs/commands.zh.md) · [项目模板 (4)](docs/templates.zh.md) · [自动化与 Hooks (6)](docs/automation.zh.md) · [扩展管理工具 (135)](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md) · [最佳实践 (51)](docs/guides.zh.md)
+- [Plugins（复合插件） (384)](docs/plugins.zh.md) · [Skills（技能包） (1055)](docs/skills.zh.md) · [MCP / Connectors (163)](docs/mcp.zh.md) · [Subagents（子代理） (68)](docs/subagents.zh.md) · [规则与配置 (6)](docs/configuration.zh.md) · [斜杠命令 (7)](docs/commands.zh.md) · [项目模板 (4)](docs/templates.zh.md) · [自动化与 Hooks (6)](docs/automation.zh.md) · [扩展管理工具 (135)](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md) · [最佳实践 (51)](docs/guides.zh.md)
 
 <details>
 <summary>常见工具插件安装速查</summary>
@@ -59,14 +59,14 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 
 ## 按场景目录
 
-- [官方与精选 (213)](#官方与精选)
-- [编码与工程 (201)](#编码与工程) — 代码开发、重构、测试、调试、代码审查与 Git 工作流。
+- [官方与精选 (220)](#官方与精选)
+- [编码与工程 (202)](#编码与工程) — 代码开发、重构、测试、调试、代码审查与 Git 工作流。
 - [前端与设计 (165)](#前端与设计) — UI 开发、设计系统、浏览器自动化、视觉审查与 Figma 集成。
-- [云与运维 (52)](#云与运维) — 部署、容器、可观测性、数据库与云平台集成。
+- [云与运维 (54)](#云与运维) — 部署、容器、可观测性、数据库与云平台集成。
 - [编排与多代理协作 (178)](#编排与多代理协作) — 多 Agent 协同、规划流水线、记忆层与工作流编排。
-- [数据、研究与知识 (154)](#数据研究与知识) — 联网检索、文档处理、数据分析、学术研究与知识库。
-- [效率与协作 (172)](#效率与协作) — 文档、项目管理、日历、即时通讯与日常办公协作。
-- [内容与营销 (254)](#内容与营销) — 写作、SEO、社媒发布、音视频制作与增长营销。
+- [数据、研究与知识 (156)](#数据研究与知识) — 联网检索、文档处理、数据分析、学术研究与知识库。
+- [效率与协作 (174)](#效率与协作) — 文档、项目管理、日历、即时通讯与日常办公协作。
+- [内容与营销 (257)](#内容与营销) — 写作、SEO、社媒发布、音视频制作与增长营销。
 - [安全与合规 (49)](#安全与合规) — 漏洞扫描、敏感信息检测、安全护栏与合规审计。
 - [插件市场与开发工具 (55)](#插件市场与开发工具) — 插件市场、技能聚合站、跨端安装器与插件开发工具。
 
@@ -95,7 +95,7 @@ Claude Code 插件是可安装的扩展包，可将 Skills、斜杠命令、Suba
 | **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `官方` | `规则` | GitHub 官方整理的 Copilot 自定义指令、Agent、Skills、Hooks 与提示词合集，并在 awesome-copilot.github.com 提供可搜索目录。 | `GitHub Copilot` | — | ⭐ 42.0k<br><sub>2026-12-11</sub> |
 | **[Vercel Agent Skills](https://github.com/vercel-labs/agent-skills)** `官方` | `Skill` | Vercel 官方维护的 Agent 技能集合，涵盖 React 最佳实践、Web 设计规范与部署流程。 | `通用` | — | ⭐ 35.8k<br><sub>2026-12-11</sub> |
 
-_当前仅展示前 20 条（共 213 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 220 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 编码与工程
 
@@ -124,7 +124,7 @@ _代码开发、重构、测试、调试、代码审查与 Git 工作流。_
 | **[Resend Agent Skills](https://github.com/resend/resend-skills)** `官方` | `Skill` | Resend 官方 Agent 技能集，辅助智能体集成邮件发送与接收功能。 | `通用` | — | ⭐ 221<br><sub>2026-12-11</sub> |
 | **[MATLAB & Simulink Agent Skills](https://github.com/matlab/agent-skills-playground)** `官方` | `Skill` | MathWorks 官方开源的 MATLAB 与 Simulink 工程建模 Agent Skills 技能示例库。 | `Claude Code` `通用` | — | ⭐ 206<br><sub>2026-10-14</sub> |
 
-_当前仅展示前 20 条（共 201 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 202 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 前端与设计
 
@@ -182,7 +182,7 @@ _部署、容器、可观测性、数据库与云平台集成。_
 | **[Qdrant Skills](https://github.com/qdrant/skills)** `官方` | `Skill` | Qdrant 官方 Agent 技能包，涵盖向量检索操作、性能调优、部署升级与 SDK 开发。 | `Claude Code` `通用` | — | ⭐ 273<br><sub>2026-12-10</sub> |
 | **[TraxAgent Budget Governance](https://github.com/ccarter01011/traxagent-claude-plugin)** `官方` | `Plugin` | 只读 AI 预算治理与成本分析插件，快速定位 Token 开销来源并给出具体降本建议。 | `Claude Code` `Cursor` `通用` | — | ⭐ 248<br><sub>2026-11-30</sub> |
 
-_当前仅展示前 20 条（共 52 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 54 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 编排与多代理协作
 
@@ -240,7 +240,7 @@ _联网检索、文档处理、数据分析、学术研究与知识库。_
 | **[InfraNodus Graph Insight Skills](https://github.com/infranodus/skills)** `官方` | `Skill` | InfraNodus 官方文本网络图谱分析技能，通过发现概念盲区提升大模型深度洞察力。 | `Claude Code` `通用` | — | ⭐ 129<br><sub>2026-11-12</sub> |
 | **[Live Tennis API MCP](https://github.com/livetennisapi/livetennisapi-mcp)** `官方` | `MCP` | Live Tennis API 官方 MCP 服务器，为 AI Agent 提供实时网球比分、ATP/WTA 排名与赛事统计数据。 | `通用` | — | ⭐ 126<br><sub>2026-12-11</sub> |
 
-_当前仅展示前 20 条（共 154 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 156 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 效率与协作
 
@@ -267,9 +267,9 @@ _文档、项目管理、日历、即时通讯与日常办公协作。_
 | **[Eventtia MCP](https://github.com/Eventtia/connect-mcp-server)** `官方` | `MCP` | Eventtia 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于管理活动、参会者、报名、议程、签到与支付。<br>`claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp` | `通用` | 🔴 49/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[ReleasePad](https://github.com/felixmacx/releasepad-mcp-server)** `官方` | `MCP` | ReleasePad 官方托管 MCP 服务器（Streamable HTTP、OAuth 2.1），用于起草、发布、安排并分析更新日志帖子。需要 ReleasePad Pro 方案。<br>`claude mcp add --transport http releasepad https://pro.releasepad.io/mcp` | `通用` | 🔴 0/100 | ⭐ 0<br><sub>2026-12-04</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | `Skill` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | — | ⭐ 0<br><sub>2026-07-04</sub> |
-| **[Career Ops](https://github.com/career-ops-hq/career-ops)** | `Plugin` | 本地运行的 AI 求职辅助插件与工具集，支持岗位匹配评分、ATS 简历定制、面试准备与投递追踪。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | — | ⭐ 87.9k<br><sub>2026-12-11</sub> |
+| **[500Toolbox MCP](https://www.npmjs.com/package/@500toolbox/mcp)** `官方` | `MCP` | 托管式 MCP 服务器，提供 30 个用于网络、SEO、哈希、PDF 和图像任务的工具。需要 API 密钥，免费层每月 100 点额度，另有 200 点欢迎额度，之后按成功调用次数付费。<br>`claude mcp add --transport http 500toolbox https://api.500toolbox.com/api/v1/mcp` | `通用` | — | — |
 
-_当前仅展示前 20 条（共 172 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 174 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 内容与营销
 
@@ -298,7 +298,7 @@ _写作、SEO、社媒发布、音视频制作与增长营销。_
 | **[Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** `官方` | `Plugin` | 开源的 SEO/AEO/GEO 优化插件，包含 12 个技能、5 个子代理与 3 个命令，覆盖站点审计、Schema 与内容规划。 | `Claude Code` | — | ⭐ 82<br><sub>2026-12-03</sub> |
 | **[Bria AI Image Skill](https://github.com/Bria-AI/bria-skill)** `官方` | `Skill` | 通过 Bria.ai API 实现文生图、自然语言修图与背景抠图，输出透明背景 PNG。 | `Claude Code` `通用` | — | ⭐ 76<br><sub>2026-11-30</sub> |
 
-_当前仅展示前 20 条（共 254 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
+_当前仅展示前 20 条（共 257 条）。完整列表请浏览 [Plugins（复合插件）](docs/plugins.zh.md) · [Skills（技能包）](docs/skills.zh.md) · [MCP / Connectors](docs/mcp.zh.md) · [Subagents（子代理）](docs/subagents.zh.md) · [规则与配置](docs/configuration.zh.md) · [斜杠命令](docs/commands.zh.md) · [项目模板](docs/templates.zh.md) · [自动化与 Hooks](docs/automation.zh.md) · [扩展管理工具](docs/tools.zh.md) · [按工具浏览](docs/by-agent.zh.md)。_
 
 ## 安全与合规
 

@@ -128,6 +128,8 @@
 | **[PostgreSQL AI Guide](https://github.com/timescale/pg-aiguide)** `官方` | Timescale 官方 PostgreSQL MCP 与 Claude 插件，提供权威 Postgres 技能、版本文档与查询最佳实践。 | `Claude Code` `通用` | `official` `postgres` `timescale` | — | ⭐ 1.9k<br><sub>2026-12-10</sub> |
 | **[Sentry Agentic Toolkit](https://github.com/getsentry/toolkit)** `官方` | Sentry 官方 Agent 工具套件，融合 MCP 与技能用于排查线上报错、堆栈追踪与回归定位。 | `通用` `Claude Code` | `official` `sentry` `debugging` | — | ⭐ 990<br><sub>2026-12-11</sub> |
 | **[TraxAgent Budget Governance](https://github.com/ccarter01011/traxagent-claude-plugin)** `官方` | 只读 AI 预算治理与成本分析插件，快速定位 Token 开销来源并给出具体降本建议。 | `Claude Code` `Cursor` `通用` | `ai-cost` `governance` `budget` | — | ⭐ 248<br><sub>2026-11-30</sub> |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。 | `Claude Code` `通用` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。 | `Claude Code` `Gemini CLI` `Antigravity` `通用` | `/plugin marketplace add termalinapp/termalin-plugin` | — | — |
 | **[Aerovato Persistent Containers](https://github.com/aerovato/container)** | 为 AI 编程提供持久化隔离 Linux 开发工作区容器的 Claude Code 插件。 | `Claude Code` `通用` | `linux` `containers` `workspaces` | — | ⭐ 392<br><sub>2026-10-23</sub> |
 | **[Claude Carbon](https://github.com/gwittebolle/claude-carbon)** | 通过状态栏与 Hooks 实时追踪 Claude Code 会话碳足迹与能耗的环保监控插件。 | `Claude Code` | `carbon-footprint` `statusline` `hooks` | — | ⭐ 275<br><sub>2026-12-11</sub> |
 | **[SecondSky Cloudflare & React Skills](https://github.com/secondsky/claude-skills)** | 聚焦 Cloudflare、React、Tailwind v4 与 AI 集成的生产级 Claude Code 技能与 Hooks 插件。 | `Claude Code` | `cloudflare` `react` `tailwind-v4` | — | ⭐ 259<br><sub>2026-12-07</sub> |
@@ -284,6 +286,7 @@
 | **[Mycelium AI Brain](https://github.com/mycelium-hq/ai-brain-starter)** | 面向 Claude Code 的个人知识操作系统插件，整合长期记忆、日志复盘、知识图谱与模式识别。 | `Claude Code` | `memory` `obsidian` `journaling` | — | ⭐ 63<br><sub>2026-12-11</sub> |
 | **[Agon](https://github.com/AutoResearch-Factory/Agon)** | 基于 Prompt Economy 的全学科自动科研 Claude Code 插件，在所有 autoresearch 系统中提示词量最小：18 个角色的 prompt 一共 230.6 KiB。 | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | ⭐ 58<br><sub>2026-10-06</sub> |
 | **[pdfToMarkdown](https://github.com/ThiloReintjes/pdftomarkdown-skill)** | Claude Code 插件与技能，可将扫描件、表格、多栏排版及中日韩文档等复杂 PDF 高保真转换为 Markdown。 | `Claude Code` `通用` | `pdf` `markdown` `ocr` | — | ⭐ 3<br><sub>2026-12-04</sub> |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | 多 agent 符号回归（symbolic regression）Claude Code 插件，精确恢复所有已发表的符号回归系统都解不出的 3 道 cp3-bench 题。 | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
 
 ## 效率与协作
 
@@ -296,6 +299,7 @@
 | **[Taskade Official Plugin & MCP](https://github.com/taskade/mcp)** `官方` | Taskade 官方 Agent 插件与 MCP 服务，支持接入工作区协作与 OpenAPI 转 MCP 代码生成。 | `Claude Code` `Cursor` `Codex` `通用` | `taskade` `workspace` `openapi` | — | ⭐ 174<br><sub>2026-12-11</sub> |
 | **[WakaTime for Claude Code](https://github.com/wakatime/claude-code-wakatime)** `官方` | WakaTime 官方 Claude Code 插件，自动记录 AI 辅助编程时长与项目代码活跃数据。 | `Claude Code` | `wakatime` `time-tracking` `analytics` | — | ⭐ 102<br><sub>2026-10-30</sub> |
 | **[Beezi Cost & Usage Plugin](https://github.com/Beezi-AI/beezi-claude-plugin)** `官方` | Beezi 官方插件，用于追踪 Claude Code 单会话成本、生成个人用量摘要并一键起草工单。 | `Claude Code` | `cost-tracking` `analytics` `token-usage` | — | ⭐ 63<br><sub>2026-12-11</sub> |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。 | `Claude Code` `Codex` `Cursor` `通用` | `/plugin marketplace add IMBAwallet/agent-mcp` | — | — |
 | **[Career Ops](https://github.com/career-ops-hq/career-ops)** | 本地运行的 AI 求职辅助插件与工具集，支持岗位匹配评分、ATS 简历定制、面试准备与投递追踪。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | `job-search` `resume` `career` | — | ⭐ 87.9k<br><sub>2026-12-11</sub> |
 | **[Text to CAD](https://github.com/earthtojake/text-to-cad)** | 支持主流编码 Agent 的文本生成 CAD 插件与 MCP 套件，可用自然语言设计实体模型并导出工程文件。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+1` | `cad` `3d-modeling` `mechanical-engineering` | — | ⭐ 28.5k<br><sub>2026-12-11</sub> |
 | **[Vibe Wise](https://github.com/nykooi1/vibe-wise)** | 在 AI 编写代码的同时引导开发者理解架构与实现原理的伴随式学习插件。 | `Claude Code` `Codex` | `learning` `coding` `education` | — | ⭐ 4.5k<br><sub>2026-10-09</sub> |

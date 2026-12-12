@@ -323,6 +323,18 @@
     "scanner_version": "2.13.7",
     "mode": "static"
   },
+  "moxclaw/safe-retry": {
+    "score": 33,
+    "risk_score": 67,
+    "severity": "HIGH",
+    "recommendation": "DO_NOT_INSTALL",
+    "findings": 0,
+    "pushed_at": null,
+    "scanned_at": "2026-12-12",
+    "scanner": "NVIDIA/SkillSpector",
+    "scanner_version": "2.13.9",
+    "mode": "static"
+  },
   "multica-ai/andrej-karpathy-skills": {
     "score": 25,
     "risk_score": 75,

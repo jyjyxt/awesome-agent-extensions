@@ -180,6 +180,7 @@
 | **[Charles Proxy Extract Skill](https://github.com/wannabehero/charles-proxy-extract-skill)** | 提取并分析 Charles Proxy 抓包会话文件中的 HTTP 流量数据，辅助接口排查与调试。 | `Claude Code` `通用` | `charles-proxy` `http` `debugging` | — | ⭐ 9<br><sub>2025-12-28</sub> |
 | **[Bleu](https://github.com/Nirvaan05/Bleu-plugin)** | 编码前架构蓝图插件与技能，将初步项目想法拆解为包含组件、流程与文件级执行清单的完整实现方案。 | `通用` `Claude Code` | `architecture` `planning` `blueprint` | — | ⭐ 4<br><sub>2026-06-25</sub> |
 | **[Great CTO](https://github.com/avelikiy/great_cto)** | 面向全软件生命周期的 Claude Code 插件，内置专家子代理、命令、合规流程与经验沉淀机制。 | `Claude Code` | `sdlc` `compliance` `engineering-leadership` | — | — |
+| **[Safe Retry](https://github.com/moxclaw/safe-retry)** | 智能体重发超时的写入之前，先回读目标位置确认；仅当首次尝试未生效，或文档说明重复发送安全时才重发。 | `Claude Code` | `/plugin install safe-retry --marketplace moxclaw/safe-retry` | 🔴 33/100 | — |
 
 ## 前端与设计
 
@@ -353,6 +354,8 @@
 | **[Neon Postgres Skills](https://github.com/neondatabase/postgres-skills)** `官方` | Neon 官方 PostgreSQL 技能包，涵盖表结构设计、索引策略、查询优化、数据库迁移及常见避坑指南。 | `通用` `Claude Code` | `official` `postgres` `neon` | — | ⭐ 72<br><sub>2026-12-07</sub> |
 | **[Cybrix Deploy Skills](https://github.com/cybrixcc/cybrix-skills)** `官方` | Cybrix 官方自动部署与托管技能包，支持在 Claude Code 中一键完成构建与上线发布。 | `Claude Code` | `deployment` `hosting` `devops` | — | ⭐ 50<br><sub>2026-05-06</sub> |
 | **[Mailtrap Skills](https://github.com/mailtrap/mailtrap-skills)** `官方` | Mailtrap 官方技能包，支持邮件发送、沙箱测试、域名配置与联系人管理。 | `Claude Code` `通用` | `mailtrap` `email` `sandbox` | — | ⭐ 11<br><sub>2026-11-29</sub> |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `官方` | Buddy.Works 官方插件与技能，让编码 Agent 通过 bdy CLI 将应用部署到沙箱、发布静态站点、通过隧道暴露本地服务、绑定域名、运行流水线并审查 Pull Request。 | `Claude Code` `通用` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+| **[Termalin](https://github.com/termalinapp/termalin-plugin)** `官方` | Termalin 官方插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带技能，可在自己的服务器上执行命令、编辑文件、查询数据库并查看指标，智能体无需 SSH 密钥。 | `Claude Code` `Gemini CLI` `Antigravity` `通用` | `/plugin marketplace add termalinapp/termalin-plugin` | — | — |
 | **[PinMe Deploy Skill](https://github.com/glitternetwork/pinme)** | 使用 PinMe 快速部署静态网站或全栈 Web 项目。 | `Claude Code` `通用` | `deployment` `hosting` `static-sites` | — | ⭐ 3.8k<br><sub>2026-09-12</sub> |
 | **[Terraform Skill](https://github.com/antonbabenko/terraform-skill)** | 涵盖模块设计、自动化测试、CI/CD 流程与生产级基础设施实践的 Terraform 与 OpenTofu Agent 技能。 | `通用` | `terraform` `opentofu` `iac` | — | ⭐ 2.5k<br><sub>2026-11-19</sub> |
 | **[GoLive Skill](https://github.com/mikehasa/golive-skill)** | 零依赖 Node CLI 与 Agent 技能，按检测、规划、审批、部署与验证流程帮产品一站式上线生产环境。 | `通用` | `deployment` `devops` `hosting` | — | ⭐ 1.7k<br><sub>2026-10-11</sub> |
@@ -657,6 +660,7 @@
 | **[ComPDF Agent Skills](https://github.com/ComPDFKit/compdf-skills)** `官方` | ComPDFKit 官方 PDF 处理技能包，支持转换、编辑、拆分、合并、对比与压缩 PDF 文档。 | `Claude Code` `Cursor` `GitHub Copilot` `OpenCode` `+1` | `pdf` `document-processing` `conversion` | — | ⭐ 111<br><sub>2026-08-12</sub> |
 | **[Airtable Agent Skills](https://github.com/Airtable/skills)** `官方` | Airtable 官方 Agent 技能包，辅助操作 Airtable 数据表结构、自动化流程与扩展开发。 | `通用` `Claude Code` | `official` `airtable` `database` | — | ⭐ 56<br><sub>2026-07-21</sub> |
 | **[WorkorAI Agent Kit](https://github.com/work0r-ai/agent-kit)** `官方` | WorkorAI 官方人才市场技能包，通过 MCP 支持求职检索、职位发布及带透明匹配解释的候选人评估。 | `通用` `Claude Code` | `official` `recruiting` `job-search` | — | ⭐ 0<br><sub>2026-07-04</sub> |
+| **[IMBA Wallet Agent MCP & Skill](https://github.com/IMBAwallet/agent-mcp)** `官方` | 官方开源 MIT MCP 服务（免密钥远程文档 + Ed25519 预付消费）与跨智能体 Skill，支持加密充值的虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 及 20,000+ 礼品卡。 | `Claude Code` `Codex` `Cursor` `通用` | `/plugin marketplace add IMBAwallet/agent-mcp` | — | — |
 | **[Career Ops](https://github.com/career-ops-hq/career-ops)** | 本地运行的 AI 求职辅助插件与工具集，支持岗位匹配评分、ATS 简历定制、面试准备与投递追踪。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | `job-search` `resume` `career` | — | ⭐ 87.9k<br><sub>2026-12-11</sub> |
 | **[PPT Master](https://github.com/hugohe3/ppt-master)** | 将文档或主题转化为原生 PowerPoint 演示文稿的 Agent 技能，支持图表、动画、配音旁白与自定义模板。 | `通用` | `powerpoint` `presentations` `slides` | — | ⭐ 84.0k<br><sub>2026-12-11</sub> |
 | **[Composio Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills)** | Composio 出品的实用 Claude 技能集，涵盖深度写作、会议洞察、文件/发票整理与音视频工具。 | `Claude Code` `通用` | `writing` `media` `files` | — | ⭐ 81.5k<br><sub>2026-09-18</sub> |
@@ -812,6 +816,7 @@
 | **[deAPI Media Skills](https://github.com/deapi-ai/claude-code-skills)** `官方` | 基于 deAPI 的全能 AI 媒体技能包，支持 Flux 生图、语音合成、音视频转录、OCR、视频生成与超分。 | `Claude Code` `Cursor` `Windsurf` `通用` | `media` `flux` `tts` | — | ⭐ 23<br><sub>2026-12-08</sub> |
 | **[Kling AI Plugin & MCP](https://github.com/klingai-tech/claude-plugin)** `官方` | 可灵 AI（Kling AI）官方跨端插件，集成提示词分镜技能与 OAuth 2.1 远程 MCP 服务，支持视频生成、生图、动作控制与主体一致性复用。 | `通用` `Claude Code` `Cursor` `Codex` `+2` | `video-generation` `image-generation` `motion-control` | 🔴 0/100 | ⭐ 8<br><sub>2026-12-11</sub> |
 | **[MimikFlow](https://github.com/mohamedalani/mimikflow-mcp)** `官方` | MimikFlow（AI SDR）的官方插件、两个技能与远程 OAuth MCP。处理高意向线索（购买信号、帖子互动者、资料访客），在 LinkedIn、邮件和 WhatsApp 上跟进，查看优先致电对象，审批回复并跟踪已预约会议。付费 SaaS，提供 14 天试用。 | `Claude Code` `Codex` `Cursor` `Gemini CLI` `+2` | `/plugin marketplace add mohamedalani/mimikflow-mcp` | — | ⭐ 0<br><sub>2026-12-10</sub> |
+| **[Vidmoat Editing Skill](https://github.com/fredabila/vidmoat-skill)** `官方` | 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。 | `通用` `Claude Code` `Codex` `Cursor` | `video-editing` `video` `mcp` | — | — |
 | **[Claude Blog](https://github.com/AgriciDaniel/claude-blog)** | 开源博客创作插件，内置 32 个技能、30 个 /blog 命令与 5 个子代理，支持调研、百分制评审与五重交付门禁。 | `Claude Code` | `blog` `seo` `geo` | — | ⭐ 3.1k<br><sub>2026-12-03</sub> |
 | **[Humanizer](https://github.com/blader/humanizer)** | 用于识别并消除文本中典型 AI 写作痕迹、让表达更自然贴近真人风格的写作技能。 | `Claude Code` `Codex` `Cursor` | `writing` `humanizer` `copywriting` | 🔴 2/100 | ⭐ 79.5k<br><sub>2026-11-19</sub> |
 | **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** | 面向 AI Agent 的营销技能合集，覆盖转化率优化、文案撰写、SEO、数据分析与增长工程。 | `Claude Code` `Codex` | `marketing` `copywriting` `seo` | — | ⭐ 65.8k<br><sub>2026-12-11</sub> |

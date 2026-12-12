@@ -16,11 +16,23 @@
 | **[Cursor Commands](https://github.com/hamzafer/cursor-commands)** | Curated Cursor slash commands stored as Markdown in .cursor/commands/, with a Claude Code variant included. | `Cursor` `Claude Code` | `slash-commands` `cursor` `prompts` | — | ⭐ 676<br><sub>2026-11-22</sub> |
 | **[Gemini CLI Custom Commands](https://github.com/palladius/gemini-cli-custom-commands)** | Community Gemini CLI and Antigravity command and skill pack, listed in the official Gemini CLI Extensions directory, covering git, GitHub, GCP, and everyday dev workflows. | `Gemini CLI` `Antigravity` | `gemini extensions install https://github.com/palladius/gemini-cli-custom-commands` | — | ⭐ 45<br><sub>2026-12-07</sub> |
 
+## Cloud, DevOps & Infrastructure
+
+| Name | Description | Agents | Install / Tags | Security | Activity |
+| --- | --- | --- | --- | --- | --- |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `Official` | Official Buddy.Works plugin and skill that lets coding agents deploy apps to sandboxes, publish static sites, expose localhost through tunnels, attach domains, run pipelines and review pull requests through the bdy CLI. | `Claude Code` `Universal` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+
 ## Agent Orchestration & Workflows
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
 | **[AI Dev Tasks](https://github.com/snarktank/ai-dev-tasks)** | Lightweight, tool-agnostic markdown prompts for creating a PRD and a step-by-step task list, so you can guide any coding agent through a feature one task at a time. | `Universal` | `prd` `task-list` `prompts` | — | ⭐ 7.8k<br><sub>2025-11-05</sub> |
+
+## Data, Research & Knowledge
+
+| Name | Description | Agents | Install / Tags | Security | Activity |
+| --- | --- | --- | --- | --- | --- |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | Claude Code plugin for symbolic regression that searches over Research States. It exactly recovers 3 cp3-bench problems that 12 published SR systems fail to solve. | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
 
 ## Security & Compliance
 

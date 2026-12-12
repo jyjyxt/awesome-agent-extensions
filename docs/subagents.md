@@ -38,6 +38,12 @@
 | **[UI Craft](https://github.com/educlopez/ui-craft)** | Design engineering system for AI coding agents combining skills, rules, MCP tools, and workflows for craft-level UI. | `Universal` | `design-engineering` `ui-design` `design-system` | — | ⭐ 516<br><sub>2026-12-11</sub> |
 | **[Naksha Virtual Design Studio](https://github.com/Adityaraj0421/naksha-studio)** | Virtual design agency plugin bundling 30 design roles, 70 commands, and deep accessibility and data-visualization knowledge. | `Claude Code` `Cursor` `Windsurf` `Gemini CLI` `+1` | `design-team` `accessibility` `components` | — | ⭐ 360<br><sub>2026-10-18</sub> |
 
+## Cloud, DevOps & Infrastructure
+
+| Name | Description | Agents | Install / Tags | Security | Activity |
+| --- | --- | --- | --- | --- | --- |
+| **[Buddy Plugin](https://github.com/buddy/buddy-plugin)** `Official` | Official Buddy.Works plugin and skill that lets coding agents deploy apps to sandboxes, publish static sites, expose localhost through tunnels, attach domains, run pipelines and review pull requests through the bdy CLI. | `Claude Code` `Universal` | `/plugin marketplace add buddy/buddy-plugin` | — | — |
+
 ## Agent Orchestration & Workflows
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
@@ -83,6 +89,7 @@
 | **[OpenInvest Committee Engine](https://github.com/longsizhuo/openInvest)** | Research-grade investment committee plugin with isolated analyst agents, auditable verdicts, and lookahead-protected backtesting. | `Claude Code` | `investing` `backtesting` `multi-agent` | — | ⭐ 147<br><sub>2026-12-11</sub> |
 | **[Crypto Claude Intelligence Desk](https://github.com/hugoguerrap/crypto-claude-desk)** | Multi-agent crypto market intelligence plugin coordinating 6 specialist agents and 66 MCP tools via native Claude Agent Teams. | `Claude Code` | `crypto` `agent-teams` `market-intelligence` | — | ⭐ 124<br><sub>2026-08-23</sub> |
 | **[Agon](https://github.com/AutoResearch-Factory/Agon)** | Claude Code plugin for autonomous research in any field, built on Prompt Economy, with the smallest prompt footprint among autoresearch systems (18 roles, 230.6 KiB total). | `Claude Code` | `autoresearch` `ai-scientist` `multi-agent` | 🔴 0/100 | ⭐ 58<br><sub>2026-10-06</sub> |
+| **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** | Claude Code plugin for symbolic regression that searches over Research States. It exactly recovers 3 cp3-bench problems that 12 published SR systems fail to solve. | `Claude Code` | `symbolic-regression` `equation-discovery` `mcts` | — | — |
 
 ## Productivity & Collaboration
 

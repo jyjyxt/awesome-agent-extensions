@@ -1,0 +1,11 @@
+name: Central Bank Rates MCP
+repo: https://github.com/AllRates-Today/central-bank-mcp
+category: data-research
+official: true
+agents: [claude-code, cursor, universal]
+tags: [finance, exchange-rates, central-banks, tax, mcp]
+install:
+  claude-code: claude mcp add central-bank-rates -- npx -y @allratestoday/central-bank-mcp
+description:
+  en: Looks up the official exchange rates of central banks, tax and customs authorities, with the publication date on every answer.
+  zh: 查询各国央行、税务与海关机构的官方汇率，每条结果都附带发布日期。

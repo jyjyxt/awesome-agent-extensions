@@ -1,0 +1,9 @@
+name: Vidmoat Editing Skill
+repo: https://github.com/fredabila/vidmoat-skill
+category: content-marketing
+official: true
+agents: [universal, claude-code, codex, cursor]
+tags: [video-editing, video, mcp, captions, hosted]
+description:
+  en: Editing craft manual for agents driving the hosted Vidmoat AI video editor over MCP, covering pacing, captions, audio levels and colour intent on a reviewable timeline.
+  zh: 面向通过 MCP 驱动托管式 Vidmoat AI 视频剪辑器的智能体的剪辑手册，涵盖节奏、字幕、音频电平与色彩意图，剪辑结果可在真实时间线上审核。

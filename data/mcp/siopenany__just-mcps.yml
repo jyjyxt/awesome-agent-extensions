@@ -1,0 +1,11 @@
+name: SERP Result Research MCP
+repo: https://github.com/siopenany/just-mcps/tree/main/packages/serp-result-research-mcp
+category: content-marketing
+official: false
+agents: [claude-code, cursor, codex, universal]
+tags: [serp, seo, search-results, research, stdio]
+install:
+  claude-code: claude mcp add serp-result-research -- npx -y @openanysi/serp-result-research-mcp
+description:
+  en: Read-only stdio MCP server for Google, Brave and video search-result pages and result features. Data calls need an OpenAny API key; built by OpenAny, The B2A Gateway.
+  zh: 只读 stdio MCP 服务器，用于查询 Google、Brave 与视频搜索结果页及结果特征。数据调用需要 OpenAny API 密钥；由 OpenAny, The B2A Gateway 提供。

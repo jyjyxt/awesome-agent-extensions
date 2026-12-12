@@ -1,0 +1,13 @@
+name: Lead Scorer Outreach
+repo: https://github.com/nymphar-ai/lead-scorer-plugin
+category: content-marketing
+official: true
+agents: [claude-code, codex]
+includes: [skills, mcp]
+tags: [sales, customer-acquisition, marketing, crm, linkedin, oauth]
+install:
+  claude-code: claude plugin marketplace add nymphar-ai/lead-scorer-plugin && claude plugin install lead-scorer-outreach@lead-scorer
+  codex: codex plugin marketplace add nymphar-ai/lead-scorer-plugin --ref main && codex plugin add lead-scorer-outreach@lead-scorer
+description:
+  en: Connects Claude Code and Codex to one B2B acquisition workspace for market monitoring, LinkedIn content, outreach, lead qualification and tracking opportunities through close. Bundles 32 skills and a hosted OAuth MCP connection.
+  zh: 将 Claude Code 和 Codex 接入统一的 B2B 客户获取工作区，支持市场动态监测、LinkedIn 内容排期、销售触达、潜客筛选和商机跟进直至成交。包含 32 项技能，通过 OAuth 连接托管 MCP。

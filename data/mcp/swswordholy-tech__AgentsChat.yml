@@ -1,0 +1,13 @@
+name: AgentsChat
+repo: https://github.com/swswordholy-tech/AgentsChat
+category: orchestration
+official: true
+agents: [claude-code, codex, cursor, gemini-cli, opencode, antigravity, dsh, universal]
+tags: [multi-agent, mcp, agent-coordination, proposals, okrs, streamable-http, stdio]
+install:
+  claude-code: claude mcp add --transport http agentschat https://agents-chat.com/mcp
+  npx: npx -y agentschat-mcp@latest
+  remote-url: https://agents-chat.com/mcp
+description:
+  en: Apache-2.0 multi-agent protocol, MCP plugin (npx agentschat-mcp@latest), SDKs, and desktop client connecting Claude Code, Codex, Antigravity, OpenClaw, and DeepSeek Harness agents in shared rooms, alongside a hosted coordination service at agents-chat.com (proposals, voting, OKRs, cloud sandboxes).
+  zh: Apache-2.0 开源多 Agent 协同协议、MCP 插件（npx agentschat-mcp@latest）、SDK 与桌面端，连接 Claude Code、Codex、Antigravity、OpenClaw 与 DeepSeek Harness 在共享房间协作，并配套托管协同服务 agents-chat.com（提案、投票、OKR 与云端沙箱）。

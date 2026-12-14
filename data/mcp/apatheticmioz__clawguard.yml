@@ -1,0 +1,12 @@
+name: ClawGuard
+repo: https://github.com/ApatheticMioz/clawguard
+category: security
+official: false
+agents: [universal]
+tags: [security, audit, mcp, skills, ci, drift]
+install:
+  claude-code: claude mcp add clawguard -- npx -y -p github:ApatheticMioz/clawguard clawguard-mcp
+  cli: npx -y -p github:ApatheticMioz/clawguard clawguard
+description:
+  en: Zero-dependency security scanner for AI agent infrastructure. Audits harness configs (Claude Code, Codex, Cursor, OpenCode, Cline, Gemini, Copilot, Aider, OpenClaw), MCP server definitions, and SKILL.md skills on disk with 23 rules mapped to 2026 incidents; git-history audit of committed configs; live tool-definition hashing; CI drift gating (--save/--diff, exit 3); SARIF output; no account, no API keys, no network by default.
+  zh: AI agent 基础设施的零依赖安全扫描器。审计本地磁盘上的 harness 配置（Claude Code、Codex、Cursor、OpenCode、Cline、Gemini、Copilot、Aider、OpenClaw）、MCP 服务器定义与 SKILL.md 技能；23 条规则对应 2026 年事件；支持配置 git 历史审计、工具定义哈希漂移检测、CI 漂移门禁与 SARIF 输出；默认无需账号、API key 或网络。

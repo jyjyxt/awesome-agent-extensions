@@ -1,0 +1,11 @@
+name: SkillRank
+repo: https://github.com/Peisong-Zheng/skillrank-skill
+category: marketplaces-tooling
+official: false
+agents: [claude-code, codex]
+tags: [skill-discovery, github-stars]
+install:
+  skills-cli: npx skills add Peisong-Zheng/skillrank-skill --skill skillrank
+description:
+  en: Compare agent skills by task and documented requirements, cite pinned source files, and track GitHub stars per repository.
+  zh: 按任务和已记录的使用条件比较智能体技能，引用固定版本的源文件，并追踪各仓库的 GitHub 星数变化。

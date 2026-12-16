@@ -1,0 +1,11 @@
+name: AutoCat Scan
+repo: https://github.com/ij8055563-wq/Autocat-mec
+category: data-research
+official: true
+agents: [claude-code, cursor, universal]
+tags: [solana, crypto, security, mcp]
+install:
+  claude-code: claude mcp add autocat -- npx -y github:ij8055563-wq/Autocat-mec
+description:
+  en: Reads Solana token market data — price, market cap, liquidity, mint and freeze authority, holder concentration and a RugCheck score — and decodes 50 common Solana transaction errors with a fix hint. Local stdio, no API key or wallet.
+  zh: 本地 stdio MCP 服务器，读取 Solana 代币的市场数据——价格、市值、流动性、mint/freeze 权限、持仓集中度与 RugCheck 评分，并解码 50 条常见 Solana 交易错误并给出修复提示。无需 API 密钥或钱包。

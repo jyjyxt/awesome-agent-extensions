@@ -1,0 +1,11 @@
+name: Magic Hour AI Media Skills
+repo: https://github.com/magichourhq/skills
+category: content-marketing
+official: true
+agents: [claude-code, codex, universal]
+tags: [ai-video, ai-image, audio, media-generation, mcp]
+install:
+  skills-cli: npx skills add magichourhq/skills
+description:
+  en: Official MIT-licensed AI video, image, and audio workflow skills for Claude Code, Codex, and other agents using the Magic Hour MCP server or API (API key required for generation).
+  zh: Magic Hour 官方 MIT 开源的 AI 视频、图像与音频工作流技能包，支持 Claude Code、Codex 等 Agent 通过 Magic Hour MCP 服务器或 API 调用（生成需 API 密钥）。

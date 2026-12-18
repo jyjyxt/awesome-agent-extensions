@@ -1,0 +1,12 @@
+name: SafeToCall
+repo: https://github.com/AvrahamAdvisory/safetocall-plugins
+category: security
+official: true
+agents: [claude-code, universal]
+includes: [skills, mcp]
+tags: [mcp, web3, evm, smart-contracts, pre-transaction, x402]
+install:
+  claude-code: /plugin marketplace add AvrahamAdvisory/safetocall-plugins
+description:
+  en: Official MIT skill and plugin that connects to the free SafeToCall remote MCP server (https://safetocall.xyz/mcp) to check an EVM contract before an agent sends a transaction to it - recent upgrades, queued timelock changes, who can change it, token sell and tax results. Answers no_flags_found, caution or stop with a not_checked list; no_flags_found is not a safety guarantee.
+  zh: 官方 MIT 技能与插件，连接免费的 SafeToCall 远程 MCP 服务器（https://safetocall.xyz/mcp），在代理向 EVM 合约发送交易前进行检查：近期升级、排队中的时间锁变更、谁能修改合约、代币卖出与税费结果。返回 no_flags_found、caution 或 stop，并附 not_checked 列表；no_flags_found 不代表安全保证。

@@ -1,0 +1,11 @@
+name: AI Detector (CancelYourSaas)
+repo: https://github.com/CancelYourSaas/ai-detector
+category: content-marketing
+official: true
+agents: [universal, claude-code]
+tags: [mcp, ai-detection, writing, git-hook, cli]
+install:
+  npx: npx -y @cancelyoursaas/ai-detector
+description:
+  en: Free MIT MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos using explainable tell rules and a local open-weights classifier.
+  zh: 免费的 MIT MCP 服务器、命令行工具与 git push 检查，利用可解释规则和本地开源权重分类器标记网站与仓库中的 AI 腔调文案。

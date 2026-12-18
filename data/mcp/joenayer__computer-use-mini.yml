@@ -1,0 +1,12 @@
+name: Computer Use Mini
+repo: https://github.com/joenayer/computer-use-mini
+category: frontend-design
+official: true
+agents: [claude-code, codex, cursor, gemini-cli, universal]
+tags: [mcp, browser-automation, desktop-automation, chrome, rust, pty]
+install:
+  claude-code: claude mcp add --transport http computer-use-mini http://127.0.0.1:8765/mcp
+  remote-url: http://127.0.0.1:8765/mcp
+description:
+  en: Single Rust binary MCP server and Chrome MV3 extension giving coding agents signed-in Chrome control, persistent PTY shells, local filesystem tools, and optional desktop automation via cua-driver over Streamable HTTP (MIT/Apache-2.0).
+  zh: 单一 Rust 二进制 MCP 服务器与 Chrome MV3 扩展，通过 Streamable HTTP 为编码代理提供已登录 Chrome 控制、持久化 PTY 终端、本地文件系统工具及可选桌面自动化（MIT/Apache-2.0）。

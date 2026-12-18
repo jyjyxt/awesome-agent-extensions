@@ -1,0 +1,11 @@
+name: Hookcut
+repo: https://github.com/CancelYourSaas/hookcut-mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code]
+tags: [mcp, video, shorts, captions, social-media]
+install:
+  npx: npx -y @cancelyoursaas/hookcut-mcp
+description:
+  en: Free MIT MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments. Runs locally; requires uv.
+  zh: 免费的 MIT MCP 服务器，将长视频剪成带品牌字幕的竖屏短视频，由 AI 挑选精彩片段。本地运行，需要 uv。

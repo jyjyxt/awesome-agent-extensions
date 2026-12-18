@@ -1,0 +1,11 @@
+name: Publishr
+repo: https://github.com/CancelYourSaas/publishr-mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code]
+tags: [mcp, seo, writing, publishing, wordpress, ghost, notion, shopify, hubspot]
+install:
+  npx: npx -y @cancelyoursaas/publishr-mcp
+description:
+  en: Free MIT MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. Runs locally; requires uv.
+  zh: 免费的 MIT MCP 服务器，撰写并评分 SEO 文章，发布到 WordPress、Ghost、Notion、Shopify、HubSpot 或 webhook。本地运行，需要 uv。

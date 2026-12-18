@@ -1,0 +1,11 @@
+name: Claude Code Seatbelt
+repo: https://github.com/RAKSTU/claude-code-seatbelt
+category: security
+official: false
+agents: [claude-code]
+tags: [hooks, pre-tool-use, safety, git]
+install:
+  cli: claude plugin marketplace add RAKSTU/claude-code-seatbelt && claude plugin install seatbelt@claude-code-seatbelt
+description:
+  en: Three PreToolUse hooks for Claude Code that refuse common recursive deletes, git clean -f and git reset --hard, refuse edits to .git, .env and Claude Code settings and hook files, and ask before git push, package publishing or gh pr merge.
+  zh: 三个用于 Claude Code 的 PreToolUse Hook，拦截常见的递归删除、git clean -f 与 git reset --hard，禁止修改 .git、.env 及 Claude Code 的设置与 Hook 文件，并在 git push、发布软件包或 gh pr merge 前先询问用户。

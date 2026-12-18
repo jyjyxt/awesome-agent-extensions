@@ -1,0 +1,10 @@
+name: AgonAlpha
+repo: https://github.com/AutoResearch-Factory/AgonAlpha
+category: data-research
+official: false
+agents: [claude-code]
+includes: [subagents, commands]
+tags: [alpha-mining, quantitative-finance, mcts, multi-agent]
+description:
+  en: Claude Code plugin that mines alpha factors with a proposer and an adversarial reviewer that can rerun and veto results. On WorldQuant BRAIN, 17 of 60 submissions reached SPECTACULAR, with Fitness up to 9.50 and Sharpe up to 3.48.
+  zh: 用 LLM 多 agent 方法自动挖掘因子（alpha）的 Claude Code 插件。在 WorldQuant BRAIN 上提交的 60 次中，拿到了 17 个 SPECTACULAR，Fitness 最高 9.50，Sharpe 最高 3.48。

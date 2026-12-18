@@ -1,0 +1,11 @@
+name: SEO MCP (CancelYourSaas)
+repo: https://github.com/CancelYourSaas/seo-mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code]
+tags: [mcp, seo, google-search-console, ga4, bing-webmaster, indexnow, analytics]
+install:
+  npx: npx -y @cancelyoursaas/seo-mcp
+description:
+  en: Free MIT MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.
+  zh: 免费的 MIT MCP 服务器，支持 Google Search Console、GA4、Bing Webmaster、IndexNow、站点抓取，以及 AI 就绪度与 AI 可见性检查。

@@ -1,0 +1,9 @@
+name: Memory Cloud
+repo: https://github.com/DomiAi2026/memory-cloud
+category: orchestration
+official: true
+agents: [claude-code, codex, cursor, opencode, antigravity, pi]
+tags: [memory, cloud-memory, cross-agent, mcp]
+description:
+  en: Cloud memory shared across AI Agents such as Claude Code, Codex and Cursor, recalled in another Agent, on another computer, or in a new session or project.
+  zh: 跨 Agent 的云端记忆层，在 Claude Code、Codex、Cursor 等 Agent 里存下的记忆，换一个 Agent、换一台电脑、开新会话或新项目都能召回。

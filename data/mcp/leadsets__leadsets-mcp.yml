@@ -1,0 +1,12 @@
+name: Leadsets MCP
+repo: https://github.com/leadsets/leadsets-mcp
+category: data-research
+official: true
+agents: [universal, claude-code, cursor]
+tags: [b2b-data, lead-generation, data-enrichment, email-verification, sales]
+install:
+  claude-code: claude mcp add --transport http leadsets https://mcp.leadsets.ai --header "Authorization: Bearer $LEADSETS_KEY"
+  remote-url: https://mcp.leadsets.ai
+description:
+  en: Hosted remote MCP server that gives AI agents B2B people and company search, contact and company enrichment, email verification and company website scraping. A Leadsets API key is required; the free plan includes 1,000 enrichments plus 100 search records, no card.
+  zh: 托管式远程 MCP 服务器，为 AI 智能体提供 B2B 人员与公司搜索、联系人与公司信息丰富、邮箱验证以及公司网站抓取。需要 Leadsets API 密钥；免费方案包含 1,000 次信息丰富和 100 条搜索记录，无需信用卡。

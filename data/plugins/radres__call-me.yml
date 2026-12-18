@@ -1,0 +1,10 @@
+name: /call-me
+repo: https://github.com/radres/call-me
+category: productivity
+official: false
+agents: [claude-code, codex, gemini-cli, cursor, opencode, dsh, pi, universal]
+includes: [skills, mcp]
+tags: [phone, voice, approvals, notifications, human-in-the-loop]
+description:
+  en: Let your agent call their human - it rings or texts your own iPhone or Android phone when it needs a decision or is done, reads its words aloud and returns your spoken answer as text.
+  zh: 让 Agent 在需要决策、被阻塞或完成时，通过电话或短信联系你本人的 iPhone 或 Android 手机，朗读内容并把你的语音回答以文字返回给 Agent。

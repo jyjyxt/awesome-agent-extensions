@@ -1,0 +1,11 @@
+name: X MCP (CancelYourSaas)
+repo: https://github.com/CancelYourSaas/x-mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code]
+tags: [mcp, x, twitter, social-media, scheduling, chrome-extension]
+install:
+  npx: npx -y @cancelyoursaas/x-mcp
+description:
+  en: Free MIT MCP server that finds top posts and reply opportunities on X, then drafts, schedules and posts through a Chrome extension in your own logged-in browser.
+  zh: 免费的 MIT MCP 服务器，在 X 上发现热门帖子与回复机会，并通过你自己已登录浏览器中的 Chrome 扩展撰写、排期和发布内容。

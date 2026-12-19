@@ -1,0 +1,11 @@
+name: Slidecut
+repo: https://github.com/CancelYourSaas/slidecut-mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code]
+tags: [mcp, tiktok, instagram, slideshow, social-media]
+install:
+  npx: npx -y @cancelyoursaas/slidecut-mcp
+description:
+  en: Free MIT MCP server that makes TikTok and Instagram photo slideshows; your AI writes the slides and Slidecut renders them. Runs locally; requires uv.
+  zh: 免费的 MIT MCP 服务器，制作 TikTok 与 Instagram 图片轮播；AI 撰写文案，Slidecut 负责渲染。本地运行，需要 uv。

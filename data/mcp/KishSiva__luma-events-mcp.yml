@@ -1,0 +1,11 @@
+name: SF Tech Events (Luma)
+repo: https://github.com/KishSiva/luma-events-mcp
+category: data-research
+official: false
+agents: [claude-code, universal]
+tags: [events, luma, san-francisco, remote-mcp]
+install:
+  claude-code: claude mcp add --transport http sf-tech-events https://rynelabs.com/luma/mcp
+description:
+  en: Remote, read-only MCP server to search upcoming San Francisco tech events from Luma (AI meetups, hackathons, founder and investor events) by keyword, topic, date and price. No API key.
+  zh: 远程只读 MCP 服务器，按关键词、主题、日期和价格搜索 Luma 上即将举办的旧金山科技活动（AI 聚会、黑客松、创始人与投资人活动），无需 API Key。

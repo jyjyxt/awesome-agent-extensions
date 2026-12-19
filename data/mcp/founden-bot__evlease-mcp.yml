@@ -1,0 +1,11 @@
+name: EVLease.net MCP
+repo: https://github.com/founden-bot/evlease-mcp
+category: data-research
+official: true
+agents: [claude-code, cursor, codex, universal]
+tags: [electric-vehicles, leasing, price-comparison, tax, remote]
+install:
+  claude-code: claude mcp add --transport http evlease https://evlease.net/api/mcp
+description:
+  en: Read-only remote MCP server (no key) for electric car lease, UK salary sacrifice, EV loan and home charger offers in 14 countries ranked by effective monthly cost, plus each country's EV company-car tax rule.
+  zh: 只读远程 MCP 服务器（无需密钥），按实际月成本比较 14 个国家的电动汽车租赁、英国工资牺牲计划、电动车贷款和家用充电桩报价，并提供各国电动公司车税规。

@@ -1,0 +1,10 @@
+name: Frank AI Researcher
+repo: https://github.com/nar-vardanyan/frank-mcp
+category: data-research
+agents: [universal]
+tags: [user-research, customer-interviews, voice, mcp, remote]
+install:
+  remote-url: https://api.hifrank.ai/mcp
+description:
+  en: Remote MCP server and ChatGPT app for AI-moderated voice customer interviews. Free plan, no credit card required. Works with ChatGPT, Claude, Grok and Muse.
+  zh: 用于 AI 主持的语音客户访谈的远程 MCP 服务器和 ChatGPT 应用。提供免费套餐，无需信用卡。支持 ChatGPT、Claude、Grok 和 Muse。

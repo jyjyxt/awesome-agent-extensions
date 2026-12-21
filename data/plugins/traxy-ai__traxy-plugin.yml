@@ -1,0 +1,13 @@
+name: traxy
+repo: https://github.com/traxy-ai/traxy-plugin
+category: content-marketing
+official: true
+featured: false
+agents: [claude-code, cursor, codex]
+includes: [skills, mcp]
+tags: [b2b-leads, icp-prospecting, linkedin, email-outbound, gtm, sales]
+install:
+  claude-code: /plugin marketplace add traxy-ai/traxy-plugin
+description:
+  en: traxy plugin and hosted MCP server (OAuth) for B2B teams to find ICP-matched B2B leads and prepare LinkedIn and email outbound.
+  zh: 面向 B2B 团队的 traxy 插件与托管 MCP 服务器（OAuth），用于查找符合 ICP 的 B2B 潜在客户，并准备 LinkedIn 和邮件外联。

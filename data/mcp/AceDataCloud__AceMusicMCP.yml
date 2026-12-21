@@ -1,0 +1,9 @@
+name: ACE Music MCP
+repo: https://github.com/AceDataCloud/AceMusicMCP
+category: content-marketing
+official: true
+agents: [claude-code, codex, cursor, gemini-cli]
+tags: [music, audio, mcp, generation]
+description:
+  en: Generate songs from an idea or custom lyrics and recover outputs by task ID through the metered Ace Data Cloud API.
+  zh: 根据创意或自写歌词生成歌曲，支持按任务 ID 查回结果，调用使用按量计费的 Ace Data Cloud API。

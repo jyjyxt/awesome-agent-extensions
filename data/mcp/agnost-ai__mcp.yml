@@ -1,0 +1,13 @@
+name: Agnost AI MCP
+repo: https://docs.agnost.ai/agnost-mcp-server
+category: data-research
+official: true
+agents: [claude-code, codex, cursor]
+tags: [mcp, evals, observability, ai-agents, opentelemetry]
+install:
+  claude-code: claude mcp add --transport http agnost-ai https://mcp.agnost.ai/mcp
+  codex: codex mcp add agnost-ai --url https://mcp.agnost.ai/mcp
+  remote-url: https://mcp.agnost.ai/mcp
+description:
+  en: Hosted MCP server by Agnost AI for querying an AI agent's production conversations, tool calls and failure patterns, and setting up and running evals from chat. OAuth sign-in, no API key, free plan.
+  zh: Agnost AI 官方托管 MCP 服务器，可查询 AI Agent 的生产对话、工具调用和失败模式，并在对话中设置和运行评测。OAuth 登录，无需 API 密钥，提供免费套餐。

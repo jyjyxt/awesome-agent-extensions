@@ -1,0 +1,11 @@
+name: FoundIt start-a-business
+repo: https://github.com/bragoatski/foundit-business-fees
+category: productivity
+official: true
+agents: [universal]
+tags: [business-formation, llc, state-fees, open-data]
+install:
+  skills-cli: npx skills add bragoatski/foundit-business-fees
+description:
+  en: Walks a person through starting and keeping a US LLC, corporation or nonprofit, using a free open dataset of every state's filing fees with the state's own source link.
+  zh: 引导用户在美国注册并维护 LLC、公司或非营利组织，使用免费开放的各州备案费用数据集，并附州政府官方来源链接。

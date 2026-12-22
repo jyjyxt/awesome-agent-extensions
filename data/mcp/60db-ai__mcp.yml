@@ -1,0 +1,12 @@
+name: 60db MCP
+repo: https://github.com/60db-ai/mcp
+category: content-marketing
+official: true
+agents: [universal]
+tags: [text-to-speech, speech-to-text, voice, audio]
+install:
+  claude-code: claude mcp add --transport http 60db https://mcp.60db.ai/mcp
+  remote-url: https://mcp.60db.ai/mcp
+description:
+  en: MCP server for text-to-speech, speech-to-text, voice cloning, meeting notes and phone calls on 60db. Requires a 60db account; the free plan has 3,000 credits per month.
+  zh: 60db 的 MCP 服务器，提供文本转语音、语音转文本、声音克隆、会议记录和电话通话工具。需要 60db 账户，免费方案每月 3,000 点额度。

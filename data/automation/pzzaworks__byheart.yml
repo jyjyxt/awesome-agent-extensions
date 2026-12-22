@@ -1,0 +1,11 @@
+name: Byheart
+repo: https://github.com/pzzaworks/byheart
+category: coding
+official: false
+agents: [claude-code, codex, opencode, gemini-cli, copilot]
+tags: [hooks, rust, cli, code-verification]
+install:
+  cargo: cargo install byheart && byheart init
+description:
+  en: Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages.
+  zh: 区分编程智能体查阅过的代码与凭记忆写出的代码，并对照已安装的包检查凭记忆写出的导入。

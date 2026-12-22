@@ -1,0 +1,11 @@
+name: Trodden
+repo: https://github.com/pzzaworks/trodden
+category: coding
+official: false
+agents: [claude-code, codex, opencode, gemini-cli, copilot]
+tags: [hooks, rust, cli, session-logs]
+install:
+  cargo: cargo install trodden && trodden init
+description:
+  en: Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session.
+  zh: 读取编程智能体的会话日志，找出智能体找过却不存在的文件，并写下指向真实文件的路标。

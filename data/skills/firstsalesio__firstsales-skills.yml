@@ -1,0 +1,11 @@
+name: FirstSales Skills
+repo: https://github.com/firstsalesio/firstsales-skills
+category: content-marketing
+official: true
+agents: [claude-code, codex, cursor, opencode, gemini-cli]
+tags: [cold-email, outreach, sales, deliverability]
+install:
+  skills-cli: npx skills add firstsalesio/firstsales-skills
+description:
+  en: Agent skills that drive the FirstSales CLI to manage cold email campaigns, contacts, replies and sender health. Requires a paid FirstSales account.
+  zh: 通过 FirstSales CLI 管理冷邮件营销活动、联系人、回复和发件邮箱健康状况的 Agent 技能。需要付费的 FirstSales 账户。

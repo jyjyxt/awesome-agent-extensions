@@ -1,0 +1,10 @@
+name: Lyrito
+repo: https://github.com/SerialNumber9/Lyrito
+category: marketplaces-tooling
+official: false
+agents: [claude-code, codex, cursor, gemini-cli, opencode, antigravity, copilot, windsurf, dsh, kiro]
+tags: [agent-skills, plugins, mcp, desktop, cli, static-analysis]
+description:
+  en: Browse skills, plugins and MCP servers across coding agents and check their sources and static scan results before installation.
+  zh: 跨 Agent 的桌面工具广场，可浏览 Skill、Plugin 和 MCP 服务，安装前查看来源和静态扫描结果。
+  ja: 複数の AI エージェント向けのスキル、プラグイン、MCP サーバーを探し、インストール前に配布元と静的解析の結果を確認できます。

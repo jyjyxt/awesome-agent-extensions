@@ -1,0 +1,10 @@
+name: App Weft
+repo: https://github.com/vishalbg02/AppWeft
+category: orchestration
+official: false
+agents: [claude-code, codex]
+tags: [code-review, handoff, testing, stdio]
+description:
+  en: Pass selected files and replies between Claude Code and Codex through a local MCP server, then save review notes and test cases in your project.
+  zh: 通过本地 MCP 服务器在 Claude Code 和 Codex 之间传递选定的文件和回复，将审查意见和测试用例保存到项目中。
+  ja: ローカルの MCP サーバーを介して Claude Code と Codex の間で選択したファイルや回答をやり取りし、レビュー結果やテストケースをプロジェクトに保存できます。

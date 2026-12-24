@@ -1,0 +1,12 @@
+name: Grades.com Reviews MCP
+repo: https://github.com/smart-sites/grades-reviews-mcp
+category: content-marketing
+official: true
+agents: [universal]
+tags: [reviews, reputation-management, marketing, oauth]
+install:
+  claude-code: claude mcp add --transport http grades https://mcp.grades.com/mcp
+  remote-url: https://mcp.grades.com/mcp
+description:
+  en: Hosted MCP server for review management. Reads and searches a business's reviews across review sites and locations, drafts replies that post only after you confirm, sends review requests and shows what AI assistants say about the business. OAuth 2.1 or API key, Grades.com account required (paid plans, 14-day free trial).
+  zh: 托管式 MCP 服务器，用于评价管理。可读取并搜索企业在各评价网站和各门店的评价，起草回复（经你确认后才发布），发送评价邀请，并查看 AI 助手如何描述该企业。支持 OAuth 2.1 或 API 密钥，需要 Grades.com 账户（付费方案，14 天免费试用）。

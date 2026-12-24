@@ -1,0 +1,11 @@
+name: NeoMundi Measurement
+repo: https://github.com/neomundi-io/neomundi-measurement-mcp
+category: coding
+official: true
+agents: [codex]
+includes: [skills, mcp]
+tags: [evaluation, measurement]
+description:
+  en: Submit an AI reply through MCP and inspect which signals were measured or unavailable. Requires a NeoMundi API key.
+  zh: 通过 MCP 提交一条 AI 回复，查看已测量的指标及哪些指标不可用。需要 NeoMundi API 密钥。
+  ja: MCP 経由で AI の応答を送信し、測定できた指標と取得できなかった指標を確認します。NeoMundi の API キーが必要です。

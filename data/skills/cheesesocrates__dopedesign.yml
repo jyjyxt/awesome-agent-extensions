@@ -1,0 +1,12 @@
+name: dopedesign
+repo: https://github.com/cheesesocrates/dopedesign
+category: frontend-design
+official: false
+agents: [claude-code, cursor, codex, gemini-cli]
+tags: [web-design, landing-page, frontend, motion]
+install:
+  claude-code: /plugin install dopedesign --marketplace cheesesocrates/dopedesign
+  skills-cli: npx skills add cheesesocrates/dopedesign
+description:
+  en: Designs and builds a website from a one-line brief, then checks the result on phone and desktop.
+  zh: 根据一句话需求设计并制作网站，再检查手机与桌面端的呈现效果。

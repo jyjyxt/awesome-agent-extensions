@@ -1,0 +1,10 @@
+name: KYB
+repo: https://github.com/alex09x/kyb
+category: cloud-devops
+official: false
+agents: [claude-code, codex, antigravity]
+install:
+  skills-cli: npx skills add alex09x/kyb
+description:
+  en: Coding agents can search deployment notes and record incident resolutions in a shared Git repository. Requires the KYB CLI and server.
+  zh: 编码智能体可以在共享 Git 仓库中搜索部署笔记并记录故障解决结果。需要 KYB CLI 和服务器。

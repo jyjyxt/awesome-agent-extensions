@@ -1,0 +1,14 @@
+name: Health Vietnam
+repo: https://github.com/healthvietnam/healthvietnam.com
+category: data-research
+official: true
+agents: [claude-code, codex, cursor, antigravity, opencode, universal]
+includes: [skills, mcp]
+tags: [healthcare, clinical-calculators, nutrition, medical-reference, remote-mcp]
+install:
+  claude-code: /plugin marketplace add healthvietnam/healthvietnam.com
+  codex: npx skills add healthvietnam/healthvietnam.com
+  remote-url: https://healthvietnam.com/mcp
+description:
+  en: Five evidence-based clinical and nutrition SKILL.md skills, 15-language health directory (8 live site editions + 7 gateway locales), 41 free browser-private clinical calculators, and a zero-auth Streamable HTTP remote MCP server (5 read-only tools, 37 stateless calculators).
+  zh: 5 个循证临床与营养 SKILL.md 技能、15 语种健康百科索引（8 个在线版本 + 7 个门户语种）、41 项免费本地临床计算器，以及免鉴权 Streamable HTTP 远程 MCP 服务器（5 个只读工具，37 项无状态计算器）。

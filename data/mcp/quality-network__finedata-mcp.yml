@@ -1,0 +1,12 @@
+name: FineData MCP Server
+repo: https://github.com/quality-network/finedata-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [scraping, extraction, browser, search]
+install:
+  uvx: uvx finedata-mcp
+  remote-url: https://mcp.finedata.ai/mcp
+description:
+  en: Official FineData MCP server for web scraping and structured extraction, with JavaScript rendering, captcha solving and proxies.
+  zh: FineData 官方 MCP 服务器，用于网页抓取与结构化抽取，支持 JavaScript 渲染、验证码处理和代理。

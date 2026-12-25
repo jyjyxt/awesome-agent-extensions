@@ -1,0 +1,9 @@
+name: ctxtra
+repo: https://github.com/ctxtra/ctxtra
+category: marketplaces-tooling
+official: false
+agents: [claude-code, codex, cursor, opencode, copilot, pi]
+tags: [context-management, instructions, skills, hooks]
+description:
+  en: Loads instruction files and skills into coding-agent sessions by folder or Git repository.
+  zh: 按文件夹或 Git 仓库为编程代理会话加载指令文件和技能。

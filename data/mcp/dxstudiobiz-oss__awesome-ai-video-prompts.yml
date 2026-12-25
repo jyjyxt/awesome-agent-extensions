@@ -1,0 +1,9 @@
+name: MotionPrompt MCP
+repo: https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts
+category: content-marketing
+official: true
+agents: [universal]
+tags: [official, video, ai-video, prompts, read-only]
+description:
+  en: Official read-only stdio MCP server from DX STUDIO that searches 22,816 AI video prompts across 30 models and returns prompt text, source links and gallery URLs. Zero dependencies, no API key or login; runs with Node.js 18+.
+  zh: DX STUDIO 官方只读 stdio MCP 服务器，可检索 30 个模型的 22,816 条 AI 视频提示词，返回提示词原文、来源链接与作品页链接。零依赖、无需 API 密钥或登录，Node.js 18+ 即可运行。

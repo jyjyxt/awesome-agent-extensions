@@ -1,0 +1,11 @@
+name: xswap.to MCP
+repo: https://github.com/sagteam-dev/xswap
+category: data-research
+official: true
+agents: [claude-code, cursor, universal]
+tags: [crypto, swap, cross-chain, payments, mcp]
+install:
+  claude-code: claude mcp add --transport http xswap https://xswap.to/mcp
+description:
+  en: Hosted MCP server for crypto swaps across networks, with floating-rate quotes, swap orders, order tracking and payment links.
+  zh: 托管式 MCP 服务器，用于跨网络兑换加密货币：获取浮动汇率报价、创建兑换订单、跟踪订单状态并生成收款链接。

@@ -1,0 +1,11 @@
+name: LinkedCamp MCP
+repo: https://github.com/LinkedCamp/linkedcamp-mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code, cursor]
+tags: [linkedin-outreach, email-outreach, campaigns, sales, remote-mcp]
+install:
+  remote-url: https://mcp.linkedcamp.com/mcp
+description:
+  en: Official hosted remote MCP server for LinkedIn and email outreach from an AI assistant, covering campaigns, sequences, leads, the unified inbox and analytics. Requires a LinkedCamp Pro or Agency plan.
+  zh: LinkedCamp 官方托管远程 MCP 服务器，让 AI 助手执行 LinkedIn 和电子邮件外联，涵盖营销活动、序列、潜在客户、统一收件箱和分析。需要 LinkedCamp Pro 或 Agency 方案。

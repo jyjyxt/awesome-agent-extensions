@@ -1,0 +1,12 @@
+name: itwalks
+repo: https://github.com/abdumutalipabay0/itwalks
+category: coding
+official: false
+agents: [claude-code, universal]
+tags: [robotics, legged-robots, mujoco, simulation, arduino]
+install:
+  claude-code: /plugin marketplace add abdumutalipabay0/itwalks
+  skills-cli: npx skills add abdumutalipabay0/itwalks
+description:
+  en: Teaches a small servo robot drawn by your agent to walk in a MuJoCo simulation, tests it in 100 varied worlds, and writes a 3D page, a video and the program for its board.
+  zh: 智能体画出小型舵机机器人，itwalks 让它在 MuJoCo 仿真中学会走路，在 100 个不同的仿真环境里测试，并生成 3D 网页、视频和控制板程序。

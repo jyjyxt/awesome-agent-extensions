@@ -1,0 +1,9 @@
+name: Nano Currency MCP Server
+repo: https://github.com/kilkelly/nano-currency-mcp-server
+category: productivity
+official: false
+agents: [claude-code, universal]
+tags: [nano, xno, payments, x402, crypto, mcp]
+description:
+  en: Lets an agent send Nano (XNO) from its own account through a Nano node RPC, read account and block info, and sign x402 Nano payment headers, with a per-send cap set in env.
+  zh: 让智能体通过 Nano 节点 RPC 从自己的账户发送 Nano (XNO)、查询账户与区块信息，并签署 x402 Nano 支付头；单笔发送上限通过环境变量设置。

@@ -13,7 +13,7 @@
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
 | **[Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules)** | Large curated collection of Cursor project rules in the modern .mdc format, organized by framework and language, ready to copy into .cursor/rules/. | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 41.3k<br><sub>2026-05-30</sub> |
-| **[Awesome Cursor Rules MDC](https://github.com/sanjeed5/awesome-cursor-rules-mdc)** | Library-oriented Cursor .mdc rules collection with ready-to-use files under rules-mdc/, plus a generator for additional libraries. | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 3.6k<br><sub>2026-12-23</sub> |
+| **[Awesome Cursor Rules MDC](https://github.com/sanjeed5/awesome-cursor-rules-mdc)** | Library-oriented Cursor .mdc rules collection with ready-to-use files under rules-mdc/, plus a generator for additional libraries. | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 3.6k<br><sub>2026-12-25</sub> |
 | **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | AGENTS.md rules and skills for Codex, Cursor, and Claude Code, distilled from classic software engineering books on clean code, refactoring, DDD, and architecture. | `Universal` `Claude Code` `Cursor` `Codex` | `npx skills add ciembor/agent-rules-books --all` | — | ⭐ 3.6k<br><sub>2026-09-10</sub> |
 | **[Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md)** | Curated CLAUDE.md examples from public projects, with analyses, quality criteria, and templates for onboarding Claude Code to a codebase. | `Claude Code` | `claude-md` `collection` `onboarding` | — | ⭐ 655<br><sub>2026-10-23</sub> |
 
@@ -21,6 +21,6 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `Official` | Official GitHub collection of Copilot custom instructions, agents, skills, hooks, and prompts, with a searchable catalog at awesome-copilot.github.com. | `GitHub Copilot` | `official` `copilot` `instructions` | — | ⭐ 42.4k<br><sub>2026-12-24</sub> |
+| **[Awesome GitHub Copilot](https://github.com/github/awesome-copilot)** `Official` | Official GitHub collection of Copilot custom instructions, agents, skills, hooks, and prompts, with a searchable catalog at awesome-copilot.github.com. | `GitHub Copilot` | `official` `copilot` `instructions` | — | ⭐ 42.4k<br><sub>2026-12-25</sub> |
 | **[AGENTS.md](https://github.com/agentsmd/agents.md)** `Official` | Official AGENTS.md open format — a README for coding agents, with a simple standard and examples for project briefs. | `Universal` | `official` `agents-md` `standard` | — | ⭐ 26.2k<br><sub>2026-09-10</sub> |
 

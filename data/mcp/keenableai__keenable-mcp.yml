@@ -1,0 +1,12 @@
+name: Keenable MCP
+repo: https://github.com/keenableai/keenable-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [official, search, web-search, fetch, markdown, mcp]
+install:
+  claude-code: 'claude mcp add keenable --transport http https://api.keenable.ai/mcp --scope user --header "X-API-Key: YOUR_KEY"'
+  npx: npx -y @keenable/mcp
+description:
+  en: Official hosted Keenable MCP server for live web search and page fetch, returning ranked results and pages as clean markdown.
+  zh: Keenable 官方托管 MCP 服务器，提供实时网页搜索与页面抓取，返回排序后的结果和干净的 Markdown 页面内容。

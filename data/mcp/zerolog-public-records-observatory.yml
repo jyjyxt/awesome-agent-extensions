@@ -1,0 +1,12 @@
+name: ZeroLog Public Records Observatory MCP
+repo: https://records.zerolog.ch/
+category: data-research
+official: false
+agents: [universal]
+tags: [mcp, open-data, public-records, procurement, swiss, eu, read-only]
+install:
+  claude-code: claude mcp add --transport http zerolog-records https://records.zerolog.ch/mcp
+  remote-url: https://records.zerolog.ch/mcp
+description:
+  en: Hosted read-only Streamable HTTP MCP server (v1.0.0, 12 tools) for searching Swiss and EU public procurement (simap.ch, EU TED), parliamentary records, legislation (Fedlex, EUR-Lex), commercial register (SHAB), and cantonal gazettes without an account or API key.
+  zh: 托管式只读 Streamable HTTP MCP 服务器（v1.0.0，12 个工具），免注册/免 API 密钥检索瑞士与欧盟公共采购（simap.ch、EU TED）、议会记录、法规（Fedlex、EUR-Lex）、商业登记（SHAB）及州级官方公报。

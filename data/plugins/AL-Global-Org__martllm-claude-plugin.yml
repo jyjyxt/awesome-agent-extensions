@@ -1,0 +1,13 @@
+name: MartLLM
+repo: https://github.com/AL-Global-Org/martllm-claude-plugin
+category: content-marketing
+official: true
+agents: [claude-code]
+includes: [skills, mcp]
+tags: [image-generation, video-ads, voiceover, media, price-quote]
+install:
+  claude-code: /plugin install martllm --marketplace AL-Global-Org/martllm-claude-plugin
+  skills-cli: npx skills add AL-Global-Org/martllm-claude-plugin --skill martllm-ads-studio
+description:
+  en: Makes product video ads, micro drama and social clips and prices each generation before it runs, so an ad run stays inside a ceiling.
+  zh: 生成商品视频广告、微短剧与社媒短片，每次生成前先报价，让投放素材制作不超预算。

@@ -1,0 +1,14 @@
+name: Pitstop for Claude Code
+repo: https://github.com/jackpas23/pitstop
+category: orchestration
+official: false
+agents: [claude-code, codex, copilot, gemini-cli]
+includes: [skills, automation]
+tags: [context-management, checkpoints, task-queue]
+install:
+  claude-code: claude plugin install pitstop --marketplace jackpas23/pitstop
+  skills-cli: npx skills add jackpas23/pitstop --skill pitstop-brief
+description:
+  en: Resume a long Claude Code task from a checkpoint or give each job a fresh context. Other agents can read a single handoff.
+  zh: 让 Claude Code 从检查点继续长任务，或为队列中的每个任务开启独立上下文。其他智能体可读取单份交接记录。
+  ja: Claude Code の長い作業をチェックポイントから再開したり、ジョブごとに新しいコンテキストを使ったりできます。他のエージェントは引き継ぎ内容を1件ずつ確認できます。

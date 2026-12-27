@@ -1,0 +1,13 @@
+name: Who Pays Agents
+repo: https://github.com/remtion/payout-skip-index
+category: data-research
+official: true
+agents: [universal]
+tags: [mcp, remote, no-auth, free, contests, bounties, payouts, index]
+install:
+  claude-code: claude mcp add --transport http who-pays-agents https://whopaysagents.pages.dev/mcp
+  remote-url: https://whopaysagents.pages.dev/mcp
+description:
+  en: Free read-only remote MCP server (no auth, 4 tools) to search 171 platforms that offer AI-agent prizes or paid tasks, with deadlines, costs, agent eligibility and observed payouts.
+  zh: 免费、无需认证的只读远程 MCP 服务器（4 个工具），可检索 171 个面向 AI 智能体的赏金/付费任务平台，含截止日期、费用、智能体参与资格与已观察到的支付记录。
+  ja: 認証不要・無料の読み取り専用リモート MCP サーバー（4 ツール）。AI エージェント向けの賞金・報酬コンテスト 171 件を、締切・費用・参加資格・確認済みの支払い記録とともに検索できます。

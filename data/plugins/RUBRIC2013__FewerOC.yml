@@ -1,0 +1,11 @@
+name: FewerOC
+repo: https://github.com/RUBRIC2013/FewerOC
+category: coding
+official: false
+agents: [opencode]
+tags: [token-saving, context-compression, cost-optimization, opencode]
+install:
+  opencode: opencode plugin add feweroc
+description:
+  en: OpenCode V2 plugin that deterministically trims redundant old tool output before each model request and keeps digest-verified recovery handles for handle-bearing omissions; free proprietary freeware, no telemetry.
+  zh: 面向 OpenCode V2 的插件，在每次模型请求前以确定性方式缩减冗余的旧工具输出，并保留带摘要校验的恢复句柄以还原带句柄的省略内容；免费专有软件，无遥测。

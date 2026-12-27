@@ -1,0 +1,9 @@
+name: skillmd-lint
+repo: https://github.com/Mine-FNL/skillmd-lint
+category: marketplaces-tooling
+official: false
+agents: [universal, claude-code]
+tags: [linter, skill-md, json-schema, lsp, pre-commit, github-action]
+description:
+  en: Lint and validate SKILL.md files against the open SKILL.md spec — 34 rules + JSON Schema, CLI, LSP server, pre-commit hook, GitHub Action, and VS Code extension.
+  zh: 按开放的 SKILL.md 规范校验 SKILL.md 文件的工具：34 条规则 + JSON Schema，附 CLI、LSP 服务器、pre-commit 钩子、GitHub Action 与 VS Code 扩展。

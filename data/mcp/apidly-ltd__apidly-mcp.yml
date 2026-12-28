@@ -1,0 +1,11 @@
+name: Apidly
+repo: https://github.com/apidly-ltd/apidly-mcp
+category: cloud-devops
+official: true
+agents: [universal]
+tags: [gpu, cloud, infrastructure]
+install:
+  claude-code: claude mcp add --env APIDLY_API_KEY=paste-your-key-here --transport stdio apidly -- npx -y --allow-remote=root https://apidly.com/downloads/apidly-mcp.tgz --read-only
+description:
+  en: Read-only by default MCP server for Apidly GPU servers; with --allow-writes an agent can launch and stop servers under a spend cap.
+  zh: 默认只读的 Apidly GPU 服务器 MCP 服务器；加上 --allow-writes 后，代理可在花费上限内启动和停止服务器。

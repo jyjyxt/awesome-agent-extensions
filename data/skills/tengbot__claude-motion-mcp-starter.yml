@@ -1,0 +1,11 @@
+name: Claude Motion MCP Starter
+repo: https://github.com/tengbot/claude-motion-mcp-starter
+category: content-marketing
+official: false
+agents: [claude-code, cursor, universal]
+tags: [motion-graphics, video, mcp, 60fps, vp9-alpha, storyboard]
+install:
+  skills-cli: npx skills add tengbot/claude-motion-mcp-starter
+description:
+  en: Zero-auth remote MCP skill for planning 60fps SaaS launch storyboards, generating self-contained HTML/CSS/JS motion snippets, and verifying 1080p60 MP4 or transparent WebM (VP9 Alpha) specs.
+  zh: 零鉴权远程 MCP 动效技能，用于规划 60fps 产品发布分镜、生成自包含 HTML/CSS/JS 动效代码片段，并校验 1080p60 MP4 或透明 WebM（VP9 Alpha）导出规范。

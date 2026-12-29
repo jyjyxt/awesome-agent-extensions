@@ -1,0 +1,11 @@
+name: FinHot MCP
+repo: https://github.com/wangdada8208/finhot-mcp
+category: data-research
+official: true
+agents: [claude-code, cursor, codex, universal]
+tags: [finance, news, market-intelligence, mcp, read-only, bilingual]
+install:
+  claude-code: claude mcp add --transport http finhot https://finhot.wangdada8208.xyz/api/mcp
+description:
+  en: Free, anonymous, read-only remote Streamable HTTP MCP server (7 tools, no API key) for bilingual China and global financial news, clustered hot stories, and daily/weekly/monthly market briefs with original source links. Also provides REST API v1, OpenAPI 3.1, RSS feeds, and llms.txt.
+  zh: 免费、匿名、只读的远程 Streamable HTTP MCP 服务器（7 个工具，无需 API Key），提供中英双语中国与全球财经新闻、热点事件聚合及日报/周报/月报（保留原文链接），同时提供 REST API v1、OpenAPI 3.1、RSS 与 llms.txt。

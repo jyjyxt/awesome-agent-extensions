@@ -1,0 +1,10 @@
+name: Plex AI
+repo: https://github.com/pnetcloud/plex-ai
+category: orchestration
+official: false
+agents: [codex, claude-code, antigravity]
+includes: [skills]
+tags: [multi-agent, model-profiles, task-handoffs]
+description:
+  en: Configures specialist coding agents and validates task handoffs with model profiles assigned by role.
+  zh: 为专业编码代理设置各角色的模型档位，并校验任务交接格式。

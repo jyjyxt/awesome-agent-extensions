@@ -1,0 +1,11 @@
+name: AION Forecast Audit
+repo: https://github.com/ztxtech/aion
+category: data-research
+official: false
+agents: [universal]
+tags: [time-series, forecasting, backtest, evaluation, research]
+install:
+  skills-cli: npx skills add ztxtech/aion --skill ztxtech-aion-forecast-audit
+description:
+  en: Audit forecast backtests by comparing matched origins, coverage, and weighted MAE across runs and horizons.
+  zh: 审计预测回测，对比匹配的预测起点、覆盖范围及各运行与步长的加权 MAE。

@@ -1,0 +1,12 @@
+name: Altworthy
+repo: https://github.com/robertkeus/altworthy-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [software, alternatives, ownership, research]
+install:
+  claude-code: claude mcp add --transport http altworthy https://altworthy.com/mcp
+  remote-url: https://altworthy.com/mcp
+description:
+  en: Find alternatives to Big Tech apps and compare up to four products using dated sources for ownership, pricing and licensing. Ten lookup tools work without an account.
+  zh: 查找大型科技公司旗下应用的替代品，依据标有核查日期的来源比较最多四款产品的所有权、价格和许可证。十个查询工具无需登录即可使用。

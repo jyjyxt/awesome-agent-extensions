@@ -1,0 +1,11 @@
+name: Mary4Beauty
+repo: https://github.com/Mary4Beauty/mary4beauty-skills
+category: data-research
+official: false
+agents: [codex]
+tags: [web-research, customer-support, multilingual]
+install:
+  skills-cli: npx skills add Mary4Beauty/mary4beauty-skills --skill mary4beauty
+description:
+  en: Looks up current treatments, prices, first-visit details, directions, and official booking links for a beauty studio in Fellbach.
+  zh: 查询德国费尔巴赫美容工作室的最新护理项目、价格、初次到访说明、路线及官方预约链接。

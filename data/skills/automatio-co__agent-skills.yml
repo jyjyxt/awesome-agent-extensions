@@ -1,0 +1,12 @@
+name: Automatio Agent Skills
+repo: https://github.com/automatio-co/agent-skills
+category: data-research
+official: true
+featured: false
+agents: [claude-code, codex, cursor, universal]
+tags: [web-research, search, screenshots]
+install:
+  skills-cli: npx skills add automatio-co/agent-skills
+description:
+  en: Hand web research to a separate Automatio agent and get back its written answer (needs an Automatio API key).
+  zh: 将网页调研交给独立的 Automatio 智能体并取回书面答案（需要 Automatio API 密钥）。

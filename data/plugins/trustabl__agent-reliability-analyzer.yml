@@ -1,0 +1,13 @@
+name: Trustabl Agent Reliability Analyzer
+repo: https://github.com/trustabl/agent-reliability-analyzer
+category: security
+official: true
+agents: [claude-code, codex, universal]
+includes: [skills, mcp]
+tags: [static-analysis, mcp, agent-reliability, sarif]
+install:
+  claude-code: /plugin install trustabl@claude-plugins-official
+description:
+  en: Deterministic static analysis that scans AI agent and MCP server code for reliability and security misconfigurations, then applies the suggested fixes as targeted edits.
+  zh: 确定性静态分析工具，扫描 AI Agent 与 MCP 服务端代码中的可靠性与安全配置问题，并以定点编辑方式应用修复建议。
+  ja: AI エージェントと MCP サーバーのコードを決定論的な静的解析で走査し、信頼性とセキュリティの設定不備を検出して、修正提案をピンポイントの編集として適用します。

@@ -1,0 +1,11 @@
+name: TxGuard
+repo: https://github.com/idioma/txguard
+category: security
+official: false
+agents: [universal]
+tags: [web3, security, transaction-simulation, evm, solana, mcp]
+install:
+  claude-code: claude mcp add --transport http txguard https://txguard.aiutino-sfida.workers.dev/mcp
+description:
+  en: Remote MCP server that simulates unsigned EVM and Solana transactions and EIP-712 signatures before an agent signs and returns a signed ALLOW, WARN, or BLOCK verdict.
+  zh: 远程 MCP 服务器，在 AI 代理签名前模拟未签名的 EVM 与 Solana 交易及 EIP-712 签名，并返回带签名的 ALLOW、WARN 或 BLOCK 判定。

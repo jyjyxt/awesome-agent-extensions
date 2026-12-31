@@ -1,0 +1,10 @@
+name: remio Harness Plugin
+repo: https://github.com/ShakeLv/remio-harness-plugin
+category: data-research
+official: false
+agents: [universal]
+tags: [stdio, knowledge-base, local]
+description:
+  en: Searches and reads the local remio desktop knowledge base from any compatible MCP client.
+  zh: 通过兼容的 MCP 客户端搜索和读取本地 remio 桌面知识库。
+  ja: 対応する MCP クライアントから、ローカルの remio デスクトップ知識ベースを検索、閲覧できます。

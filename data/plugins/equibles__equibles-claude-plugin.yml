@@ -1,0 +1,10 @@
+name: Equibles
+repo: https://github.com/equibles/equibles-claude-plugin
+category: data-research
+official: true
+agents: [claude-code, codex]
+includes: [skills, mcp]
+tags: [stocks, sec-filings, earnings, financial-data]
+description:
+  en: Stock research plugin that pairs a workflow skill (earnings previews, DCF, screens, 13F and insider ownership) with the hosted Equibles MCP server, dating and sourcing each figure. Free account, 100 requests a day; some datasets need a paid plan.
+  zh: 股票研究插件，将工作流技能（财报前瞻、DCF、选股、13F 与内部人持仓）与托管的 Equibles MCP 服务结合，每个数字均注明日期与来源。需免费账户，每天 100 次请求；部分数据集需付费套餐。

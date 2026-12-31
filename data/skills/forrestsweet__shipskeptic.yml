@@ -1,0 +1,9 @@
+name: ShipSkeptic
+repo: https://github.com/forrestsweet/shipskeptic
+category: security
+official: false
+agents: [universal]
+tags: [release-preflight, secret-detection, github-actions, launch-readiness]
+description:
+  en: Read-only release preflight for GitHub repositories that checks trust signals, metadata, documentation, and secret hygiene before launch.
+  zh: 面向 GitHub 仓库的只读发布前预检技能，在发布前检查信任信号、元数据、文档与敏感信息卫生。

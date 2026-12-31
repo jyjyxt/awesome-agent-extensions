@@ -1,0 +1,11 @@
+name: Spiral
+repo: https://github.com/krautdawg/spiral-self-improvement-loops
+category: coding
+official: false
+agents: [claude-code, codex]
+tags: [self-improvement, evals, code-analysis]
+install:
+  skills-cli: npx skills add krautdawg/spiral-self-improvement-loops
+description:
+  en: Analyses a code repository and ranks up to five self-improvement loops worth building, or reports that none is.
+  zh: 分析代码仓库，按优先级列出最多五个值得构建的自我改进循环；如果没有值得构建的，也会直接说明。

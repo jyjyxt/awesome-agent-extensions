@@ -1,0 +1,12 @@
+name: Veselo AI MCP
+repo: https://github.com/KOLAYDER69/veselo-ai
+category: ai-ml
+official: true
+agents: [universal]
+tags: [mcp, oauth, llm, video, image, tts, stt, rerank]
+install:
+  claude-code: claude mcp add --transport http veselo https://veselo.ai/mcp
+  remote-url: https://veselo.ai/mcp
+description:
+  en: Hosted Streamable HTTP MCP server with OAuth 2.1 (PKCE + DCR) exposing 13 multimodal AI tools (video, image, TTS, music, STT, reranking, and 304 live LLMs across 40 providers), plus zero-dependency MIT SDKs (TS, Python, Go, PHP).
+  zh: 托管式 Streamable HTTP MCP 服务器（支持 OAuth 2.1 PKCE + DCR），提供 13 个多模态 AI 工具（视频、图像、TTS、音乐、STT、重排及 40 家提供商的 304 个实时大模型），并附带零依赖 MIT SDK。

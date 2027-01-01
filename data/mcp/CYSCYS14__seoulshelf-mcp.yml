@@ -1,0 +1,12 @@
+name: Shelf Travel
+repo: https://github.com/CYSCYS14/seoulshelf-mcp
+category: productivity
+official: true
+agents: [claude-code, cursor, universal]
+tags: [travel, korea, itinerary, duty-free, remote, mcp]
+install:
+  claude-code: claude mcp add --transport http shelf-travel https://tripshelf.pages.dev/mcp/all
+  remote-url: https://tripshelf.pages.dev/mcp/all
+description:
+  en: Hosted read-only MCP server that plans day-by-day trips in Korea and 21 other countries from curated courses, with travel times, cost estimates, booking links and duty-free rules.
+  zh: 托管式只读 MCP 服务器，基于精选行程规划韩国及另外 21 个国家的逐日旅行，提供交通时间、费用估算、预订链接与免税规则。

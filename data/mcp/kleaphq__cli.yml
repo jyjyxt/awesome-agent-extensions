@@ -1,0 +1,11 @@
+name: Kleap
+repo: https://github.com/kleaphq/cli
+category: frontend-design
+official: true
+agents: [universal, claude-code, cursor]
+tags: [website-builder, hosting, remote-mcp, no-code]
+install:
+  npx: npx -y kleap-cli
+description:
+  en: Kleap builds a live website or app from a plain-language description, then hosts it. Its MCP server lets an agent create, edit and publish sites and check that the page is serving.
+  zh: Kleap 根据一段自然语言描述生成可上线的网站或应用并负责托管。它的 MCP 服务器让 Agent 创建、编辑和发布网站，并确认页面确实可以访问。

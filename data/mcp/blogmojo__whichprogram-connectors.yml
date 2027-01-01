@@ -1,0 +1,12 @@
+name: whichprogram
+repo: https://github.com/blogmojo/whichprogram-connectors
+category: data-research
+official: true
+agents: [claude-code, cursor, universal]
+tags: [affiliate-marketing, market-research, e-commerce, read-only]
+install:
+  claude-code: claude mcp add --transport http whichprogram https://www.whichprogram.com/mcp
+description:
+  en: Find affiliate programs by country or network and compare commissions, payout terms and cookie durations for two to four offers. Free read-only access in English and German.
+  zh: 按国家或联盟营销平台查找推广计划，比较两到四个方案的佣金、结算条件和 Cookie 有效期。支持英语和德语，可免费查询，仅提供只读访问。
+  ja: 国やアフィリエイトネットワーク別にプログラムを検索し、2〜4件の報酬、支払い条件、Cookie の有効期間を比較できます。英語とドイツ語で無料で利用でき、閲覧専用です。

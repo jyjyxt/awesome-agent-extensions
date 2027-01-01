@@ -1,0 +1,12 @@
+name: Black Label Plugins
+repo: https://github.com/mthburnsbarber-web/black-label-plugins
+category: frontend-design
+official: false
+agents: [claude-code, codex]
+includes: [skills, mcp]
+tags: [browser-automation, headless, macos, site-audit]
+install:
+  claude-code: claude plugin marketplace add https://github.com/mthburnsbarber-web/black-label-plugins.git
+description:
+  en: Hidden macOS browser for agents with its own profile, mouse and keyboard, plus a multi-site publishing tracker and a read-only site audit.
+  zh: 面向 Agent 的 macOS 隐藏浏览器，拥有独立的配置文件、鼠标和键盘，并附带多站点发布跟踪和只读网站审计。

@@ -1,0 +1,9 @@
+name: Robot Speed
+repo: https://github.com/robot-speed/mcp
+category: content-marketing
+official: true
+agents: [universal, claude-code, cursor]
+tags: [seo, audit, keywords, ai-visibility, remote-mcp]
+description:
+  en: Hosted MCP server for SEO audits, page speed, meta tags, broken links, schema and AI visibility checks, with a free endpoint that needs no account and is rate-limited and read-only.
+  zh: 面向网站的托管 SEO MCP 服务器，提供 SEO 审计、页面速度、meta 标签、失效链接、结构化数据和 AI 可见性检查。免费端点无需账号，有频率限制且只读。

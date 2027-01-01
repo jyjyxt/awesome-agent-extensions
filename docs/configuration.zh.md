@@ -15,7 +15,7 @@
 | **[Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules)** | 按框架与语言整理的 Cursor 项目规则精选合集，采用现代 .mdc 格式，可直接复制到 .cursor/rules/。 | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 41.3k<br><sub>2026-05-30</sub> |
 | **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | 从整洁代码、重构、DDD 与架构等经典软件工程书籍提炼的 AGENTS.md 规则与技能，适用于 Codex、Cursor 和 Claude Code。 | `通用` `Claude Code` `Cursor` `Codex` | `npx skills add ciembor/agent-rules-books --all` | — | ⭐ 3.6k<br><sub>2026-09-10</sub> |
 | **[Awesome Cursor Rules MDC](https://github.com/sanjeed5/awesome-cursor-rules-mdc)** | 面向常用库的 Cursor .mdc 规则合集，在 rules-mdc/ 下提供可直接使用的规则文件，并附带生成器。 | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 3.6k<br><sub>2026-12-25</sub> |
-| **[Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md)** | 精选自真实开源项目的 CLAUDE.md 示例，附分析、质量标准与模板，帮助为代码库编写 Claude Code 入门说明。 | `Claude Code` | `claude-md` `collection` `onboarding` | — | ⭐ 661<br><sub>2026-10-23</sub> |
+| **[Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md)** | 精选自真实开源项目的 CLAUDE.md 示例，附分析、质量标准与模板，帮助为代码库编写 Claude Code 入门说明。 | `Claude Code` | `claude-md` `collection` `onboarding` | — | ⭐ 662<br><sub>2026-10-23</sub> |
 
 ## 插件市场与开发工具
 

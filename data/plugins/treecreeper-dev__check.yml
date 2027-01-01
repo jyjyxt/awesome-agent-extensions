@@ -1,0 +1,10 @@
+name: Treecreeper
+repo: https://github.com/treecreeper-dev/check
+category: security
+official: false
+agents: [claude-code, codex, gemini-cli, universal]
+includes: [skills, mcp]
+tags: [supply-chain, change-history, mcp, skills]
+description:
+  en: Keeps a dated change history of public agent skills and MCP servers and reports when one you use has changed. The history is hosted; the client is MIT.
+  zh: 为公开的 Agent Skills 和 MCP 服务器保存带日期的变更历史，并在你使用的组件发生变更时提示。历史记录由托管服务提供，客户端采用 MIT 许可证。

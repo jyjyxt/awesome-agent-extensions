@@ -1,0 +1,12 @@
+
+name: RemMap
+repo: https://github.com/remmapai/remmap
+category: security
+official: true
+agents: [universal]
+tags: [security, mcp, ai-agents, static-analysis, optimization]
+install:
+  uvx: uvx remmap mcp
+description:
+  en: Local MCP server that audits AI agents, MCP configurations and agent skills for security issues and identifies context optimization opportunities.
+  zh: 在本地审计 AI 代理、MCP 配置和代理技能的安全问题，并找出上下文优化机会的 MCP 服务器。

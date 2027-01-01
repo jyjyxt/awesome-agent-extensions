@@ -1,0 +1,13 @@
+name: AlphaOSINT Jobs MCP
+repo: https://github.com/johnisanerd/alphaosint-jobs-mcp
+category: data-research
+official: false
+featured: false
+agents: [claude-code, gemini-cli, cursor, cline, universal]
+tags: [mcp, jobs, job-search, recruiting, linkedin, google-jobs]
+install:
+  gemini-cli: gemini extensions install https://github.com/johnisanerd/alphaosint-jobs-mcp
+  claude-code: claude mcp add --transport http google-jobs "https://mcp.apify.com/?tools=call-actor,fetch-actor-details,johnvc/Google-Jobs-Scraper"
+description:
+  en: Six hosted MCP servers that give agents live job listings from LinkedIn, Google Jobs, Wellfound, Ashby, SuccessFactors, and isolved, with titles, companies, salaries when shown, and apply links as structured JSON.
+  zh: 六个托管 MCP 服务器，为智能体提供来自 LinkedIn、Google Jobs、Wellfound、Ashby、SuccessFactors 和 isolved 的实时职位数据，以结构化 JSON 返回职位、公司、薪资（如有）和申请链接。

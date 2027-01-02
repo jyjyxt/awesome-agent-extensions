@@ -1,0 +1,12 @@
+name: BulkPublish AI Toolkit
+repo: https://github.com/bulkpublish/bulkpublish-ai-toolkit
+category: content-marketing
+official: true
+agents: [claude-code, cursor, gemini-cli, universal]
+includes: [mcp, skills]
+tags: [social-media, scheduling, publishing, analytics]
+install:
+  claude-code: /plugin marketplace add bulkpublish/bulkpublish-ai-toolkit
+description:
+  en: "BulkPublish (https://www.bulkpublish.com) plugin with an MCP server and agent skills for scheduling posts, managing media and reading analytics across 15 social networks."
+  zh: "BulkPublish（https://www.bulkpublish.com）官方插件，包含 MCP 服务器与 Agent Skills，可在 15 个社交平台排期发布、管理素材并查看数据分析。"

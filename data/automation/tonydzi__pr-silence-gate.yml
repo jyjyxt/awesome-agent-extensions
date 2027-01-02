@@ -1,0 +1,12 @@
+name: PR Silence Gate
+repo: https://github.com/tonydzi/pr-silence-gate
+category: coding
+official: false
+agents: [claude-code, codex, gemini-cli]
+tags: [hooks, pre-tool-use, github, pull-requests]
+install:
+  claude-code: /plugin marketplace add tonydzi/pr-silence-gate
+  skills-cli: npx skills add tonydzi/pr-silence-gate
+description:
+  en: PreToolUse hook and CLI check that stops a coding agent from posting a third unanswered comment on someone else's pull request or issue; read-only GitHub calls, Python stdlib and gh only.
+  zh: PreToolUse Hook 与命令行检查：当编码 Agent 在他人仓库的 PR 或 Issue 中已连续两次评论且无人回复时，拦截第三条评论；仅只读调用 GitHub，只依赖 Python 标准库与 gh。

@@ -1,0 +1,12 @@
+name: iShine B2B MCP
+repo: https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp
+category: data-research
+official: true
+agents: [universal, claude-code, cursor]
+tags: [b2b, sourcing, manufacturing, ipl]
+install:
+  claude-code: claude mcp add --transport http ishine-b2b https://mcp.iplmanufacturer.com/mcp
+  remote-url: https://mcp.iplmanufacturer.com/mcp
+description:
+  en: Hosted MCP server with public B2B sourcing data for home-use IPL hair-removal and LED light-therapy devices: product specs, MOQ, certifications, order terms, return policy and a factory-pricing application path.
+  zh: 托管式 MCP 服务器，提供家用 IPL 脱毛仪与 LED 光疗美容仪的公开 B2B 采购资料：产品规格、起订量、认证、下单条款、退换货政策与工厂报价申请入口。

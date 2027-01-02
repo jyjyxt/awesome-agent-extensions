@@ -1,0 +1,11 @@
+name: Sidechair MCP
+repo: https://github.com/sidechairhq/sidechair-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [trading, market-data, options, education]
+install:
+  claude-code: 'claude mcp add --transport http sidechair https://sidechair.trading/edu-api/mcp --header "Authorization: Bearer YOUR_KEY"'
+description:
+  en: Read-only hosted MCP server for traders, with price bars, options levels and trading lessons from Sidechair.
+  zh: 面向交易者的只读托管 MCP 服务器，提供 Sidechair 的价格 K 线、期权关键价位和交易课程。

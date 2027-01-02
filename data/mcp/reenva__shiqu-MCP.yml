@@ -1,0 +1,12 @@
+name: Shiqu MCP
+repo: https://github.com/reenva/shiqu-MCP
+category: data-research
+official: true
+agents: [universal]
+tags: [products, search, rankings, tech]
+install:
+  claude-code: claude mcp add --transport http shiqu-mcp https://www.shiqu.net/api/mcp
+  remote-url: https://www.shiqu.net/api/mcp
+description:
+  en: Hosted remote MCP server for discovering new tech products and rankings. Read-only product search, detail and ranking tools need no token; drafting and submitting products uses OAuth.
+  zh: 托管式远程 MCP 服务器，用于发现新兴科技产品与榜单。只读的产品搜索、详情和榜单工具无需令牌；起草与提交产品需 OAuth 授权。

@@ -15,7 +15,7 @@
 | **[Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules)** | Large curated collection of Cursor project rules in the modern .mdc format, organized by framework and language, ready to copy into .cursor/rules/. | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 41.3k<br><sub>2026-05-30</sub> |
 | **[Agent Rules from Programming Books](https://github.com/ciembor/agent-rules-books)** | AGENTS.md rules and skills for Codex, Cursor, and Claude Code, distilled from classic software engineering books on clean code, refactoring, DDD, and architecture. | `Universal` `Claude Code` `Cursor` `Codex` | `npx skills add ciembor/agent-rules-books --all` | — | ⭐ 3.6k<br><sub>2026-09-10</sub> |
 | **[Awesome Cursor Rules MDC](https://github.com/sanjeed5/awesome-cursor-rules-mdc)** | Library-oriented Cursor .mdc rules collection with ready-to-use files under rules-mdc/, plus a generator for additional libraries. | `Cursor` | `cursor` `rules` `mdc` | — | ⭐ 3.6k<br><sub>2026-12-25</sub> |
-| **[Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md)** | Curated CLAUDE.md examples from public projects, with analyses, quality criteria, and templates for onboarding Claude Code to a codebase. | `Claude Code` | `claude-md` `collection` `onboarding` | — | ⭐ 662<br><sub>2026-10-23</sub> |
+| **[Awesome CLAUDE.md](https://github.com/josix/awesome-claude-md)** | Curated CLAUDE.md examples from public projects, with analyses, quality criteria, and templates for onboarding Claude Code to a codebase. | `Claude Code` | `claude-md` `collection` `onboarding` | — | ⭐ 663<br><sub>2026-10-23</sub> |
 
 ## Marketplaces, Specs & Tooling
 

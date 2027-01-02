@@ -38,5 +38,5 @@
 
 | Name | Description | Agents | Install / Tags | Security | Activity |
 | --- | --- | --- | --- | --- | --- |
-| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities. | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 804<br><sub>2026-07-25</sub> |
+| **[Gemini CLI Security Extension](https://github.com/gemini-cli-extensions/security)** `Official` | Official Google Gemini CLI extension adding /security:analyze and /security:scan-deps commands to review code changes and known dependency vulnerabilities. | `Gemini CLI` | `gemini extensions install https://github.com/gemini-cli-extensions/security` | — | ⭐ 805<br><sub>2026-07-25</sub> |
 

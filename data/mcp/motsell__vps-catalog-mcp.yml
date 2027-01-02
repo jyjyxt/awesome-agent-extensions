@@ -1,0 +1,11 @@
+name: MOTSELL VPS Catalog MCP
+repo: https://github.com/motsell/vps-catalog-mcp
+category: cloud-devops
+official: true
+agents: [universal]
+tags: [vps, hosting, catalog, mcp, go]
+install:
+  go: "go install github.com/motsell/vps-catalog-mcp@v0.1.0"
+description:
+  en: Read-only Go stdio MCP server (find_vps_plans) that filters live MOTSELL KVM VPS plans by CPU, RAM, disk, and 1 to 12 month USD rental terms.
+  zh: 只读 Go stdio MCP 服务器（find_vps_plans），按 CPU、内存、磁盘与 1 至 12 个月美元租期筛选实时 MOTSELL KVM VPS 方案。

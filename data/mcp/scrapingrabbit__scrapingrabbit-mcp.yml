@@ -1,0 +1,11 @@
+name: ScrapingRabbit MCP
+repo: https://github.com/scrapingrabbit/scrapingrabbit-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [official, scraping, youtube, social-data, ecommerce, serp]
+install:
+  npx: npx -y scrapingrabbit-mcp
+description:
+  en: "Official ScrapingRabbit MCP server: ready-made tools for YouTube transcripts, TikTok and Instagram profiles, Amazon and Walmart products, and Google Search, Maps and News results as JSON. Needs a ScrapingRabbit API key (1,000 free credits once, then paid). Website: https://scrapingrabbit.com"
+  zh: "ScrapingRabbit 官方 MCP 服务器：提供现成工具，以 JSON 获取 YouTube 字幕、TikTok 和 Instagram 主页、Amazon 和 Walmart 商品，以及 Google 搜索、地图和新闻结果。需要 ScrapingRabbit API 密钥（注册一次性赠送 1,000 积分，之后付费）。官网：https://scrapingrabbit.com"

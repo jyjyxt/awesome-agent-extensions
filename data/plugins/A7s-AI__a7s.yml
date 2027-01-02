@@ -1,0 +1,14 @@
+name: A7s Analytics (A7s.ai)
+repo: https://github.com/A7s-AI/a7s
+category: content-marketing
+official: true
+agents: [claude-code, codex, cursor, gemini-cli, opencode, copilot, universal]
+includes: [skills, mcp]
+tags: [analytics, seo, geo, ai-crawlers, telemetry-audit, mcp]
+install:
+  claude-code: /plugin marketplace add A7s-AI/a7s
+  skills-cli: npx skills add A7s-AI/a7s
+description:
+  en: Official MIT plugin bundling 4 offline web telemetry, AI crawler readiness (robots.txt/llms.txt), and SEO triage skills with the hosted A7s Analytics (A7s.ai) remote MCP server (OAuth 2.1 / API key; free tier with no credit card plus paid Indie/Pro plans).
+  zh: A7s Analytics (A7s.ai) 官方 MIT 插件，打包 4 个离线前端埋点审计、AI 爬虫就绪检查（robots.txt/llms.txt）与 SEO 归因技能，并接入托管远程 MCP 服务（OAuth 2.1 / API Key，含免信用卡免费层与付费 Indie/Pro 方案）。
+  ja: A7s Analytics (A7s.ai) 公式 MIT プラグイン。テレメトリ静的監査・AI クローラー対応（robots.txt/llms.txt）・SEO トリアージの 4 つのオフラインスキルと、ホスト型リモート MCP サーバー（OAuth 2.1 / API キー、クレカ不要の無料枠＋有料 Indie/Pro プラン）を統合。

@@ -1,0 +1,11 @@
+name: SocialScrape MCP
+repo: https://github.com/SocialScraper/socialscrape-mcp
+category: data-research
+official: true
+agents: [universal]
+tags: [official, social-data, tiktok, instagram, reddit]
+install:
+  uvx: uvx socialscrape-mcp
+description:
+  en: "Official SocialScrape MCP server for reading profiles, posts, comments, search results, ads and transcripts from 29 social platforms in one JSON format. Needs an API key; paid after 100 free credits. Website: https://socialscrape.dev"
+  zh: "SocialScrape 官方 MCP 服务器，以统一的 JSON 格式读取 29 个社交平台的主页、帖子、评论、搜索结果、广告与视频字幕。需要 API 密钥，100 个免费额度用完后按量付费。官网：https://socialscrape.dev"
